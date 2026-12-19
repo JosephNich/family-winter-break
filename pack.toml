@@ -1,0 +1,13 @@
+name = "Family Winter Break"
+author = "JosephNich"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fa8420b56ec73cd38113af3e564136e92c89a37d3f51c8bd0b63a76741434a18"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

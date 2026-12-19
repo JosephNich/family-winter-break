@@ -1,0 +1,13 @@
+name = "Chemica"
+filename = "chemica-1.21.1-0.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/E6GusVzz/versions/2vtPujZG/chemica-1.21.1-0.7.2.jar"
+hash-format = "sha512"
+hash = "506e1e9ef87cdc3e9a0896f7b946e7cc28cbdb44c236c557aa3a882ea49b055ddb7875ac35769a4cdbd3db9b5b94a195a357a97c45f36038f438244714e22750"
+
+[update]
+[update.modrinth]
+mod-id = "E6GusVzz"
+version = "2vtPujZG"

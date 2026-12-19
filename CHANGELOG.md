@@ -1,0 +1,72 @@
+# Changelog
+
+Every change to the pack is listed here, newest first.
+
+## v0.1.0 (2026-12-19): first test build
+
+### Platform
+
+- Minecraft 1.21.1, NeoForge 21.1.268, Java 21.
+- 138 files from Modrinth and CurseForge: the mods in the design doc plus the libraries they need. Mods come from Modrinth when they're published there. CurseForge is used only for mods that aren't, and every one of those allows third-party downloads.
+
+### Added beyond the original mod list
+
+- **Vehicles and building:** Create: Interiors, Carry On with its Aeronautics compat, Create: Design n' Decor with its Aeronautics compat, Macaw's Roofs, Windows and Bridges, and Create: Tweaked Controllers.
+- **Exploring and comfort:** Nature's Compass, Explorer's Compass, Create Ore Excavation, Chalk, TrashSlot, and Clumps.
+- **Food and kitchen:** Brewin' and Chewin', Cooking for Blockheads, and Farmer's Respite (unofficial 1.21.1 port). Farmer's Respite replaces Brewin' and Chewin's kombucha recipe with its own.
+
+### Cut
+
+- **Immersive Animals:** no Minecraft 1.21.1 NeoForge build exists.
+- **Snow Real Magic × Serene Seasons:** its CurseForge file blocks third-party downloads. Snow! Real Magic already has Serene Seasons support built in.
+- **Create: Radionautics:** it turns CC: Tweaked's wireless modem recipes into radio antennas, which breaks the pack's rule of never changing existing recipes.
+- **Create: The Factory Must Grow (original):** replaced by its Community Edition, which Chemica requires.
+- **Construction Wand (original):** no 1.21.1 build. Replaced by the KOTS fork, which also works on airships.
+
+### Swapped
+
+- **Create: Steam 'n' Rails** uses an unofficial 1.21.1 port.
+- **Create Cosmonautics** is the 26.12.310 full release from Modrinth.
+- **Fairy Lights** is the Modrinth upload by Rafacasari, which is the same file as Fairy Lights Reborn on CurseForge.
+
+### Pinned versions
+
+- **Sodium 0.8.13:** 0.8.14 and newer refuse the Veil library version that Sable 2.0.6 bundles. If 0.8.13 causes trouble, the fallback is Sodium 0.8.15 plus Veil 4.5.3.
+- **Create 6.0.10, Create: Pantographs and Wires, TFMG Community Edition 1.3.3a:** most add-ons require these exact versions.
+- **Terralith 2.6.2:** without the pin, packwiz picks an older build.
+
+### Client and server
+
+- Client only: Sodium, ImmediatelyFast, Sound Physics Remastered, Mouse Tweaks, Controlling (and its library Searchables), and Ambient FX.
+- Server only: BlueMap.
+- Everything else installs on both, so single-player test worlds run the full pack.
+- Lodestone, Malum's library, now comes from Modrinth (`lodestonelib`, the same file). The Weather Update still comes from CurseForge, because its Modrinth copy is unlisted and was never approved.
+
+### Settings
+
+All changed config files are in `config/`, so the server and every PC get the same ones.
+
+- **Terrain (Tectonic):** height limit y640, `vertical_scale` 1.5 (default 1.125), `erosion_scale` 0.2 (default 0.25). New worlds only.
+- **Seasons (Serene Seasons):** the world starts in early spring, and seasons only move while someone is online. That way pre-generating the map or leaving the server running overnight doesn't use up the growing season.
+- **Winter Time (Snowy Spirit):** follows the real calendar, Dec 20 to Jan 30, by the server PC's date.
+- **Sleeping (Sleeping Overhaul):** the night now skips at once instead of fast-forwarding. On a server with Comforts, the fast-forward never ends: Comforts replaces the daytime sleep message that Sleeping Overhaul uses to stop it, so the server would keep racing and nobody could move. Bed rest stays on, so players click **Sleep** in bed to count toward skipping the night.
+- **MineColonies:** colony raids are off. Raider camps and ships still appear in the world.
+- **Aeronautics Discovery:** crashing or shot planes and balloons no longer explode. Pillager pilots still shoot fireworks, which hurt but break no blocks.
+- **Village Bounties:** bounties pay Numismatics coins: easy about 1–2 bevels, medium 1–3 sprockets, hard about 3–5 sprockets, elite 2–4 cogs (elite also still gives an enchanted tool).
+- **Embers:** ore generation stays on Auto, its default. In this pack that means Embers adds no ore of its own: lead comes from TFMG and Create Nuclear, and silver from Chemica's deepslate silver ore.
+- **Claims (Open Parties and Claims):** uses FTB Teams as its party system, so the quest team and the claims party are the same.
+- **Distant Horizons:** the server generates far terrain for everyone, out to 4,096 blocks around each player. Update prompts are off, so nobody updates it outside the pack. Each PC picks its own thread count.
+- **Backups (Simple Backups):** every 2 hours while someone is online, keeping up to 10, and at most 25 GB per world.
+- **BlueMap:** allowed to download the Minecraft files it needs to draw the map. The map is at port 8100 on the home network only.
+- **Computers (CC: Tweaked):** in-game computers may reach port 8000 on the owner's PC (`192.168.0.107`) and on the server PC itself, for the Python bridge. Every other home-network address stays blocked.
+
+### Known issues from the server test
+
+The test server starts cleanly in about 30 seconds. These log errors don't affect play:
+
+- A few mods ship recipes in an older format that Minecraft 1.21.1 rejects, so those recipes are simply missing: Create Deco's placard dyeing, Farmer's Respite's coffee berries to red dye, Malum's Create milling for grim talc, and Bountiful Fares' rice milling.
+- Create: Design n' Decor logs about 545 loot table errors for blocks that don't exist in this version.
+- Sable logs physics settings for a few Copycats+ blocks that don't exist in this version.
+- Create Jetpack logs one error the first time its config file is created.
+- CC: Tweaked logs "Unknown config option port in address rule" twice at startup. The port limit still works.
+- Create: Pantographs and Wires can't use its finer block selection, because Sable (Aeronautics) replaces the same game code. On large or diagonal Pantographs blocks, aim at the part inside the block's own space.

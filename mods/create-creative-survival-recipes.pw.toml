@@ -1,0 +1,13 @@
+name = "Create Creative Survival Recipes"
+filename = "create_creative-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "605c0c8d9c0649af7586bbebd89f82f1c330514e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10140289
+project-id = 1654869

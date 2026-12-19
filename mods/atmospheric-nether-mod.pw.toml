@@ -1,0 +1,13 @@
+name = "Atmospheric Nether"
+filename = "atmospheric_nether_neoforge-2.0.0-1.21.0-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KD9xXJbY/versions/wBWne3VJ/atmospheric_nether_neoforge-2.0.0-1.21.0-1.jar"
+hash-format = "sha512"
+hash = "07325a46fe82033ec66914f0c8bb9f91ee25932bf32faf9b34f3bb547af59434913feec8a2b3d4e41b87b3561e3f160b5e7a0f976758575520cf024201b1726f"
+
+[update]
+[update.modrinth]
+mod-id = "KD9xXJbY"
+version = "wBWne3VJ"

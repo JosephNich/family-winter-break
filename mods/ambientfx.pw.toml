@@ -1,0 +1,13 @@
+name = "Ambient FX"
+filename = "ambientfx-0.4.0-mc1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "8843a16c0cf0bddd96253286b847257f7dd7b067"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10281828
+project-id = 1827459

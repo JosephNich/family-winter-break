@@ -56,7 +56,7 @@ The server installs from the same pack URL, skipping the mods that only run on a
 These settings only affect new worlds, so check them before the family's world is made.
 
 - **Terrain:** `config/tectonic.json` sets the taller, bigger terrain (height limit y640). Try it in a throwaway world first. To change it later, delete the world and start a new one. After replacing a test world, run `bluemap maps` in the server console, then `bluemap purge <map>` for each map, so the web map doesn't show the old world.
-- **Pre-generate the map:** after the first start, run `/chunky radius 3000` then `/chunky start` in the Overworld. Then go to the Nether and run `/chunky radius 1000` and `/chunky start`. The taller world makes this take a while, so let it finish overnight. Seasons don't move while nobody is online, so the world is still in early spring when everyone joins.
+- **Pre-generate the map:** after the first start, run `/chunky radius 3000` then `/chunky start` in the Overworld. Then go to the Nether and run `/chunky radius 1000` and `/chunky start`. The taller world makes this take a while, so let it finish overnight. Seasons don't move while nobody is online, so the world is still in early spring when everyone joins. If Chunky says a task was already started, for example after you replace a test world, run `/chunky confirm` to start a new one.
 - **Sleeping:** run `/gamerule playersSleepingPercentage 50`, so three of five players sleeping skips the night.
 - **Backups:** after the first backup, the chat and log show its size. If one backup is bigger than about 2.3 GB, fewer than 10 fit in the 25 GB limit. Then raise `maxDiskSize` in the pack's `config/simplebackups-common.toml` (whole numbers only, like `"60 GB"`) if the disk has room.
 - **First coins:** build a trading post at spawn with Numismatics **creative Vendors** that buy crops, ingots and Create parts. That's how coins first get into the economy.
@@ -95,7 +95,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 ## Mods
 
 <!-- MODLIST:START -->
-138 files, including the libraries other mods need.
+136 files, including the libraries other mods need.
 
 | Mod | File | From | Installs on |
 | --- | --- | --- | --- |
@@ -111,7 +111,6 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 | Balm | `balm-neoforge-1.21.1-21.0.68.jar` | [Modrinth](https://modrinth.com/mod/MBAkmtvl) | Both |
 | BlockUI | `blockui-1.0.212-1.21.1-snapshot.jar` | [CurseForge](https://www.curseforge.com/projects/522992) | Both |
 | BlueMap | `bluemap-5.7-neoforge.jar` | [Modrinth](https://modrinth.com/mod/swbUV1cr) | Server only |
-| Bountiful Fares | `bountifulfares-neoforge-1.21.1-3.1.2.jar` | [Modrinth](https://modrinth.com/mod/YgrSDjlb) | Both |
 | Brewin' And Chewin' | `BrewinAndChewin-neoforge-4.5.0+1.21.1.jar` | [Modrinth](https://modrinth.com/mod/hIu9KJTT) | Both |
 | Caelus API | `caelus-neoforge-7.0.1+1.21.1.jar` | [Modrinth](https://modrinth.com/mod/40FYwb4z) | Both |
 | Carry On | `carryon-neoforge-1.21.1-2.2.6.13.jar` | [Modrinth](https://modrinth.com/mod/joEfVgkn) | Both |
@@ -200,7 +199,6 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 | Naturalist | `naturalist-2.0.7-neoforge-1.21.1.jar` | [Modrinth](https://modrinth.com/mod/F8BQNPWX) | Both |
 | Nature's Aura | `NaturesAura-41.10.jar` | [Modrinth](https://modrinth.com/mod/4cJkN3aF) | Both |
 | Nature's Compass | `NaturesCompass-1.21.1-3.4.0-neoforge.jar` | [Modrinth](https://modrinth.com/mod/fPetb5Kh) | Both |
-| NexusLib | `nexuslib-neoforge-1.21.1-1.2.3.jar` | [Modrinth](https://modrinth.com/mod/bgDhVmqz) | Both |
 | Nullscape | `Nullscape_1.21.x_v1.2.14.jar` | [Modrinth](https://modrinth.com/mod/LPjGiSO4) | Both |
 | Open Parties and Claims | `open-parties-and-claims-neoforge-1.21.1-0.34.1.jar` | [Modrinth](https://modrinth.com/mod/gF3BGWvG) | Both |
 | Patchouli | `Patchouli-1.21.1-93-NEOFORGE.jar` | [Modrinth](https://modrinth.com/mod/nU0bVIaL) | Both |

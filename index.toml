@@ -58,7 +58,7 @@ hash = "324231e2b7508a7480b1c0d1a1a4974452c61652668a223a8a0fad4829fbee7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_farmhouse.snbt"
-hash = "24d4607123c9217b5d76d3c052ebb26077beaa0d7c0b6cb7c4c8044efa8cda1f"
+hash = "31ce7a6870e71b417dc316d2a2c3c315edb3fe3492a0028510f6c72fd0c08787"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/to_the_moon.snbt"
@@ -82,7 +82,7 @@ hash = "9e9018497da6ebc773deb2d8b65643da0da6a37f9abaee5c7a990228104fa4a3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5601a757f54920911aeaea2c40f0fa894a8303ea9cdaf879097a9e6abf60d9c7"
+hash = "5fb34779cba53512b485f5d44b92de3aa9e95ed668ab56583acce46ffc4c1077"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -174,11 +174,6 @@ metafile = true
 [[files]]
 file = "mods/bluemap.pw.toml"
 hash = "f33a4720ef4f315b6d1f778039e9f7bdb8f5ef1b58a57d565c30fd1d8adee207"
-metafile = true
-
-[[files]]
-file = "mods/bountiful-fares.pw.toml"
-hash = "27c8eef1410befa6346d47531884da9c1d2a2c3e8f549141d877619dc06435d6"
 metafile = true
 
 [[files]]
@@ -604,11 +599,6 @@ metafile = true
 [[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
-metafile = true
-
-[[files]]
-file = "mods/nexuslib.pw.toml"
-hash = "e24020e34416dcfc9ccb39d2a221f3b122289a7baea8c858cbffcbf0ed663992"
 metafile = true
 
 [[files]]

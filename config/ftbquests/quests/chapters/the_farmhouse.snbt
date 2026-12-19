@@ -141,15 +141,15 @@
 			rewards: [{ id: "62B0F8A6EE735BB5", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
 			tasks: [{
 				id: "05C13505B56F1C73"
-				item: { count: 1, id: "bountifulfares:orange" }
+				item: { count: 1, id: "minecraft:sweet_berries" }
 				type: "item"
 			}{
 				id: "438EE82C4E210731"
-				item: { count: 1, id: "bountifulfares:lemon" }
+				item: { count: 1, id: "minecraft:glow_berries" }
 				type: "item"
 			}{
 				id: "19F46565A1820D23"
-				item: { count: 1, id: "bountifulfares:plum" }
+				item: { count: 1, id: "minecraft:melon_slice" }
 				type: "item"
 			}]
 			x: 0.0d

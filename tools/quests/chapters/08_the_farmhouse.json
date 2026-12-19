@@ -134,16 +134,16 @@
     {
       "key": "orchard",
       "title": "Fruit Hunter",
-      "subtitle": "Wild fruit trees hide in faraway biomes",
+      "subtitle": "Wild fruit hides all over the world",
       "description": [
-        "Bountiful Fares adds wild fruit trees. Orange trees grow in jungles, Lemon trees along rivers, and Plum trees in meadows and flower forests.",
+        "Every biome has its own wild fruit. Sweet berry bushes grow in taiga forests, even snowy ones. Glow berries hang from vines in lush caves, and melons grow in jungles.",
         "",
-        "Collect one of each fruit. Take some saplings home too and plant your own orchard!"
+        "Collect one of each. Plant berries and melon seeds at home for a fruit garden!"
       ],
       "tasks": [
-        {"type": "item", "item": "bountifulfares:orange", "count": 1},
-        {"type": "item", "item": "bountifulfares:lemon", "count": 1},
-        {"type": "item", "item": "bountifulfares:plum", "count": 1}
+        {"type": "item", "item": "minecraft:sweet_berries", "count": 1},
+        {"type": "item", "item": "minecraft:glow_berries", "count": 1},
+        {"type": "item", "item": "minecraft:melon_slice", "count": 1}
       ],
       "rewards": [{"type": "coins", "spurs": 64}],
       "deps": ["wild_harvest"],

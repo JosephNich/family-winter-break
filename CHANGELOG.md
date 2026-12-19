@@ -2,6 +2,21 @@
 
 Every change to the pack is listed here, newest first.
 
+## v0.1.1 (2026-12-19): Bountiful Fares cut
+
+### Cut
+
+- **Bountiful Fares** and its library **NexusLib**. Its mistletoe and its wild elderberry and passion fruit vines make world generation wait on the main server thread. In a test, pre-generating the map slowed from about 46 chunks a second to almost nothing, and the server couldn't shut down until it was force-stopped. No setting turns these off, and version 3.0.13 has the same vine bug.
+- Cookies use the vanilla recipe again. Bountiful Fares made them need flour.
+
+### Quest book
+
+- **Fruit Hunter** (The Farmhouse) now asks for vanilla fruit: sweet berries, glow berries and a melon slice.
+
+### Platform
+
+- 136 files.
+
 ## v0.1.0 (2026-12-19): first test build
 
 ### Platform

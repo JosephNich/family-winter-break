@@ -1111,11 +1111,11 @@
 	quest.4E4CBC9AEC6E9BB4.quest_subtitle: "A Keg turns milk into a wheel of cheese"
 	quest.4E4CBC9AEC6E9BB4.title: "Say Cheese!"
 	quest.4E642A239EA75300.quest_desc: [
-		"Bountiful Fares adds wild fruit trees. Orange trees grow in jungles, Lemon trees along rivers, and Plum trees in meadows and flower forests."
+		"Every biome has its own wild fruit. Sweet berry bushes grow in taiga forests, even snowy ones. Glow berries hang from vines in lush caves, and melons grow in jungles."
 		""
-		"Collect one of each fruit. Take some saplings home too and plant your own orchard!"
+		"Collect one of each. Plant berries and melon seeds at home for a fruit garden!"
 	]
-	quest.4E642A239EA75300.quest_subtitle: "Wild fruit trees hide in faraway biomes"
+	quest.4E642A239EA75300.quest_subtitle: "Wild fruit hides all over the world"
 	quest.4E642A239EA75300.title: "Fruit Hunter"
 	quest.4FF668CA31C14035.quest_desc: [
 		"Mount a Boat Engine at the back of your ship with its propeller in the water."

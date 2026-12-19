@@ -16,7 +16,7 @@
         "Item quests finish when the item is in your inventory (it is not taken away). Build quests finish when you look at the block you placed.",
         "Finished quests pay you in coins. Open a finished quest and click its reward to collect it.",
         "Open this book any time with the Quests button at the top-left of your inventory screen.",
-        "If something goes wrong and you die, a Grave appears where you fell and holds your things. Go back to it to get them.",
+        "If something goes wrong and you die, a Grave appears where you fell and holds your things. Go back and break it to get them. Whoever breaks a Grave gets what is inside, so let its owner break it.",
         "Playing with family? Join a team early (it is the last quest in this chapter) so your quest progress is shared."
       ],
       "icon": "minecraft:campfire",
@@ -136,6 +136,7 @@
       "subtitle": "Set up your first home",
       "description": [
         "Pick a spot you love and make it home! Every home needs a chest, so place one there.",
+        "Make a bed too. Getting into bed only rests: click the Sleep button (or press Enter) to fall asleep. When enough of the family is asleep, the night skips.",
         "",
         "Moving a full chest? With both hands empty, hold Shift and right-click it to pick it up with everything inside.",
         "Right-click where you want to set it down. You can carry animals the same way!"
@@ -153,12 +154,12 @@
       "title": "Stake Your Claim",
       "subtitle": "Keep your home safe",
       "description": [
-        "Claim the land around your home. Claimed land is protected, so other players cannot break your builds.",
+        "Claim the land around your home. Claimed land is protected, so players outside your team cannot break your builds. Teammates still can, unless you change that below.",
         "The world is split into chunks of 16 by 16 blocks, and you claim whole chunks.",
         "",
         "Quick way: stand at home, press the ' key (apostrophe) to open the Parties and Claims menu, and click Claim.",
         "Map way: stand near home and press M to open the world map. Hold right-click and drag over your land. Let go, and a menu pops up: pick Claim Selected.",
-        "The same menu lets you choose who else may build on your land.",
+        "To choose who else may build on your land, press ' and click Player/Claims Config Menu, then My Player Config, then General Claims, and set Full Chunk Access (Party means your team, Nobody means only you).",
         "Tick the box below when your land is claimed."
       ],
       "icon": "minecraft:map",
@@ -212,6 +213,7 @@
       "subtitle": "Everything is more fun together",
       "description": [
         "On a team, everyone shares quest progress, so the whole family can work on goals together.",
+        "The whole family should share one team: one person creates it and invites everyone else. By default, teammates can also build on each other's claimed land.",
         "",
         "Make a team: open your inventory and click the My Team button at the top-left. Choose Create a Party, give it a name, then invite your family.",
         "Got an invite? Click Accept in the chat message.",

@@ -66,7 +66,7 @@
         "",
         "You need: your Titanium Nozzle, 4 Sturdy Sheets, 2 Iron Sheets, 1 Iron Ingot, 1 Titanium Sheet and 1 Titanium Ingot.",
         "",
-        "Careful: the exhaust is extremely hot! Keep people, pets and anything that can burn away from the flame."
+        "Careful: the exhaust is extremely hot! It burns people and pets in its path, up to 13 blocks away, and quickly melts the block it hits into magma, then lava. Keep 3 blocks of air (or Obsidian) where the flame points."
       ],
       "tasks": [
         {"type": "item", "item": "rocketnautics:rocket_thruster", "count": 1}
@@ -106,7 +106,7 @@
         "",
         "In flight you need power on board: a Portable Engine burns coal to spin the pump. Engineer's Goggles on the thruster show thrust, fuel and flow.",
         "",
-        "Do a test fire on the ground first!"
+        "Do a test fire on the ground first, away from your builds, with 3 blocks of air (or Obsidian) where the flame points. Stand to the side, not in its path!"
       ],
       "tasks": [
         {"type": "item", "item": "minecraft:lava_bucket", "count": 1},
@@ -124,7 +124,7 @@
       "description": [
         "Refined fuels beat lava. Kerosene is the best: more push from every drop, and it lasts longer. Diesel, LPG and gasoline also beat lava.",
         "",
-        "Pump Crude Oil up from an Oil Deposit with a Pumpjack, then split it in a heated Distillation Tower. Crude Oil only makes Kerosene in a tower with 5 or 6 Steel Distillation Outputs (see the Strike Oil chapter).",
+        "Pump Crude Oil up from Oil Rock with a Pumpjack, then split it in a heated Distillation Tower. Crude Oil only makes Kerosene in a tower with 5 or 6 Steel Distillation Outputs (see the Strike Oil chapter).",
         "",
         "Engineer's Goggles on a thruster show its Fuel Quality."
       ],

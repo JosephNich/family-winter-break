@@ -206,9 +206,11 @@
       "subtitle": "5 wide, 5 deep, 7 tall - and far from home",
       "description": [
         "Pick a spot well away from your base, then follow the Reactor T1 Ponder scene floor by floor. The bottom and top floors are all Reactor Casings.",
+        "Why so far from home? A meltdown blows up the reactor and turns the land up to about 110 blocks around it into the Wasteland biome.",
         "Each of the 5 middle floors: a Core in the center, 8 Coolers around it, a Frame in the middle of each side, and casings in the other outside spots. The Controller takes one Frame spot on floor 4.",
         "Swap some casings that are not on the reactor's edges for I/O blocks (the roof is handy): 2 Reactor Rod Inputs (fuel and cooling), a Reactor Fluid Input and a Reactor Output.",
-        "Make the I/O blocks with a Deployer: apply a Hopper, a Fluid Pipe or a Shaft to a Reactor Casing.",
+        "Make the I/O blocks with a Deployer: put a Reactor Casing on a Depot or belt under it, and give the Deployer a Hopper (Rod Input), a Fluid Pipe (Fluid Input) or a Shaft (Output). It won't work on a placed casing.",
+        "Placed a part wrong? Sneak and right-click it with a Wrench to pick it up safely. The Controller, Frames and I/O blocks drop nothing if mined with anything weaker than a diamond pickaxe.",
         "When the shape is right, your action bar says 'Reactor has been assembled'."
       ],
       "icon": "createnuclear:reactor_frame",
@@ -248,7 +250,7 @@
       "description": [
         "To stop the reactor, right-click the Reactor Controller with an EMPTY hand. The blueprint jumps into your hand and the core shuts off. Put the blueprint back in to restart.",
         "Practice it now, while everything is calm, and show everyone on the server how.",
-        "Build a Reactor Alarm into the reactor wall (any spot not on an edge). It sounds when the heat hits red, the same moment the meltdown countdown starts.",
+        "Build a Reactor Alarm into the reactor: like the I/O blocks, it replaces a casing that is not on the reactor's edges (never a Frame). It sounds when the heat hits red, the same moment the meltdown countdown starts.",
         "Mechanical Crafters make the alarm from 16 Reactor Casings, 4 Note Blocks, 4 Redstone Repeaters and a Clock.",
         "If you see 'WARNING: CORE OVERHEATING', you have less than 15 seconds before a meltdown. Stay calm and pull the blueprint out.",
         "Overheating means the water fell below 1000 mB, the Graphite Rods ran out, or the pattern runs too hot. Fix that first, then start again."

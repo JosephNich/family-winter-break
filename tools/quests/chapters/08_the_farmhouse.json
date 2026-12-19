@@ -13,6 +13,7 @@
         "Farmer's Delight adds new crops that grow wild. Break the wild plants to get something you can plant at home.",
         "",
         "Wild Cabbages grow on beaches, Wild Onions in mild places like plains and forests, and Wild Tomatoes in hot, dry places like savannas.",
+        "These crops have seasons, and the world starts in spring. Onions grow best in spring and autumn, Tomatoes in summer, Cabbages in autumn and winter. Out of season they grow slowly; a glass roof lets them grow all year.",
         "",
         "Careful: village farms can also have a look-alike Onion and Cabbage Seeds from Productive Farming. Those do not count here - the wild plants are the sure way.",
         "",
@@ -117,6 +118,7 @@
         "Set it above a Depot or a belt and give it rotation. It does Cutting Board recipes for you and slowly wears down the knife. If it says it is turning the wrong way, reverse the rotation.",
         "",
         "For hot meals, put a Mechanical Mixer over a Basin with a Blaze Burner under it. Keep the burner fed with fuel, put the ingredients and the bowls in the Basin, and the Mixer cooks Cooking Pot recipes.",
+        "If two recipes fit, the Mixer picks the one with more ingredients, so 6 beetroots and a bowl make Beetroot Soup instead. Click the Basin's filter slot with a Vegetable Soup and it makes only that.",
         "",
         "Hold W over any of these blocks to watch its Ponder scene. Link it all with belts and the kitchen runs itself!"
       ],
@@ -230,7 +232,7 @@
     },
     {
       "key": "cheese_please",
-      "title": "Say Cheese!",
+      "title": "Cheese, Please!",
       "subtitle": "A Keg turns milk into a wheel of cheese",
       "description": [
         "Craft a Keg (iron, planks and a honeycomb). Open it and add a Milk Bucket, a brown mushroom, pumpkin seeds and sugar.",
@@ -298,7 +300,7 @@
         "",
         "Catch a Guppy in a lake or river in a warm place like a savanna, jungle or desert, a Tuna in an ocean that is not too warm, and a Cave Eel in underground water between y=40 and y=-45.",
         "",
-        "Some fish only bite in certain seasons, biomes or times of day. The Journal tells you where each one lives.",
+        "Some fish only bite in certain seasons, biomes or times of day. Once you catch a fish, its Journal page shows where and when it bites. Read a Fishy Note from a fishing crate to reveal one you have not caught.",
         "Cook your catch - fish dishes help with your 20 different foods too!"
       ],
       "tasks": [

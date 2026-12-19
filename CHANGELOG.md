@@ -2,6 +2,29 @@
 
 Every change to the pack is listed here, newest first.
 
+## v0.1.2 (2026-12-19): quest book fact-check
+
+### Quest book
+
+A second fact-check compared every chapter with the mods' own files and made 57 fixes to 43 quests, in all 13 chapters. The main changes:
+
+- **Welcome:** break a Grave to get your things back (whoever breaks it gets them), make one team for the whole family, teammates can build on each other's claims and where to change that, and click **Sleep** in bed to count for the night skip.
+- **Getting Rolling:** rivers, lakes and the sea don't turn a Water Wheel; how many Large Cogwheels the Mixer and the farm need.
+- **Off the Ground:** thruster exhaust sets people on fire; a Solid Fuel Thruster burns each item to the end; Pillager airplanes.
+- **Lighter Than Air** (Off the Ground) now explains that air gets thinner as you climb, so lift weakens and a ship levels off. In this pack's taller world, that means building a bigger balloon or flying around the tallest mountains.
+- **Beneath the Waves:** tiller controls, switching the Electrolyzer on, how much oxygen a sub uses, Guardians.
+- **Strike Oil:** the full Aluminum Sheet setup, which fuels burn, the Diesel Engine's redstone throttle, and which towers make Kerosene. The final quest now uses Blaze Burners fed by a Mechanical Arm, because a Firebox burns more LPG than the tower makes. Its first two quests pay 64 spurs instead of 16.
+- **Splitting the Atom:** how far a meltdown reaches, making the I/O blocks, picking up misplaced parts with a Wrench, where the Reactor Alarm goes.
+- **Write the Code:** the Python bridge needs no server change; where a Turtle's tunnel digs.
+- **To the Moon:** how far rocket exhaust reaches and how to test-fire safely; oil comes from Oil Rock.
+- **The Farmhouse:** crop seasons, the Mixer's recipe filter, Fishing Journal pages.
+- **The Arcane:** moving items in and out of the Ember Bore, where the Ember Emitter goes, plain Stone for the Natural Altar.
+- **Hearth and Home:** founding a colony and letting the family build in it, hanging a cloth between Rope and Nails.
+- **Winter Break:** finding snow while the world is in spring, Snowflake Lights instead of plain Fairy Lights, a checkbox for the photo by the tree, sleeping bags.
+- **The Creative Workshop:** every Buried Treasure chest has a Heart of the Sea; keeping the press from making blocks.
+- Three quests were all called "Say Cheese!". They are now "Cheese, Please!" (The Farmhouse), "Picture Perfect" (Hearth and Home) and "Say Cheese!" (Winter Break).
+- The whole book now pays about 255 cogs.
+
 ## v0.1.1 (2026-12-19): Bountiful Fares cut
 
 ### Cut

@@ -50,7 +50,7 @@ hash = "8871763e63f64c0fad75957fdd01d6fcc324fbff80484733596b558d6369e492"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/strike_oil.snbt"
-hash = "8a87741d26db6b736b41f1660f2284ad296f25fb55d17dec5725a644d8037947"
+hash = "8c372d65323a5959ef1151a419ab4593a8821694780c4f39ba004616e1727f8f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_arcane.snbt"
@@ -70,7 +70,7 @@ hash = "168b9c4756f2892818b9e4a666ce6d1ce66befc5b219532bdb2783f584a277ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/winter_break.snbt"
-hash = "1c9626e969eac5381769a37c53fbc18d2d52d79ac0d66b695813f61fdf92c04f"
+hash = "d1738cd31d8e2207f7f23128ac019b014a0fb26dbecd60212d63945df12cab7e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/write_the_code.snbt"
@@ -82,7 +82,7 @@ hash = "9e9018497da6ebc773deb2d8b65643da0da6a37f9abaee5c7a990228104fa4a3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5fb34779cba53512b485f5d44b92de3aa9e95ed668ab56583acce46ffc4c1077"
+hash = "83d297f0ccb6d260965a2cd7e74cb7255663eb1cfe631558e877e9e5d92f5a9d"
 
 [[files]]
 file = "config/minecolonies-server.toml"

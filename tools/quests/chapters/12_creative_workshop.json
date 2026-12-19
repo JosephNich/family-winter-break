@@ -94,7 +94,7 @@
       "title": "Heart of the Sea",
       "subtitle": "X marks the spot",
       "description": [
-        "Each Creative Core also needs a Heart of the Sea. You only find them in Buried Treasure chests.",
+        "Each Creative Core also needs a Heart of the Sea. Every Buried Treasure chest holds one, so that is the surest place to look.",
         "",
         "Look for treasure maps in shipwreck and ocean ruin chests, travel to the X and dig down. An Explorer's Compass can search for Buried Treasure too."
       ],
@@ -130,6 +130,8 @@
         "The Creative Blaze Cake needs 4 Blaze Cakes and 4 Blaze Burners.",
         "",
         "Blaze Cake: press an Egg, Sugar and Cinder Flour (crushed Netherrack) together in a Basin to get a Blaze Cake Base, then fill it with lava from a Spout.",
+        "Careful: if the Basin holds 4 or more Cinder Flour or 9 or more Sugar, the press makes Cinderflourblocks or Sugar Cubes instead.",
+        "So add up to 3 of each at a time, or put a Blaze Cake Base in the Basin's Recipe Filter slot.",
         "Blaze Burner: right-click a Blaze or a Blaze Spawner with an Empty Blaze Burner."
       ],
       "tasks": [

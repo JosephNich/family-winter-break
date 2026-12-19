@@ -16,7 +16,7 @@
         "Look the wand up in JEI to read all its tricks, including how to undo a mistake.",
         "",
         "Chalk: craft it from a block of Calcite (found around amethyst geodes). Right-click any block to draw an arrow - great for marking the way home or planning where walls go.",
-        "Craft Chalk with a dye to change its color. Sleep in one spot three nights in a row to learn the house symbol, then sneak + right-click a block to pick it from the symbol menu!"
+        "Craft Chalk with a dye to change its color. Sleep in one spot three nights in a row (press the Sleep button in bed) to learn the house symbol, then sneak + right-click a block to pick it from the symbol menu!"
       ],
       "tasks": [
         {"type": "item", "item": "constructionwand:iron_wand", "count": 1},
@@ -108,8 +108,8 @@
         "Time to start a real town, with colonists who live and work there!",
         "Craft a Supply Camp (5 chests in a U shape) and right-click it on flat, open ground. Living by the sea? A Supply Ship (5 boats in a U shape) goes on open water instead.",
         "You can pick your colony's building style before placing it. Look in the camp's racks, chests and barrels for a Town Hall block and a Build Tool.",
-        "Right-click the ground with the Build Tool, find the Town Hall, move it with the arrow buttons and click the checkmark to place it. Colonists will soon start arriving.",
-        "Pick the spot together - the Town Hall is the heart of your colony!",
+        "Right-click the ground with the Build Tool, find the Town Hall, move it with the arrow buttons and click the checkmark. Then right-click the Town Hall and click Sign Covenant and Found Colony. Colonists soon arrive.",
+        "Pick the spot together - the Town Hall is the heart of your colony! Whoever founds it should open its Permissions tab, add each family member and set their rank to Officer, or nobody else can build there.",
         "Need another Build Tool? Cobblestone above two sticks in a diagonal line. The Stone Wand uses the same recipe, so use the small switch button by the output slot if the wrong one appears."
       ],
       "tasks": [
@@ -204,7 +204,7 @@
         "Chairs: a wooden slab, a plank and a wool block, anywhere in the grid. Red wool makes a Red Chair. Right-click to sit; a Wrench toggles the armrests and back.",
         "Cushions: a plank and a wool block make 2 soft, bouncy Cushions.",
         "Hammock Cloth: white wool in the middle, string on both sides, and a stick above and below. This quest wants 2 Red Chairs and a White Hammock Cloth.",
-        "Hang it between two Rope and Nails (4 string and an iron ingot make 2) placed facing each other, then nap the afternoon away.",
+        "Hang it on two Rope and Nails (4 string and an iron ingot make 2) facing each other in a row: wall, nail, 2 empty blocks, nail, wall. Right-click a nail with the cloth, then nap the afternoon away!",
         "Going camping? Three wool in a column make a Sleeping Bag. Crouch and use it to lay it down."
       ],
       "tasks": [
@@ -235,7 +235,7 @@
     },
     {
       "key": "family_photo",
-      "title": "Say Cheese!",
+      "title": "Picture Perfect",
       "subtitle": "Take, develop and print a photo",
       "description": [
         "Snap a picture of your house, your town or the whole family!",

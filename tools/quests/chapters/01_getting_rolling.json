@@ -69,7 +69,7 @@
       "description": [
         "Your first real power source! Craft a Water Wheel from 8 planks around a Shaft.",
         "",
-        "Place it where flowing water runs past it, like a stream or a waterfall you pour from a bucket. Still water will not turn it.",
+        "Place it where flowing water runs past it, like a waterfall you pour from a bucket. Rivers, lakes and the sea are still water and will not turn it.",
         "Put a Shaft on its axle and send the power to your machines.",
         "Need more? A Large Water Wheel turns slower but is much stronger."
       ],
@@ -146,6 +146,7 @@
         "Make a Whisk from Andesite Alloy and Iron Sheets, then craft a Mechanical Mixer and a Basin.",
         "",
         "Put the Basin down, place the Mixer above it with one empty block in between, and power the Mixer.",
+        "The Mixer needs at least 30 RPM. A Water Wheel makes only 8, so double it twice with Large Cogwheels (8 to 16 to 32).",
         "Toss ingredients into the Basin and the Mixer combines them.",
         "Fun fact: mixing Andesite with Iron Nuggets makes Andesite Alloy at half the crafting cost."
       ],
@@ -261,7 +262,7 @@
         "Sink a Mechanical Bearing, facing up, into the middle of a round field so the arm on top sits at crop height. Line the glued arm with Mechanical Harvesters facing the way the arm spins.",
         "Power the Bearing and the arm circles the field, picking ripe crops and replanting them.",
         "Glue a chest onto the arm and the harvest lands right inside.",
-        "Out of season, crops grow very slowly. A glass roof (up to 16 blocks above the crops) lets them grow at full speed all year.",
+        "Out of season, crops grow very slowly. A roof of glass blocks (panes do not count) up to 16 blocks above the crops lets them grow at full speed all year.",
         "Stuck? Hold W over the Mechanical Harvester to watch its Ponder scene."
       ],
       "icon": "create:mechanical_harvester",
@@ -283,7 +284,8 @@
         "",
         "Craft an Empty Andesite Chunk Loader (it needs a Respawn Anchor), then catch a Ghast in the Nether by right-clicking it with the loader.",
         "Ghasts float and shoot fireballs, so make it a team trip. They do not appear on Peaceful.",
-        "Place it in the same chunk as your farm (F3+G shows chunk borders) and give it rotation. If it spins too slowly, it will not work."
+        "Place it in the same chunk as your farm (F3+G shows chunk borders) and give it at least 60 RPM. A Water Wheel makes 8, so double it three times with Large Cogwheels (8 to 16 to 32 to 64).",
+        "At 64 RPM it uses 1024 stress, as much as 4 Water Wheels or 2 Large Water Wheels make. Without enough power, everything on that network stops."
       ],
       "icon": "create_power_loader:andesite_chunk_loader",
       "tasks": [

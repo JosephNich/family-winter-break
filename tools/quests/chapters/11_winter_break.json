@@ -13,6 +13,7 @@
         "Craft a sled from 2 planks and 4 sticks: two planks and a stick on top, three sticks below. Any wood works, but this quest looks for an Oak Sled.",
         "",
         "Put it down, hop in and steer with your movement keys. Sleds zoom on snow and ice and speed up going downhill.",
+        "No snow near home yet? The world starts in spring, but snowy biomes like Snowy Plains and Snowy Slopes stay snowy all year. The Nature's Compass from the Welcome chapter can find one.",
         "",
         "Tip: lead your own tamed wolf (or a fox that trusts you) next to the sled on a Lead, then right-click the sled to hitch it up. A chest adds cargo space, and a carpet makes a comfy seat."
       ],
@@ -47,15 +48,15 @@
       "title": "String Lights",
       "subtitle": "Hang a string of twinkly lights",
       "description": [
-        "Craft Fairy Lights: an Iron Ingot on top, Iron Ingot, any Dye and Iron Ingot in the middle, and a Glass Pane at the bottom. That makes 4.",
+        "Craft Snowflake Lights: an Iron Ingot on top, a Snowball, any Dye and a Snowball in the middle, and a White Stained Glass Pane at the bottom. That makes 4. Snowballs come from digging snow with a shovel.",
         "Then craft Hanging Lights: Iron Ingot, String and Iron Ingot in a row, with your lights in the other slots. Add White Dye for a white cord.",
         "",
         "Right-click a fence post with the Hanging Lights, walk to another post and right-click it. Tick the box when your lights are up!",
         "",
-        "For a frosty look, try Snowflake Lights (made with Snowballs) or Icicle Lights (made with a Water Bucket)."
+        "For another look, try Icicle Lights (made with a Water Bucket) or the plain Fairy Lights from the Hearth and Home chapter."
       ],
       "tasks": [
-        {"type": "item", "item": "fairylights:fairy_light", "count": 4, "title": "4 Fairy Lights"},
+        {"type": "item", "item": "fairylights:snowflake_light", "count": 4, "title": "4 Snowflake Lights"},
         {"type": "checkmark", "title": "Lights hung up"}
       ],
       "rewards": [{"type": "coins", "spurs": 64}],
@@ -133,12 +134,14 @@
         "Put the camera on its Camera Stand, look through it and set the Self Timer in the camera controls (hold Sneak). Take the shot, then hurry into the picture and smile!",
         "",
         "Develop the film, print the photo and hang it in a Photograph Frame (Sticks, Planks and an Item Frame) right next to the tree.",
+        "Tick the box when your family photo hangs by the tree.",
         "",
         "Happy winter break, everyone!"
       ],
       "tasks": [
         {"type": "item", "item": "exposure:photograph", "count": 1, "title": "The family photo"},
-        {"type": "item", "item": "exposure:photograph_frame", "count": 1}
+        {"type": "item", "item": "exposure:photograph_frame", "count": 1},
+        {"type": "checkmark", "title": "Family photo by the tree"}
       ],
       "rewards": [{"type": "coins", "spurs": 512}],
       "deps": ["photo_lab"],
@@ -241,6 +244,7 @@
       "description": [
         "Craft a White Sleeping Bag from 3 White Wool stacked in a column (or dye any sleeping bag with White Dye). Other colors won't count for this quest.",
         "Crouch and right-click to roll it out next to the tree, then the whole family camps out together.",
+        "Right-click the bag to lie down. That only rests: at night, click the Sleep button next to Leave Bed, and the night skips once enough of you are asleep.",
         "",
         "Sweet dreams - there might be presents in the morning!"
       ],

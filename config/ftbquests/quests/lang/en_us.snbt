@@ -54,7 +54,7 @@
 	quest.0157B636F538A42B.quest_desc: [
 		"Your first real power source! Craft a Water Wheel from 8 planks around a Shaft."
 		""
-		"Place it where flowing water runs past it, like a stream or a waterfall you pour from a bucket. Still water will not turn it."
+		"Place it where flowing water runs past it, like a waterfall you pour from a bucket. Rivers, lakes and the sea are still water and will not turn it."
 		"Put a Shaft on its axle and send the power to your machines."
 		"Need more? A Large Water Wheel turns slower but is much stronger."
 	]
@@ -103,7 +103,7 @@
 		"Ritual of the Forest: lay Gold Powder in the pattern from the book, put Wooden Stands (a log and Gold Leaf) around it holding the ingredients, and grow the right sapling in the middle."
 		"First ritual: a Token of Joy (Bottled Sunlight, Gold Leaf, a flower, an apple, a torch and an iron ingot around an oak sapling). It makes two tokens."
 		"For Bottled Sunlight, craft a Bottle and Cork (a glass bottle and planks) and use it on the open air, not on a block, in the Overworld."
-		"Second ritual: the Natural Altar (3 stone, Gold Leaf, a gold ingot and a Token of Joy, again around an oak sapling)."
+		"Second ritual: the Natural Altar (3 Stone, Gold Leaf, a gold ingot and a Token of Joy, again around an oak sapling). Use plain Stone (smelt cobblestone, or mine it with Silk Touch); cobblestone won't work."
 		"Build the frame the book shows: stone bricks, chiseled stone bricks, planks and 8 Golden Stone Bricks (Stone Bricks + Brilliant Fiber)."
 		"Place an iron ingot on the altar and it slowly turns into Infused Iron."
 	]
@@ -160,7 +160,7 @@
 		"It gets dark down there. A Sonar maps the sea floor, rocks and other ships around you."
 		"On the same sub as an Onboard Computer it adds a map page and an Autopilot that follows the sea floor."
 		"A Pressure Barometer shows how hard the water is pressing on your hull."
-		"Name the little fish inside the Barometer with a Name Tag to get a deep-sea buddy!"
+		"Name the little fish inside the Pressure Barometer with a Name Tag to get a deep-sea buddy!"
 	]
 	quest.0753507528CDC8C5.quest_subtitle: "Ping the sea floor"
 	quest.0753507528CDC8C5.title: "Eyes in the Dark"
@@ -178,7 +178,8 @@
 		"Recipe: Copper Sheets, a Portable Fluid Interface, Iron Sheets, a Fluid Tank and a Chute."
 		"Fuel: Turpentine. Crush Spruce Logs into Pine Resin with Crushing Wheels, then mix the resin with water in a Mechanical Mixer. Refinery fuels like Kerosene and Diesel work too."
 		"Pipe fuel in, then power it with redstone. 8 or 27 Thrusters join into one giant 2x2 or 3x3 thruster (feed those from the back)."
-		"Rather burn coal? The Solid Fuel Thruster runs on coal, charcoal or wood."
+		"Rather burn coal? The Solid Fuel Thruster burns coal, charcoal or wood, one item at a time. Redstone only lights it: it runs at full power until that item is gone (over 3 minutes for one Coal), even with the signal off."
+		"Careful: a running thruster's exhaust sets anyone behind it on fire and can kill up close. Keep the crew and pets out of its path, and don't aim it across a deck or walkway."
 	]
 	quest.0A61B2A84F7562B5.quest_subtitle: "Fuel-burning thrusters for fast ships"
 	quest.0A61B2A84F7562B5.title: "Jet Power"
@@ -256,7 +257,8 @@
 		""
 		"Craft an Empty Andesite Chunk Loader (it needs a Respawn Anchor), then catch a Ghast in the Nether by right-clicking it with the loader."
 		"Ghasts float and shoot fireballs, so make it a team trip. They do not appear on Peaceful."
-		"Place it in the same chunk as your farm (F3+G shows chunk borders) and give it rotation. If it spins too slowly, it will not work."
+		"Place it in the same chunk as your farm (F3+G shows chunk borders) and give it at least 60 RPM. A Water Wheel makes 8, so double it three times with Large Cogwheels (8 to 16 to 32 to 64)."
+		"At 64 RPM it uses 1024 stress, as much as 4 Water Wheels or 2 Large Water Wheels make. Without enough power, everything on that network stops."
 	]
 	quest.10B216DDA242F042.quest_subtitle: "Machines that work while you are away"
 	quest.10B216DDA242F042.title: "Keep It Running"
@@ -284,7 +286,7 @@
 	quest.14958A7F2860A4D8.quest_desc: [
 		"To stop the reactor, right-click the Reactor Controller with an EMPTY hand. The blueprint jumps into your hand and the core shuts off. Put the blueprint back in to restart."
 		"Practice it now, while everything is calm, and show everyone on the server how."
-		"Build a Reactor Alarm into the reactor wall (any spot not on an edge). It sounds when the heat hits red, the same moment the meltdown countdown starts."
+		"Build a Reactor Alarm into the reactor: like the I/O blocks, it replaces a casing that is not on the reactor's edges (never a Frame). It sounds when the heat hits red, the same moment the meltdown countdown starts."
 		"Mechanical Crafters make the alarm from 16 Reactor Casings, 4 Note Blocks, 4 Redstone Repeaters and a Clock."
 		"If you see 'WARNING: CORE OVERHEATING', you have less than 15 seconds before a meltdown. Stay calm and pull the blueprint out."
 		"Overheating means the water fell below 1000 mB, the Graphite Rods ran out, or the pattern runs too hot. Fix that first, then start again."
@@ -311,12 +313,12 @@
 	quest.15A13CBC8D2947D6.quest_subtitle: "Who needs a ship? Fly on your own!"
 	quest.15A13CBC8D2947D6.title: "Personal Jetpack"
 	quest.15D2ABCBACE3C81F.quest_desc: [
-		"Craft Fairy Lights: an Iron Ingot on top, Iron Ingot, any Dye and Iron Ingot in the middle, and a Glass Pane at the bottom. That makes 4."
+		"Craft Snowflake Lights: an Iron Ingot on top, a Snowball, any Dye and a Snowball in the middle, and a White Stained Glass Pane at the bottom. That makes 4. Snowballs come from digging snow with a shovel."
 		"Then craft Hanging Lights: Iron Ingot, String and Iron Ingot in a row, with your lights in the other slots. Add White Dye for a white cord."
 		""
 		"Right-click a fence post with the Hanging Lights, walk to another post and right-click it. Tick the box when your lights are up!"
 		""
-		"For a frosty look, try Snowflake Lights (made with Snowballs) or Icicle Lights (made with a Water Bucket)."
+		"For another look, try Icicle Lights (made with a Water Bucket) or the plain Fairy Lights from the Hearth and Home chapter."
 	]
 	quest.15D2ABCBACE3C81F.quest_subtitle: "Hang a string of twinkly lights"
 	quest.15D2ABCBACE3C81F.title: "String Lights"
@@ -350,7 +352,8 @@
 	quest.18C4C770D302A8CE.quest_desc: [
 		"python-computer-craft lets Python scripts on the owner's PC control computers in the world over the home network. It is not a mod, so nothing goes in the mods folder."
 		""
-		"One server change is needed: CC: Tweaked blocks home-network addresses by default, so its server config must allow the PC's address. Follow the pack README for the steps, then connect an in-game computer."
+		"No server change is needed: the pack already lets in-game computers reach port 8000 on the owner's PC (192.168.0.107). Follow the pack README to start the Python server and connect an in-game computer."
+		"If that address ever changes, the README shows which rule to update."
 		""
 		"Goal: a Python script on your PC switches a redstone output in the world, on the computer itself or through a Redstone Relay. Tick the box when it works."
 	]
@@ -358,6 +361,7 @@
 	quest.18C4C770D302A8CE.title: "Python Bridge"
 	quest.1967E05565C57A1C.quest_desc: [
 		"Pick a spot you love and make it home! Every home needs a chest, so place one there."
+		"Make a bed too. Getting into bed only rests: click the Sleep button (or press Enter) to fall asleep. When enough of the family is asleep, the night skips."
 		""
 		"Moving a full chest? With both hands empty, hold Shift and right-click it to pick it up with everything inside."
 		"Right-click where you want to set it down. You can carry animals the same way!"
@@ -389,7 +393,7 @@
 		"Item quests finish when the item is in your inventory (it is not taken away). Build quests finish when you look at the block you placed."
 		"Finished quests pay you in coins. Open a finished quest and click its reward to collect it."
 		"Open this book any time with the Quests button at the top-left of your inventory screen."
-		"If something goes wrong and you die, a Grave appears where you fell and holds your things. Go back to it to get them."
+		"If something goes wrong and you die, a Grave appears where you fell and holds your things. Go back and break it to get them. Whoever breaks a Grave gets what is inside, so let its owner break it."
 		"Playing with family? Join a team early (it is the last quest in this chapter) so your quest progress is shared."
 	]
 	quest.1B05BFFABE27D0BF.quest_subtitle: "Read me first"
@@ -408,6 +412,7 @@
 		"Craft a sled from 2 planks and 4 sticks: two planks and a stick on top, three sticks below. Any wood works, but this quest looks for an Oak Sled."
 		""
 		"Put it down, hop in and steer with your movement keys. Sleds zoom on snow and ice and speed up going downhill."
+		"No snow near home yet? The world starts in spring, but snowy biomes like Snowy Plains and Snowy Slopes stay snowy all year. The Nature's Compass from the Welcome chapter can find one."
 		""
 		"Tip: lead your own tamed wolf (or a fox that trusts you) next to the sled on a Lead, then right-click the sled to hitch it up. A chest adds cargo space, and a carpet makes a comfy seat."
 	]
@@ -492,7 +497,7 @@
 		""
 		"In flight you need power on board: a Portable Engine burns coal to spin the pump. Engineer's Goggles on the thruster show thrust, fuel and flow."
 		""
-		"Do a test fire on the ground first!"
+		"Do a test fire on the ground first, away from your builds, with 3 blocks of air (or Obsidian) where the flame points. Stand to the side, not in its path!"
 	]
 	quest.22EC287DDDA4E85F.quest_subtitle: "Rocket Thrusters drink lava"
 	quest.22EC287DDDA4E85F.title: "Fuel Up"
@@ -546,9 +551,11 @@
 	quest.2733623DE8B81727.title: "Airship Waystone"
 	quest.27EE85E818A64BA4.quest_desc: [
 		"Pick a spot well away from your base, then follow the Reactor T1 Ponder scene floor by floor. The bottom and top floors are all Reactor Casings."
+		"Why so far from home? A meltdown blows up the reactor and turns the land up to about 110 blocks around it into the Wasteland biome."
 		"Each of the 5 middle floors: a Core in the center, 8 Coolers around it, a Frame in the middle of each side, and casings in the other outside spots. The Controller takes one Frame spot on floor 4."
 		"Swap some casings that are not on the reactor's edges for I/O blocks (the roof is handy): 2 Reactor Rod Inputs (fuel and cooling), a Reactor Fluid Input and a Reactor Output."
-		"Make the I/O blocks with a Deployer: apply a Hopper, a Fluid Pipe or a Shaft to a Reactor Casing."
+		"Make the I/O blocks with a Deployer: put a Reactor Casing on a Depot or belt under it, and give the Deployer a Hopper (Rod Input), a Fluid Pipe (Fluid Input) or a Shaft (Output). It won't work on a placed casing."
+		"Placed a part wrong? Sneak and right-click it with a Wrench to pick it up safely. The Controller, Frames and I/O blocks drop nothing if mined with anything weaker than a diamond pickaxe."
 		"When the shape is right, your action bar says 'Reactor has been assembled'."
 	]
 	quest.27EE85E818A64BA4.quest_subtitle: "5 wide, 5 deep, 7 tall - and far from home"
@@ -566,8 +573,8 @@
 		"Time to start a real town, with colonists who live and work there!"
 		"Craft a Supply Camp (5 chests in a U shape) and right-click it on flat, open ground. Living by the sea? A Supply Ship (5 boats in a U shape) goes on open water instead."
 		"You can pick your colony's building style before placing it. Look in the camp's racks, chests and barrels for a Town Hall block and a Build Tool."
-		"Right-click the ground with the Build Tool, find the Town Hall, move it with the arrow buttons and click the checkmark to place it. Colonists will soon start arriving."
-		"Pick the spot together - the Town Hall is the heart of your colony!"
+		"Right-click the ground with the Build Tool, find the Town Hall, move it with the arrow buttons and click the checkmark. Then right-click the Town Hall and click Sign Covenant and Found Colony. Colonists soon arrive."
+		"Pick the spot together - the Town Hall is the heart of your colony! Whoever founds it should open its Permissions tab, add each family member and set their rank to Officer, or nobody else can build there."
 		"Need another Build Tool? Cobblestone above two sticks in a diagonal line. The Stone Wand uses the same recipe, so use the small switch button by the output slot if the wrong one appears."
 	]
 	quest.28F8F7AA064D93EF.quest_subtitle: "Start a town with colonists of your own"
@@ -575,7 +582,7 @@
 	quest.2AE2818275B62A90.quest_desc: [
 		"Refined fuels beat lava. Kerosene is the best: more push from every drop, and it lasts longer. Diesel, LPG and gasoline also beat lava."
 		""
-		"Pump Crude Oil up from an Oil Deposit with a Pumpjack, then split it in a heated Distillation Tower. Crude Oil only makes Kerosene in a tower with 5 or 6 Steel Distillation Outputs (see the Strike Oil chapter)."
+		"Pump Crude Oil up from Oil Rock with a Pumpjack, then split it in a heated Distillation Tower. Crude Oil only makes Kerosene in a tower with 5 or 6 Steel Distillation Outputs (see the Strike Oil chapter)."
 		""
 		"Engineer's Goggles on a thruster show its Fuel Quality."
 	]
@@ -611,6 +618,7 @@
 		"Put the camera on its Camera Stand, look through it and set the Self Timer in the camera controls (hold Sneak). Take the shot, then hurry into the picture and smile!"
 		""
 		"Develop the film, print the photo and hang it in a Photograph Frame (Sticks, Planks and an Item Frame) right next to the tree."
+		"Tick the box when your family photo hangs by the tree."
 		""
 		"Happy winter break, everyone!"
 	]
@@ -621,7 +629,7 @@
 		""
 		"Catch a Guppy in a lake or river in a warm place like a savanna, jungle or desert, a Tuna in an ocean that is not too warm, and a Cave Eel in underground water between y=40 and y=-45."
 		""
-		"Some fish only bite in certain seasons, biomes or times of day. The Journal tells you where each one lives."
+		"Some fish only bite in certain seasons, biomes or times of day. Once you catch a fish, its Journal page shows where and when it bites. Read a Fishy Note from a fishing crate to reveal one you have not caught."
 		"Cook your catch - fish dishes help with your 20 different foods too!"
 	]
 	quest.2BFE494DB4FC74A3.quest_subtitle: "Rivers, oceans and caves all hide different fish"
@@ -660,7 +668,9 @@
 	quest.2FA21DAEB8C2B781.quest_desc: [
 		"A Turtle is a computer that can move, dig and build. Craft one from a Computer, a chest and iron ingots."
 		""
-		"Put some coal in it and type refuel all, then try dance. Craft it with a Diamond Pickaxe to make a Mining Turtle, and tunnel 10 digs a tunnel for you."
+		"Put some coal in it and type refuel all, then try dance. Craft it with a Diamond Pickaxe to make a Mining Turtle."
+		""
+		"Careful: tunnel 10 digs a tunnel 3 wide and 2 high, starting right where the turtle sits, in the direction you faced when you placed it. Set it down facing a hillside, away from any builds."
 	]
 	quest.2FA21DAEB8C2B781.quest_subtitle: "A little robot that runs your code"
 	quest.2FA21DAEB8C2B781.title: "Turtle Power"
@@ -680,7 +690,7 @@
 		"Hang your best shots in a Photograph Frame. A Camera Stand and the self-timer get everyone in the picture!"
 	]
 	quest.3070382BB1BC9FEC.quest_subtitle: "Take, develop and print a photo"
-	quest.3070382BB1BC9FEC.title: "Say Cheese!"
+	quest.3070382BB1BC9FEC.title: "Picture Perfect"
 	quest.31296FD49A7EB202.quest_desc: [
 		"Honey Glue marks which blocks belong to your ship. Unlike Super Glue, it only sticks to Simulated Contraptions, so it won't grab other machines by mistake."
 		""
@@ -744,6 +754,7 @@
 	quest.35AFC8082E082844.title: "Carol Night"
 	quest.3617D29CCDFD184D.quest_desc: [
 		"On a team, everyone shares quest progress, so the whole family can work on goals together."
+		"The whole family should share one team: one person creates it and invites everyone else. By default, teammates can also build on each other's claimed land."
 		""
 		"Make a team: open your inventory and click the My Team button at the top-left. Choose Create a Party, give it a name, then invite your family."
 		"Got an invite? Click Accept in the chat message."
@@ -767,7 +778,7 @@
 		"Oil Rock forms clusters of dark, streaky rock inside stone, mostly between Y 60 and Y -32 (F3 shows your Y). Where a cluster touches a cave, black Crude Oil leaks out."
 		""
 		"Look right at an Oil Rock to finish this quest. Mark the spot and leave the rock in place: your pumpjack gets built straight above it."
-		"Careful: Crude Oil burns! Fire, lava, Flint and Steel or an explosion can set a whole pool alight."
+		"Careful: Crude Oil burns, and so do Diesel, Gasoline and Kerosene! Fire, lava, Flint and Steel, an explosion, or a burning mob or player wading in can set a whole pool or spill alight."
 	]
 	quest.3688DA971CCF99A4.quest_subtitle: "Find a cluster of Oil Rock underground"
 	quest.3688DA971CCF99A4.title: "Strike Oil!"
@@ -811,6 +822,7 @@
 		"Farmer's Delight adds new crops that grow wild. Break the wild plants to get something you can plant at home."
 		""
 		"Wild Cabbages grow on beaches, Wild Onions in mild places like plains and forests, and Wild Tomatoes in hot, dry places like savannas."
+		"These crops have seasons, and the world starts in spring. Onions grow best in spring and autumn, Tomatoes in summer, Cabbages in autumn and winter. Out of season they grow slowly; a glass roof lets them grow all year."
 		""
 		"Careful: village farms can also have a look-alike Onion and Cabbage Seeds from Productive Farming. Those do not count here - the wild plants are the sure way."
 		""
@@ -894,7 +906,7 @@
 		"Look the wand up in JEI to read all its tricks, including how to undo a mistake."
 		""
 		"Chalk: craft it from a block of Calcite (found around amethyst geodes). Right-click any block to draw an arrow - great for marking the way home or planning where walls go."
-		"Craft Chalk with a dye to change its color. Sleep in one spot three nights in a row to learn the house symbol, then sneak + right-click a block to pick it from the symbol menu!"
+		"Craft Chalk with a dye to change its color. Sleep in one spot three nights in a row (press the Sleep button in bed) to learn the house symbol, then sneak + right-click a block to pick it from the symbol menu!"
 	]
 	quest.3E770A56CBF7CC4F.quest_subtitle: "Two handy tools for every builder"
 	quest.3E770A56CBF7CC4F.title: "Builder's Kit"
@@ -957,7 +969,8 @@
 	quest.41B4C21C6433F944.quest_desc: [
 		"Aquathorns are small, gentle ancestors of the Guardians, and they only live inside Ocean Monuments."
 		"Swim in, scoop one into a Water Bucket and carry it all the way home."
-		"They are rare. If none show up, wait nearby for a while or try another monument in open deep ocean."
+		"Guardians live inside and shoot lasers. Wear your diving gear, go in with full health and swim back to your sub if you get hurt."
+		"They are rare. If none show up, wait in your sub nearby for a while, then look again, or try another monument in open deep ocean."
 		""
 		"Build it a cozy aquarium. Your crew has been to the bottom of the sea and back!"
 	]
@@ -966,7 +979,7 @@
 	quest.4225088DB6CAFB84.quest_desc: [
 		"Put 2 Nitrate Dust, 750 mB of Diesel and 250 mB of Kerosene in a Basin under a Mechanical Mixer. Out comes a full bucket of High Cetane Diesel."
 		"Crushing Dirt with Crushing Wheels gives Nitrate Dust about 1 time in 20 (the rest of the dirt is used up), so crush a few stacks."
-		"Kerosene needs a tower with at least 5 Distillation Outputs."
+		"Kerosene: feed Crude Oil to a tower with 5 or 6 Distillation Outputs, or feed Heavy Oil (the tower makes that too) to one with 4 or 5 Outputs. Over 3 Outputs, the tank must be at least 2x2."
 	]
 	quest.4225088DB6CAFB84.quest_subtitle: "Mix your diesel into something stronger"
 	quest.4225088DB6CAFB84.title: "High Cetane Diesel"
@@ -1029,12 +1042,12 @@
 	quest.4653738B4981213B.quest_subtitle: "Point your ship at faraway places"
 	quest.4653738B4981213B.title: "Find Your Way"
 	quest.470B65DDBDFB4E16.quest_desc: [
-		"Claim the land around your home. Claimed land is protected, so other players cannot break your builds."
+		"Claim the land around your home. Claimed land is protected, so players outside your team cannot break your builds. Teammates still can, unless you change that below."
 		"The world is split into chunks of 16 by 16 blocks, and you claim whole chunks."
 		""
 		"Quick way: stand at home, press the ' key (apostrophe) to open the Parties and Claims menu, and click Claim."
 		"Map way: stand near home and press M to open the world map. Hold right-click and drag over your land. Let go, and a menu pops up: pick Claim Selected."
-		"The same menu lets you choose who else may build on your land."
+		"To choose who else may build on your land, press ' and click Player/Claims Config Menu, then My Player Config, then General Claims, and set Full Chunk Access (Party means your team, Nobody means only you)."
 		"Tick the box below when your land is claimed."
 	]
 	quest.470B65DDBDFB4E16.quest_subtitle: "Keep your home safe"
@@ -1054,7 +1067,7 @@
 		""
 		"You need: your Titanium Nozzle, 4 Sturdy Sheets, 2 Iron Sheets, 1 Iron Ingot, 1 Titanium Sheet and 1 Titanium Ingot."
 		""
-		"Careful: the exhaust is extremely hot! Keep people, pets and anything that can burn away from the flame."
+		"Careful: the exhaust is extremely hot! It burns people and pets in its path, up to 13 blocks away, and quickly melts the block it hits into magma, then lava. Keep 3 blocks of air (or Obsidian) where the flame points."
 	]
 	quest.47B36A2025459959.quest_subtitle: "The heart of every rocket"
 	quest.47B36A2025459959.title: "Rocket Engine"
@@ -1109,7 +1122,7 @@
 		"Cut the ripe wheel with a knife to get cheese wedges."
 	]
 	quest.4E4CBC9AEC6E9BB4.quest_subtitle: "A Keg turns milk into a wheel of cheese"
-	quest.4E4CBC9AEC6E9BB4.title: "Say Cheese!"
+	quest.4E4CBC9AEC6E9BB4.title: "Cheese, Please!"
 	quest.4E642A239EA75300.quest_desc: [
 		"Every biome has its own wild fruit. Sweet berry bushes grow in taiga forests, even snowy ones. Glow berries hang from vines in lush caves, and melons grow in jungles."
 		""
@@ -1120,7 +1133,7 @@
 	quest.4FF668CA31C14035.quest_desc: [
 		"Mount a Boat Engine at the back of your ship with its propeller in the water."
 		"Sneak + right-click it to add fuel like coal, then right-click to take the tiller."
-		"Hold right-click and move the mouse to set your speed. Sneak to let go."
+		"At the tiller, hold W to go forward, S to back up, and A or D to steer. Hold right-click and move the mouse to set the speed limit. Sneak to let go."
 	]
 	quest.4FF668CA31C14035.quest_subtitle: "No wind? Bring an engine"
 	quest.4FF668CA31C14035.title: "Full Speed Ahead"
@@ -1135,7 +1148,7 @@
 	quest.5209009100FFBADC.quest_subtitle: "A huge push with no off switch"
 	quest.5209009100FFBADC.title: "Solid Rocket Booster"
 	quest.538E26A0C14AB007.quest_desc: [
-		"Each Creative Core also needs a Heart of the Sea. You only find them in Buried Treasure chests."
+		"Each Creative Core also needs a Heart of the Sea. Every Buried Treasure chest holds one, so that is the surest place to look."
 		""
 		"Look for treasure maps in shipwreck and ocean ruin chests, travel to the X and dig down. An Explorer's Compass can search for Buried Treasure too."
 	]
@@ -1199,6 +1212,7 @@
 		""
 		"Open your world map (press M), pick a far-off goal on the opposite side, and plan the route together."
 		"Pack spare fuel for the engines, snacks for the crew, and a Navigation Table pointed at your goal."
+		"Pillager airplanes circle Pillager Outposts and Woodland Mansions, and sometimes fly past. Give them room: their pilots shoot fireworks."
 		"Late crew members can warp aboard through the airship Waystone mid-trip."
 		"Land safely, take a screenshot of the whole crew, and tick the box!"
 	]
@@ -1241,9 +1255,10 @@
 	quest.5AFF693A4FC63569.quest_subtitle: "Every gingerbread house starts with ginger"
 	quest.5AFF693A4FC63569.title: "Ginger Hunt"
 	quest.5B843A63BD5842B3.quest_desc: [
-		"Build an Ember Bore (it needs a Mechanical Core) and place it so its blades touch bedrock. Use hoppers to feed it coal and to pull out the Ember Shards and Crystals it digs up."
+		"Build an Ember Bore (its recipe uses a Mechanical Core) and place it so its blades touch bedrock. Its only item port is its top face, and no hopper can pull items out of it."
+		"Put a second Mechanical Core on top of the bore; every side of that core acts as the port. Hopper coal into the core, and a redstone-powered Item Extractor on the core pulls Ember Shards and Crystals into Item Pipes."
 		"An Ember Activator is two blocks tall. Point a hopper into the side of its bottom block to feed it the crystals, and it makes Ember, the power for every Embers machine."
-		"To move Ember, link an Ember Emitter to an Ember Receptor by right-clicking each with the Tinker's Hammer. Emitters need a redstone signal. A Copper Cell stores Ember."
+		"To move Ember, put an Ember Emitter on the Activator's top block and link it to an Ember Receptor by right-clicking each with the Tinker's Hammer. Emitters need a redstone signal. A Copper Cell stores Ember."
 	]
 	quest.5B843A63BD5842B3.quest_subtitle: "Dig up crystals and burn them for power"
 	quest.5B843A63BD5842B3.title: "Ember from the Deep"
@@ -1260,7 +1275,7 @@
 		"Place a Regular Engine and right-click it with a Shaft to add the output."
 		"Then right-click it with the parts it asks for: a Crankshaft, a Steel Cogwheel, a Large Steel Cogwheel, a Mechanical Belt, Steel Pipes and a Steel Mechanism. Engineer's Goggles show the next one."
 		"Finish it with Diesel Engine Cylinders, made from Aluminum Sheets."
-		"Pump Diesel in. The engine also makes Carbon Dioxide: pump it out into an Exhaust, or the engine chokes and stops."
+		"Pump Diesel in and give the engine a redstone signal, like a Block of Redstone touching it. The signal is the throttle: no signal, no spin. It also makes Carbon Dioxide: pump it into an Exhaust, or it chokes and stops."
 		"Hold W over the Regular Engine to watch the Ponder scene."
 	]
 	quest.5DD71D7AA28ED27B.quest_subtitle: "Turn diesel into rotation"
@@ -1303,6 +1318,7 @@
 		"Make a Whisk from Andesite Alloy and Iron Sheets, then craft a Mechanical Mixer and a Basin."
 		""
 		"Put the Basin down, place the Mixer above it with one empty block in between, and power the Mixer."
+		"The Mixer needs at least 30 RPM. A Water Wheel makes only 8, so double it twice with Large Cogwheels (8 to 16 to 32)."
 		"Toss ingredients into the Basin and the Mixer combines them."
 		"Fun fact: mixing Andesite with Iron Nuggets makes Andesite Alloy at half the crafting cost."
 	]
@@ -1340,7 +1356,7 @@
 		"Sink a Mechanical Bearing, facing up, into the middle of a round field so the arm on top sits at crop height. Line the glued arm with Mechanical Harvesters facing the way the arm spins."
 		"Power the Bearing and the arm circles the field, picking ripe crops and replanting them."
 		"Glue a chest onto the arm and the harvest lands right inside."
-		"Out of season, crops grow very slowly. A glass roof (up to 16 blocks above the crops) lets them grow at full speed all year."
+		"Out of season, crops grow very slowly. A roof of glass blocks (panes do not count) up to 16 blocks above the crops lets them grow at full speed all year."
 		"Stuck? Hold W over the Mechanical Harvester to watch its Ponder scene."
 	]
 	quest.623DE1E8E080BC1B.quest_subtitle: "Crops that harvest themselves"
@@ -1411,10 +1427,10 @@
 	quest.6A8E67E8A818391E.quest_subtitle: "Engine cylinders made for the good stuff"
 	quest.6A8E67E8A818391E.title: "Tuned for Cetane"
 	quest.6AABB5B3CE940866.quest_desc: [
-		"Pipe water into an Electrolyzer and it makes Oxygen."
+		"Pipe water into an Electrolyzer to make Oxygen. It starts switched off: right-click it with an empty hand and click the I (on) button."
 		"No electricity? Put a Shaft in its module slot and spin it. The Electrolyzer makes its own power from the rotation!"
 		"Pipe the Oxygen to an Oxygen Diffuser and give the diffuser a redstone signal. It fills your sealed sub with breathable air."
-		"Bigger subs use more oxygen."
+		"The diffuser uses 50 mB of Oxygen a second, whatever the size of your sub. A Shaft-powered Electrolyzer keeps up at 16 RPM or faster."
 	]
 	quest.6AABB5B3CE940866.quest_subtitle: "Your crew needs to breathe"
 	quest.6AABB5B3CE940866.title: "Fresh Air"
@@ -1464,7 +1480,7 @@
 		"Chairs: a wooden slab, a plank and a wool block, anywhere in the grid. Red wool makes a Red Chair. Right-click to sit; a Wrench toggles the armrests and back."
 		"Cushions: a plank and a wool block make 2 soft, bouncy Cushions."
 		"Hammock Cloth: white wool in the middle, string on both sides, and a stick above and below. This quest wants 2 Red Chairs and a White Hammock Cloth."
-		"Hang it between two Rope and Nails (4 string and an iron ingot make 2) placed facing each other, then nap the afternoon away."
+		"Hang it on two Rope and Nails (4 string and an iron ingot make 2) facing each other in a row: wall, nail, 2 empty blocks, nail, wall. Right-click a nail with the cloth, then nap the afternoon away!"
 		"Going camping? Three wool in a column make a Sleeping Bag. Crouch and use it to lay it down."
 	]
 	quest.70844F14B059492D.quest_subtitle: "Somewhere to sit and somewhere to nap"
@@ -1491,6 +1507,8 @@
 		"The Creative Blaze Cake needs 4 Blaze Cakes and 4 Blaze Burners."
 		""
 		"Blaze Cake: press an Egg, Sugar and Cinder Flour (crushed Netherrack) together in a Basin to get a Blaze Cake Base, then fill it with lava from a Spout."
+		"Careful: if the Basin holds 4 or more Cinder Flour or 9 or more Sugar, the press makes Cinderflourblocks or Sugar Cubes instead."
+		"So add up to 3 of each at a time, or put a Blaze Cake Base in the Basin's Recipe Filter slot."
 		"Blaze Burner: right-click a Blaze or a Blaze Spawner with an Empty Blaze Burner."
 	]
 	quest.7317B0A4513D4F2C.quest_subtitle: "A treat for your blazes"
@@ -1557,6 +1575,7 @@
 		"Set it above a Depot or a belt and give it rotation. It does Cutting Board recipes for you and slowly wears down the knife. If it says it is turning the wrong way, reverse the rotation."
 		""
 		"For hot meals, put a Mechanical Mixer over a Basin with a Blaze Burner under it. Keep the burner fed with fuel, put the ingredients and the bowls in the Basin, and the Mixer cooks Cooking Pot recipes."
+		"If two recipes fit, the Mixer picks the one with more ingredients, so 6 beetroots and a bowl make Beetroot Soup instead. Click the Basin's filter slot with a Vegetable Soup and it makes only that."
 		""
 		"Hold W over any of these blocks to watch its Ponder scene. Link it all with belts and the kitchen runs itself!"
 	]
@@ -1583,6 +1602,7 @@
 		"Hot Air Burner: 4 Iron Sheets, a Block of Coal, 2 Andesite Alloy and a Redstone Dust."
 		"Give the burner a redstone signal to start heating, and set its max output on its value panel. Plain wool walls hold hot air too."
 		"Bigger balloons lift more. Keep the inside empty - blocks in there take up space."
+		"Air gets thinner as you climb, so lift weakens and a ship levels off where lift matches its weight. To get over tall mountains, build a bigger balloon or fly around them."
 		"Hover over an envelope or the burner in your inventory and hold W to watch its Ponder scene."
 	]
 	quest.7720084746253DD0.quest_subtitle: "Hot air in a dome of envelopes makes lift"
@@ -1619,7 +1639,9 @@
 		"Heavy Machinery Casing: use a Heavy Plate on a placed Steel Casing."
 		"Steel Mechanisms come off a Deployer assembly line that starts with a Heavy Plate. JEI shows every step."
 		"Steel Ingots: crush Coal into Coal Dust with Crushing Wheels, then mix Coal Dust and an Iron Ingot in a Basin under a Mechanical Mixer. (A regular Blast Furnace can't make steel.)"
-		"Aluminum Sheets (for the Oil Hammer and engine parts) need electric power: crushed Bauxite is split in a heated Steel Chemical Vat with two Electrode Holders. JEI shows the setup."
+		"Aluminum Sheets (Oil Hammer, engine parts): press Aluminum Ingots. Each ingot takes 4 Bauxite Powder (crushed Bauxite) in a 2x2 Steel Chemical Vat topped by two Electrode Holders, each holding a Copper Electrode."
+		"The vat needs strong heat: two lit Blaze Burners under it, or one superheated. A holder only takes power through its top, so put a Generator on each and spin them at 128 RPM or faster (they use a lot of stress)."
+		"Each Generator takes 3 Magnets. Make your first ones with lightning: in a thunderstorm, drop Magnetic Alloy Ingots beside a Lightning Rod, away from wood, and stand well back. Only some become Magnets; the rest are lost."
 	]
 	quest.7AC95A58A94BFB7B.quest_subtitle: "Every oil machine starts with steel parts"
 	quest.7AC95A58A94BFB7B.title: "Steel for the Oil Field"
@@ -1677,7 +1699,7 @@
 	quest.7ED025D3D0D57D6A.quest_desc: [
 		"Close the loop so your refinery runs all by itself:"
 		"- Your Diesel Engine turns the pumpjack's Machine Input, fed by Diesel piped straight from the tower."
-		"- A Firebox under the tower burns the tower's own LPG for heat. Pump its Carbon Dioxide into an Exhaust."
+		"- Lit Blaze Burners under the tower's whole tank, kept fed with coal by a Mechanical Arm. A Firebox can't do this: it burns far more LPG than the tower makes."
 		"- Extra products flow into tanks or a Flarestack, so nothing backs up."
 		""
 		"Tick the box once it has run for a whole Minecraft day without your help. You built a real oil refinery!"
@@ -1687,6 +1709,7 @@
 	quest.7F162EC06D3B266D.quest_desc: [
 		"Craft a White Sleeping Bag from 3 White Wool stacked in a column (or dye any sleeping bag with White Dye). Other colors won't count for this quest."
 		"Crouch and right-click to roll it out next to the tree, then the whole family camps out together."
+		"Right-click the bag to lie down. That only rests: at night, click the Sleep button next to Leave Bed, and the night skips once enough of you are asleep."
 		""
 		"Sweet dreams - there might be presents in the morning!"
 	]
@@ -1722,11 +1745,11 @@
 	task.208F0ACFAAE07AF9.title: "Flew across the map"
 	task.214FE0F6975AE91F.title: "Place a Keg"
 	task.2626E2BA9FC5E460.title: "Place a Crank Wheel"
-	task.26698661CC95D3B3.title: "Place a Firebox"
+	task.26698661CC95D3B3.title: "Place a Mechanical Arm"
 	task.26788657E637C249.title: "Place an Ember Activator"
 	task.271A9EAC2C02CE0B.title: "We had liftoff and landed!"
 	task.286C0E4A0922A3C2.title: "Place a Runewood Totem Base"
-	task.28CFCE229AA91C98.title: "4 Fairy Lights"
+	task.28CFCE229AA91C98.title: "4 Snowflake Lights"
 	task.29A9F300520B42A8.title: "Place a Residence"
 	task.29F70F3289A3676B.title: "We swapped gifts!"
 	task.2D5C27E24A1354E7.title: "Build the Natural Altar"
@@ -1809,6 +1832,7 @@
 	task.7B19A2B20C05C110.title: "Look at an Oil Rock"
 	task.7B8C483C9CADD712.title: "Place the Town Hall"
 	task.7BB426A05A2E6C47.title: "Place a Hot Air Burner"
+	task.7C06F36DCC7753AF.title: "Family photo by the tree"
 	task.7CC3934893BFE43A.title: "Place a Mechanical Bearing"
 	task.7D594740BC3DDE63.title: "Lunar Regolith Brick walls"
 	task.7DD185F37B5A8C88.title: "Press Yellowcake"

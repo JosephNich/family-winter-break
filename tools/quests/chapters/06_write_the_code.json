@@ -84,7 +84,8 @@
       "description": [
         "python-computer-craft lets Python scripts on the owner's PC control computers in the world over the home network. It is not a mod, so nothing goes in the mods folder.",
         "",
-        "One server change is needed: CC: Tweaked blocks home-network addresses by default, so its server config must allow the PC's address. Follow the pack README for the steps, then connect an in-game computer.",
+        "No server change is needed: the pack already lets in-game computers reach port 8000 on the owner's PC (192.168.0.107). Follow the pack README to start the Python server and connect an in-game computer.",
+        "If that address ever changes, the README shows which rule to update.",
         "",
         "Goal: a Python script on your PC switches a redstone output in the world, on the computer itself or through a Redstone Relay. Tick the box when it works."
       ],
@@ -160,7 +161,9 @@
       "description": [
         "A Turtle is a computer that can move, dig and build. Craft one from a Computer, a chest and iron ingots.",
         "",
-        "Put some coal in it and type refuel all, then try dance. Craft it with a Diamond Pickaxe to make a Mining Turtle, and tunnel 10 digs a tunnel for you."
+        "Put some coal in it and type refuel all, then try dance. Craft it with a Diamond Pickaxe to make a Mining Turtle.",
+        "",
+        "Careful: tunnel 10 digs a tunnel 3 wide and 2 high, starting right where the turtle sits, in the direction you faced when you placed it. Set it down facing a hillside, away from any builds."
       ],
       "tasks": [
         {"type": "item", "item": "computercraft:turtle_normal", "count": 1}

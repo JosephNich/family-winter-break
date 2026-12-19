@@ -16,6 +16,7 @@
         "Hot Air Burner: 4 Iron Sheets, a Block of Coal, 2 Andesite Alloy and a Redstone Dust.",
         "Give the burner a redstone signal to start heating, and set its max output on its value panel. Plain wool walls hold hot air too.",
         "Bigger balloons lift more. Keep the inside empty - blocks in there take up space.",
+        "Air gets thinner as you climb, so lift weakens and a ship levels off where lift matches its weight. To get over tall mountains, build a bigger balloon or fly around them.",
         "Hover over an envelope or the burner in your inventory and hold W to watch its Ponder scene."
       ],
       "tasks": [
@@ -179,6 +180,7 @@
         "",
         "Open your world map (press M), pick a far-off goal on the opposite side, and plan the route together.",
         "Pack spare fuel for the engines, snacks for the crew, and a Navigation Table pointed at your goal.",
+        "Pillager airplanes circle Pillager Outposts and Woodland Mansions, and sometimes fly past. Give them room: their pilots shoot fireworks.",
         "Late crew members can warp aboard through the airship Waystone mid-trip.",
         "Land safely, take a screenshot of the whole crew, and tick the box!"
       ],
@@ -438,7 +440,8 @@
         "Recipe: Copper Sheets, a Portable Fluid Interface, Iron Sheets, a Fluid Tank and a Chute.",
         "Fuel: Turpentine. Crush Spruce Logs into Pine Resin with Crushing Wheels, then mix the resin with water in a Mechanical Mixer. Refinery fuels like Kerosene and Diesel work too.",
         "Pipe fuel in, then power it with redstone. 8 or 27 Thrusters join into one giant 2x2 or 3x3 thruster (feed those from the back).",
-        "Rather burn coal? The Solid Fuel Thruster runs on coal, charcoal or wood."
+        "Rather burn coal? The Solid Fuel Thruster burns coal, charcoal or wood, one item at a time. Redstone only lights it: it runs at full power until that item is gone (over 3 minutes for one Coal), even with the signal off.",
+        "Careful: a running thruster's exhaust sets anyone behind it on fire and can kill up close. Keep the crew and pets out of its path, and don't aim it across a deck or walkway."
       ],
       "tasks": [
         {

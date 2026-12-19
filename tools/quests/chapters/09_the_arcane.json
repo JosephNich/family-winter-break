@@ -198,9 +198,10 @@
       "title": "Ember from the Deep",
       "subtitle": "Dig up crystals and burn them for power",
       "description": [
-        "Build an Ember Bore (it needs a Mechanical Core) and place it so its blades touch bedrock. Use hoppers to feed it coal and to pull out the Ember Shards and Crystals it digs up.",
+        "Build an Ember Bore (its recipe uses a Mechanical Core) and place it so its blades touch bedrock. Its only item port is its top face, and no hopper can pull items out of it.",
+        "Put a second Mechanical Core on top of the bore; every side of that core acts as the port. Hopper coal into the core, and a redstone-powered Item Extractor on the core pulls Ember Shards and Crystals into Item Pipes.",
         "An Ember Activator is two blocks tall. Point a hopper into the side of its bottom block to feed it the crystals, and it makes Ember, the power for every Embers machine.",
-        "To move Ember, link an Ember Emitter to an Ember Receptor by right-clicking each with the Tinker's Hammer. Emitters need a redstone signal. A Copper Cell stores Ember."
+        "To move Ember, put an Ember Emitter on the Activator's top block and link it to an Ember Receptor by right-clicking each with the Tinker's Hammer. Emitters need a redstone signal. A Copper Cell stores Ember."
       ],
       "icon": "embers:ember_activator",
       "tasks": [
@@ -259,7 +260,7 @@
         "Ritual of the Forest: lay Gold Powder in the pattern from the book, put Wooden Stands (a log and Gold Leaf) around it holding the ingredients, and grow the right sapling in the middle.",
         "First ritual: a Token of Joy (Bottled Sunlight, Gold Leaf, a flower, an apple, a torch and an iron ingot around an oak sapling). It makes two tokens.",
         "For Bottled Sunlight, craft a Bottle and Cork (a glass bottle and planks) and use it on the open air, not on a block, in the Overworld.",
-        "Second ritual: the Natural Altar (3 stone, Gold Leaf, a gold ingot and a Token of Joy, again around an oak sapling).",
+        "Second ritual: the Natural Altar (3 Stone, Gold Leaf, a gold ingot and a Token of Joy, again around an oak sapling). Use plain Stone (smelt cobblestone, or mine it with Silk Touch); cobblestone won't work.",
         "Build the frame the book shows: stone bricks, chiseled stone bricks, planks and 8 Golden Stone Bricks (Stone Bricks + Brilliant Fiber).",
         "Place an iron ingot on the altar and it slowly turns into Infused Iron."
       ],

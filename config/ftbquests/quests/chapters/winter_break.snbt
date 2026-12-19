@@ -46,7 +46,7 @@
 			tasks: [{
 				count: 4L
 				id: "28CFCE229AA91C98"
-				item: { count: 1, id: "fairylights:fairy_light" }
+				item: { count: 1, id: "fairylights:snowflake_light" }
 				type: "item"
 			}{
 				id: "45C768A4DA3A0C91"
@@ -117,6 +117,9 @@
 				id: "4053184F84717CAC"
 				item: { count: 1, id: "exposure:photograph_frame" }
 				type: "item"
+			}{
+				id: "7C06F36DCC7753AF"
+				type: "checkmark"
 			}]
 			x: 12.0d
 			y: 0.0d

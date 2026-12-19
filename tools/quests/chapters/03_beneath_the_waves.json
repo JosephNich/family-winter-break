@@ -66,7 +66,7 @@
       "description": [
         "Mount a Boat Engine at the back of your ship with its propeller in the water.",
         "Sneak + right-click it to add fuel like coal, then right-click to take the tiller.",
-        "Hold right-click and move the mouse to set your speed. Sneak to let go."
+        "At the tiller, hold W to go forward, S to back up, and A or D to steer. Hold right-click and move the mouse to set the speed limit. Sneak to let go."
       ],
       "tasks": [
         {"type": "item", "item": "create_high_seas:boat_engine", "count": 1}
@@ -154,7 +154,7 @@
         "It gets dark down there. A Sonar maps the sea floor, rocks and other ships around you.",
         "On the same sub as an Onboard Computer it adds a map page and an Autopilot that follows the sea floor.",
         "A Pressure Barometer shows how hard the water is pressing on your hull.",
-        "Name the little fish inside the Barometer with a Name Tag to get a deep-sea buddy!"
+        "Name the little fish inside the Pressure Barometer with a Name Tag to get a deep-sea buddy!"
       ],
       "tasks": [
         {"type": "item", "item": "create_submarine:sonar", "count": 1},
@@ -169,10 +169,10 @@
       "title": "Fresh Air",
       "subtitle": "Your crew needs to breathe",
       "description": [
-        "Pipe water into an Electrolyzer and it makes Oxygen.",
+        "Pipe water into an Electrolyzer to make Oxygen. It starts switched off: right-click it with an empty hand and click the I (on) button.",
         "No electricity? Put a Shaft in its module slot and spin it. The Electrolyzer makes its own power from the rotation!",
         "Pipe the Oxygen to an Oxygen Diffuser and give the diffuser a redstone signal. It fills your sealed sub with breathable air.",
-        "Bigger subs use more oxygen."
+        "The diffuser uses 50 mB of Oxygen a second, whatever the size of your sub. A Shaft-powered Electrolyzer keeps up at 16 RPM or faster."
       ],
       "tasks": [
         {"type": "item", "item": "create_submarine:electrolyzer", "count": 1},
@@ -264,7 +264,8 @@
       "description": [
         "Aquathorns are small, gentle ancestors of the Guardians, and they only live inside Ocean Monuments.",
         "Swim in, scoop one into a Water Bucket and carry it all the way home.",
-        "They are rare. If none show up, wait nearby for a while or try another monument in open deep ocean.",
+        "Guardians live inside and shoot lasers. Wear your diving gear, go in with full health and swim back to your sub if you get hurt.",
+        "They are rare. If none show up, wait in your sub nearby for a while, then look again, or try another monument in open deep ocean.",
         "",
         "Build it a cozy aquarium. Your crew has been to the bottom of the sea and back!"
       ],

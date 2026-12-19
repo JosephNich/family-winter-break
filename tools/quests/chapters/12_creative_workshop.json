@@ -1,0 +1,229 @@
+{
+  "slug": "creative_workshop",
+  "order": 12,
+  "title": "The Creative Workshop",
+  "subtitle": "Turn hard-won treasure into machines that never run out",
+  "icon": "create_creative:creative_core",
+  "quests": [
+    {
+      "key": "crafter_wall",
+      "title": "The Crafter Wall",
+      "subtitle": "Every recipe here is a big 5x5 Mechanical Crafting job",
+      "description": [
+        "Welcome to the endgame! Every creative recipe in this chapter is a 5x5 Mechanical Crafting recipe with empty corners, so you need at least 21 Mechanical Crafters.",
+        "",
+        "One Electron Tube, one Brass Casing and one Crafting Table make 3 crafters.",
+        "Build a 5x5 wall without the four corners, use a Wrench so every arrow leads to one exit, and give the wall rotation.",
+        "",
+        "Not sure how? Hold W over a Mechanical Crafter to watch its Ponder scenes."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:mechanical_crafter", "count": 21, "title": "21 Mechanical Crafters"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "x": 0, "y": -2
+    },
+    {
+      "key": "brass_and_precision",
+      "title": "Brass and Precision",
+      "subtitle": "Parts that go into every creative machine",
+      "description": [
+        "Every creative recipe here uses 2 Blocks of Brass. The Creative Core and the Creative Motor also need 4 Precision Mechanisms each.",
+        "",
+        "Precision Mechanisms come from a sequenced assembly line: Deployers add a Cogwheel, a Large Cogwheel and an Iron Nugget to a Golden Sheet, five times around.",
+        "Some tries fail and drop scraps instead, so make a few extra."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:brass_block", "count": 2},
+        {"type": "item", "item": "create:precision_mechanism", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["crafter_wall"],
+      "x": 2, "y": -2
+    },
+    {
+      "key": "sturdy_sheets",
+      "title": "Sturdy Sheets",
+      "subtitle": "Obsidian, lava and a lot of pressing",
+      "description": [
+        "Each creative recipe needs 8 Sturdy Sheets, and so does each Creative Core. Time for a small production line!",
+        "",
+        "Crush Obsidian with Crushing Wheels to get Powdered Obsidian. Then send it down a sequenced assembly belt: a Spout pours in lava, then two Mechanical Presses in a row each press it once."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:sturdy_sheet", "count": 8}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["brass_and_precision"],
+      "x": 4, "y": -2
+    },
+    {
+      "key": "netherite_blocks",
+      "title": "Netherite Blocks",
+      "subtitle": "Dig deep in the Nether",
+      "description": [
+        "Every creative recipe needs 2 Blocks of Netherite, and so does every Creative Core. That is a lot of Ancient Debris!",
+        "",
+        "Mine Ancient Debris low in the Nether and smelt it into Netherite Scrap. Craft 4 scrap with 4 Gold Ingots for one Netherite Ingot, and 9 ingots make a block."
+      ],
+      "tasks": [
+        {"type": "item", "item": "minecraft:netherite_block", "count": 2}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "x": 0, "y": 2
+    },
+    {
+      "key": "nether_stars",
+      "title": "Stars from the Wither",
+      "subtitle": "A family boss night",
+      "description": [
+        "Each Creative Core needs 4 Nether Stars, and the only way to get one is to defeat the Wither.",
+        "",
+        "Wither Skeletons in Nether Fortresses sometimes drop their skulls. Build the Wither from 4 Soul Sand and 3 skulls far away from home, then face it together with good armor and plenty of food.",
+        "Each Wither drops one Nether Star."
+      ],
+      "tasks": [
+        {"type": "item", "item": "minecraft:nether_star", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["netherite_blocks"],
+      "x": 2, "y": 2
+    },
+    {
+      "key": "heart_of_the_sea",
+      "title": "Heart of the Sea",
+      "subtitle": "X marks the spot",
+      "description": [
+        "Each Creative Core also needs a Heart of the Sea. You only find them in Buried Treasure chests.",
+        "",
+        "Look for treasure maps in shipwreck and ocean ruin chests, travel to the X and dig down. An Explorer's Compass can search for Buried Treasure too."
+      ],
+      "tasks": [
+        {"type": "item", "item": "minecraft:heart_of_the_sea", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["nether_stars"],
+      "x": 4, "y": 2
+    },
+    {
+      "key": "creative_core",
+      "title": "The Creative Core",
+      "subtitle": "The heart of every creative machine",
+      "description": [
+        "Load your crafter wall with 8 Sturdy Sheets, 4 Nether Stars, 4 Precision Mechanisms, 2 Blocks of Brass, 2 Blocks of Netherite and a Heart of the Sea in the middle.",
+        "Look up the exact pattern in JEI (press R over the Creative Core).",
+        "",
+        "Every creative machine in this chapter needs its own Core, so pick the machine you want most and start there."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_creative:creative_core", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["sturdy_sheets", "heart_of_the_sea"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "cakes_and_burners",
+      "title": "Cakes and Burners",
+      "subtitle": "A treat for your blazes",
+      "description": [
+        "The Creative Blaze Cake needs 4 Blaze Cakes and 4 Blaze Burners.",
+        "",
+        "Blaze Cake: press an Egg, Sugar and Cinder Flour (crushed Netherrack) together in a Basin to get a Blaze Cake Base, then fill it with lava from a Spout.",
+        "Blaze Burner: right-click a Blaze or a Blaze Spawner with an Empty Blaze Burner."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:blaze_cake", "count": 4},
+        {"type": "item", "item": "create:blaze_burner", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["creative_core"],
+      "x": 7.5, "y": -4
+    },
+    {
+      "key": "creative_blaze_cake",
+      "title": "Creative Blaze Cake",
+      "subtitle": "Fuel forever",
+      "description": [
+        "Mechanical Craft it from a Creative Core, 4 Blaze Cakes, 4 Blaze Burners, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite.",
+        "",
+        "Use it on a Blaze Burner and that burner never needs fuel again. Use it again to change the heat level."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:creative_blaze_cake", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["cakes_and_burners"],
+      "x": 10, "y": -4
+    },
+    {
+      "key": "creative_crate",
+      "title": "Creative Crate",
+      "subtitle": "An endless supply of one item",
+      "description": [
+        "Mechanical Craft it from a Creative Core, 4 Chutes, 4 Item Vaults, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite.",
+        "",
+        "Put an item in its filter slot and anything pulling from the crate gets an endless supply. Items pushed into it are deleted.",
+        "Next to a Schematicannon it supplies every block a schematic needs. Perfect for giant builds!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:creative_crate", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["creative_core"],
+      "x": 8.5, "y": -2
+    },
+    {
+      "key": "steam_engines",
+      "title": "Four Steam Engines",
+      "subtitle": "The motor is built from engines",
+      "description": [
+        "The Creative Motor is built from 4 Steam Engines.",
+        "",
+        "Craft each one from a Golden Sheet on top, Andesite Alloy in the middle and a Block of Copper on the bottom."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:steam_engine", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["creative_core"],
+      "x": 8.5, "y": 0
+    },
+    {
+      "key": "creative_fluid_tank",
+      "title": "Creative Fluid Tank",
+      "subtitle": "A bottomless tank",
+      "description": [
+        "Mechanical Craft it from a Creative Core, 4 Fluid Tanks, 2 Water Buckets, 2 Lava Buckets, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite.",
+        "",
+        "Right-click it with a bucket of any fluid to set it. Pipes can then pull that fluid out forever, and any fluid pushed back in is deleted."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:creative_fluid_tank", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["creative_core"],
+      "x": 8.5, "y": 2
+    },
+    {
+      "key": "creative_motor",
+      "final": true,
+      "title": "Endless Power",
+      "subtitle": "The crown of the Creative Workshop",
+      "description": [
+        "Mechanical Craft the Creative Motor from a Creative Core, 4 Steam Engines, 4 Precision Mechanisms, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite.",
+        "",
+        "Place it, then hold right-click on its panel and move the mouse to pick a speed. It spins forever without any fuel and has power to spare for your biggest machines.",
+        "",
+        "Hoping for a creative thruster too? The Creative Rocket Thruster and the other creative thrusters have no survival recipe in this pack, so this motor is the crown of your workshop."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:creative_motor", "count": 1, "title": "Craft a Creative Motor"},
+        {"type": "observe", "block": "create:creative_motor", "title": "Place it and watch it spin"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["steam_engines"],
+      "x": 11, "y": 0
+    }
+  ]
+}

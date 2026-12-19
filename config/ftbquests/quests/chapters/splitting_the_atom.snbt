@@ -1,0 +1,270 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "splitting_the_atom"
+	group: ""
+	icon: { id: "createnuclear:uranium_rod" }
+	id: "0EC8AFAD2D853D6D"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "createnuclear:uranium_ore" }
+			id: "734D70BBEE5BFB7A"
+			rewards: [{ id: "2E416382C1CBE226", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "4E5D02F7BE38D2DA"
+				item: { count: 1, id: "createnuclear:raw_uranium" }
+				type: "item"
+			}{
+				id: "6D07C7A1C1AABF8D"
+				item: { count: 1, id: "createnuclear:uranium_powder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["734D70BBEE5BFB7A"]
+			id: "3D63DB96B0BDFD6E"
+			rewards: [{ id: "7ECB232FD1FE3E88", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "1EAB14A80EF1CF56"
+				item: { count: 1, id: "createnuclear:default_anti_radiation_helmet" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["734D70BBEE5BFB7A"]
+			id: "78CA9F2F0F615301"
+			rewards: [{ id: "292684A1550F7239", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "7DD185F37B5A8C88"
+				item: { count: 1, id: "createnuclear:yellowcake" }
+				type: "item"
+			}{
+				id: "71932F17FA7189CA"
+				item: { count: 1, id: "createnuclear:uranium_bucket" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "7CADC59AAE415361"
+			rewards: [{ id: "766CC3EB7EB8510E", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 2L
+				id: "035FED097AF8B46E"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["78CA9F2F0F615301", "7CADC59AAE415361"]
+			icon: { id: "createnuclear:enriching_campfire" }
+			id: "7643893FFC444372"
+			rewards: [{ id: "7C33386C8520FB01", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "380ADD0A21EBAB4B"
+				item: { count: 1, id: "createnuclear:enriched_soul_soil" }
+				type: "item"
+			}{
+				id: "474721E71790EC75"
+				item: { count: 1, id: "createnuclear:enriched_yellowcake" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: { id: "createnuclear:graphite_rod" }
+			id: "70E937744A97E004"
+			rewards: [{ id: "74BC708409700DF8", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "33E2D152372B8967"
+				item: { count: 1, id: "createnuclear:graphene" }
+				type: "item"
+			}{
+				count: 2L
+				id: "735D943BA79E6F72"
+				item: { count: 1, id: "createnuclear:graphite_rod" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D63DB96B0BDFD6E"]
+			id: "3B8184FF329927C1"
+			rewards: [{ id: "1AA39061605EF5E6", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "2917034FEF362CC0"
+				item: { count: 1, id: "createnuclear:default_anti_radiation_chestplate" }
+				type: "item"
+			}{
+				id: "7D25C1676FF27112"
+				item: { count: 1, id: "createnuclear:default_anti_radiation_leggings" }
+				type: "item"
+			}{
+				id: "2457AC7FCBF6574B"
+				item: { count: 1, id: "createnuclear:default_anti_radiation_boots" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7643893FFC444372", "3B8184FF329927C1"]
+			id: "22F03AEFCD7F06E5"
+			rewards: [{ id: "5B5CC4014BD5FE59", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "27D170041BEFF9E4"
+				item: { count: 1, id: "createnuclear:uranium_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70E937744A97E004"]
+			id: "3EEF962F8E2FE93D"
+			rewards: [{ id: "4F94266C39D1D595", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 64L
+				id: "21C76E07FE04C794"
+				item: { count: 1, id: "createnuclear:reactor_casing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3EEF962F8E2FE93D"]
+			icon: { id: "createnuclear:reactor_core" }
+			id: "05B5731A093F234A"
+			rewards: [{ count: 2, id: "0EBB0FBD9030CB55", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 19L
+				id: "5D883B7238136103"
+				item: { count: 1, id: "createnuclear:reactor_frame" }
+				type: "item"
+			}{
+				count: 40L
+				id: "06A77B71DB471E2D"
+				item: { count: 1, id: "createnuclear:reactor_cooler" }
+				type: "item"
+			}{
+				count: 5L
+				id: "7FF0297A4D499192"
+				item: { count: 1, id: "createnuclear:reactor_core" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3EEF962F8E2FE93D"]
+			id: "12E8414C4E4E4E97"
+			rewards: [{ id: "28328B5691300230", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "2C6AAA3EB60C6A5E"
+				item: { count: 1, id: "createnuclear:reactor_controller" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["05B5731A093F234A", "12E8414C4E4E4E97"]
+			icon: { id: "createnuclear:reactor_frame" }
+			id: "27EE85E818A64BA4"
+			rewards: [{ count: 2, id: "1049F73FCC27BCBC", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "3BFF7994F95BA4D1"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createnuclear:reactor_rod_input"
+				type: "observation"
+			}{
+				id: "6F859960E7146172"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createnuclear:reactor_fluid_input"
+				type: "observation"
+			}{
+				id: "6ECBD7DF322F48EC"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createnuclear:reactor_output"
+				type: "observation"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["22F03AEFCD7F06E5", "27EE85E818A64BA4"]
+			id: "5AF54AD4434D9E58"
+			rewards: [{ id: "485D4B2BAD2EBC6B", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "42DBE48AC5CF8885"
+				item: { count: 1, id: "createnuclear:reactor_blueprint_item" }
+				type: "item"
+			}{
+				id: "4BC91E581FC86149"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5AF54AD4434D9E58"]
+			icon: { id: "createnuclear:reactor_alarm" }
+			id: "14958A7F2860A4D8"
+			rewards: [{ id: "1787E488604D5D89", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "50E1FB42EB893744"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createnuclear:reactor_alarm"
+				type: "observation"
+			}{
+				id: "03A0E0423B7D9D44"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14958A7F2860A4D8"]
+			icon: { id: "minecraft:clock" }
+			id: "40AC5D63447D1252"
+			rewards: [{ count: 8, id: "757D0AEF892559E2", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0E40FB0CECEF3C34"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createnuclear:reactor_controller"
+				type: "observation"
+			}{
+				id: "587DA59AA78A1B22"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+}

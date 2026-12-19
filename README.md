@@ -25,6 +25,12 @@ You do this once per computer. After that, every launch updates the pack by itse
 
 **Updating:** nothing to do. Each launch checks the pack and downloads only what changed. If the server says your mods don't match, close the game and launch it again.
 
+## Playing
+
+- **Quest book:** click **Quests** at the top left of your inventory screen. You can also set a key for **Open Quests** in Controls. Every quest is optional and pays coins.
+- **Family team:** one person clicks **My Team** at the top left of the inventory, makes a party and invites everyone. The party shares quest progress, and its members can use each other's claimed land.
+- **Sleeping:** getting into a bed only rests. Click **Sleep** (or press Enter) to count. When three of five players are sleeping, the night skips.
+
 ## Set up the server (pack owner)
 
 The server installs from the same pack URL, skipping the mods that only run on a PC.

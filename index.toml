@@ -21,6 +21,70 @@ file = "config/embers-common.toml"
 hash = "b22ec871be967cf852cf61e97d9ff9d1765adf45c315f806ca520c8448d6577b"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/beneath_the_waves.snbt"
+hash = "0c2ae474bd36e029317594f4116507086077db10e5821c2aa8e898cdb34f5c7e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/creative_workshop.snbt"
+hash = "b515090d6708f95cc3b62c2e1acdddd5bf45e0a7c81d2600c850c0f74b53cb23"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/getting_rolling.snbt"
+hash = "60bc0c97762771e7851f0afa9ed894f7900481e26898d979d488e4afe1afbc2a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hearth_and_home.snbt"
+hash = "6d8cba59122ad06f13d1c08b963740368f91e0ac28f26eaae78af4b84f6a87b6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/off_the_ground.snbt"
+hash = "5ca5e690ba0c5463102af2b1d36403641cf8a0a2f12bf5b47b0ae80341ec932a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/splitting_the_atom.snbt"
+hash = "8871763e63f64c0fad75957fdd01d6fcc324fbff80484733596b558d6369e492"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/strike_oil.snbt"
+hash = "8a87741d26db6b736b41f1660f2284ad296f25fb55d17dec5725a644d8037947"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/the_arcane.snbt"
+hash = "324231e2b7508a7480b1c0d1a1a4974452c61652668a223a8a0fad4829fbee7a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/the_farmhouse.snbt"
+hash = "24d4607123c9217b5d76d3c052ebb26077beaa0d7c0b6cb7c4c8044efa8cda1f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/to_the_moon.snbt"
+hash = "3620031ebcccd76a6254611f18dc1da9675f27c4eabf491001e1a7d708cc257f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/welcome.snbt"
+hash = "168b9c4756f2892818b9e4a666ce6d1ce66befc5b219532bdb2783f584a277ce"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/winter_break.snbt"
+hash = "1c9626e969eac5381769a37c53fbc18d2d52d79ac0d66b695813f61fdf92c04f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/write_the_code.snbt"
+hash = "cc5f76ae547bc89054738a42a398d157c578a7b6b1a368fe930506c57377378b"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "9e9018497da6ebc773deb2d8b65643da0da6a37f9abaee5c7a990228104fa4a3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "5601a757f54920911aeaea2c40f0fa894a8303ea9cdaf879097a9e6abf60d9c7"
+
+[[files]]
 file = "config/minecolonies-server.toml"
 hash = "819180b2a2af9537984450aaee698b788d177144eb6f325cead7ff403b215e33"
 

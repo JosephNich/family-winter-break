@@ -1,0 +1,285 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_arcane"
+	group: ""
+	icon: { id: "ars_nouveau:novice_spell_book" }
+	id: "256807A33E6B5067"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "ars_nouveau:novice_spell_book" }
+			id: "5F5E18CAAD6AA4C2"
+			rewards: [{ id: "2C4A5C7D3197A8A8", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "534AD329FF733BDC"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}{
+				id: "12DE70376138E97D"
+				item: { count: 1, id: "ars_nouveau:worn_notebook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5F5E18CAAD6AA4C2"]
+			icon: { id: "ars_nouveau:source_gem" }
+			id: "4268B25568DB76E1"
+			rewards: [{ id: "67BF05E34B3B3A1D", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "59656FA041F65807"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ars_nouveau:imbuement_chamber"
+				type: "observation"
+			}{
+				count: 4L
+				id: "4AEB36E3503636E1"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4268B25568DB76E1"]
+			icon: { id: "ars_nouveau:starbuncle_charm" }
+			id: "1A32EB25FF25C33B"
+			rewards: [{ id: "6EC46375D6CDB2E0", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "443E99A490980C4C"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ars_nouveau:enchanting_apparatus"
+				type: "observation"
+			}{
+				id: "3E2AB41FC0A73E41"
+				item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1A32EB25FF25C33B"]
+			icon: { id: "ars_nouveau:warp_scroll" }
+			id: "3B033AF874D63684"
+			rewards: [{ count: 2, id: "6F300A52A62747D9", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "3EB056AC3EC484D8"
+				item: { count: 1, id: "ars_nouveau:warp_scroll" }
+				type: "item"
+			}{
+				id: "7736D4621E664ACE"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ars_nouveau:portal"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			icon: { id: "malum:spirit_altar" }
+			id: "36EB877EF45841E9"
+			rewards: [{ id: "5DB34DDD37A0165A", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "3E37602115E3E4D5"
+				item: { count: 1, id: "malum:crude_scythe" }
+				type: "item"
+			}{
+				id: "70A11C126485BBDF"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "malum:spirit_altar"
+				type: "observation"
+			}{
+				id: "6D633F0B8689B239"
+				item: { count: 1, id: "malum:hex_ash" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["36EB877EF45841E9"]
+			icon: { id: "malum:runewood_totem_base" }
+			id: "0A767FFF32E481E6"
+			rewards: [{ count: 2, id: "55A512118D7B34A5", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "286C0E4A0922A3C2"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "malum:runewood_totem_base"
+				type: "observation"
+			}{
+				id: "422999CAE4D7378D"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "malum:runewood_totem_pole"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			icon: { id: "hexcasting:staff/oak" }
+			id: "56C0164BD9167508"
+			rewards: [{ id: "364D5D9B59DE90F8", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "4EE889F7D8A02666"
+				item: { count: 1, id: "hexcasting:charged_amethyst" }
+				type: "item"
+			}{
+				id: "72E4F8EE1B1F9654"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "hexcasting:conjured_light"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["56C0164BD9167508"]
+			icon: { id: "hexcasting:trinket" }
+			id: "35975CAE11C5F705"
+			rewards: [{ id: "3B4C2F3DA6F4FB53", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "6A677F543C3CD7CB"
+				item: { count: 1, id: "hexcasting:trinket" }
+				type: "item"
+			}{
+				id: "3759A7280B50C5F9"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			icon: { id: "embers:caminite_bricks" }
+			id: "7D811A95BCA4DB02"
+			rewards: [{ id: "24300FBB83395EA1", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 8L
+				id: "2D6B7596F95922A0"
+				item: { count: 1, id: "embers:caminite_brick" }
+				type: "item"
+			}{
+				id: "707B3AB4D93AA10B"
+				item: { count: 1, id: "embers:tinker_hammer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7D811A95BCA4DB02"]
+			icon: { id: "embers:ember_activator" }
+			id: "5B843A63BD5842B3"
+			rewards: [{ id: "3C13B70AFB3221E3", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "037259352F668069"
+				item: { count: 1, id: "embers:ember_bore" }
+				type: "item"
+			}{
+				id: "26788657E637C249"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "embers:ember_activator"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B843A63BD5842B3"]
+			icon: { id: "embers:dawnstone_ingot" }
+			id: "1DB531AA8AF3A4D2"
+			rewards: [{ count: 2, id: "5A6A9B0E4A44A353", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "20706C2B38A35869"
+				item: { count: 1, id: "embers:dawnstone_ingot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			icon: { id: "naturesaura:gold_leaf" }
+			id: "441482DEF6667D8E"
+			rewards: [{ id: "5F3CC673F39E0BD7", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "1E6695DE79518650"
+				item: { count: 1, id: "naturesaura:gold_leaf" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["441482DEF6667D8E"]
+			icon: { id: "naturesaura:nature_altar" }
+			id: "02007659A17EC4AF"
+			rewards: [{ id: "30D594745380E833", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "2D5C27E24A1354E7"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "naturesaura:nature_altar"
+				type: "observation"
+			}{
+				id: "6A1EF448893E3C2B"
+				item: { count: 1, id: "naturesaura:infused_iron" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["02007659A17EC4AF"]
+			icon: { id: "naturesaura:flower_generator" }
+			id: "67E05EE837A22B2B"
+			rewards: [{ id: "0960EBCC01A99B6F", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "37456712E4B3D45C"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "naturesaura:flower_generator"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3B033AF874D63684", "0A767FFF32E481E6", "35975CAE11C5F705", "1DB531AA8AF3A4D2", "67E05EE837A22B2B"]
+			icon: { id: "ars_nouveau:archmage_spell_book" }
+			id: "21BE6A983304E1A6"
+			rewards: [{ count: 8, id: "772DA8E2BEA40160", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "369A0CEF21F18058"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+}

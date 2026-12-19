@@ -1,0 +1,279 @@
+{
+  "slug": "hearth_and_home",
+  "order": 10,
+  "title": "Hearth and Home",
+  "subtitle": "Cozy homes, bright lights and a town full of neighbors",
+  "icon": "minecolonies:blockhuttownhall",
+  "quests": [
+    {
+      "key": "builders_kit",
+      "title": "Builder's Kit",
+      "subtitle": "Two handy tools for every builder",
+      "description": [
+        "Every builder needs a good kit. These two make building faster - and a lot more fun.",
+        "",
+        "Iron Wand: an iron ingot on top of two sticks in a diagonal line. Right-click the side of a wall or floor to add up to 27 blocks at once, using matching blocks from your inventory.",
+        "Look the wand up in JEI to read all its tricks, including how to undo a mistake.",
+        "",
+        "Chalk: craft it from a block of Calcite (found around amethyst geodes). Right-click any block to draw an arrow - great for marking the way home or planning where walls go.",
+        "Craft Chalk with a dye to change its color. Sleep in one spot three nights in a row to learn the house symbol, then sneak + right-click a block to pick it from the symbol menu!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "constructionwand:iron_wand", "count": 1},
+        {"type": "item", "item": "chalk:chalk", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "effortless_building",
+      "title": "Effortless Building",
+      "subtitle": "Walls, floors and domes in a couple of clicks",
+      "description": [
+        "Hold Left Alt (Option on a Mac) to open the Build Modes wheel: Line, Wall, Floor, Cube, Circle, Sphere, Dome and more.",
+        "Pick a mode and hold a block. Right-click where the shape starts, aim where it should end, and right-click again to build it all at once. Pick Disable on the wheel to go back to normal.",
+        "Open Modifier Settings from the wheel for Mirror and Array - they copy everything you place, perfect for matching towers. Oops? Undo is on the wheel too.",
+        "",
+        "Now craft the Randomizer Tool: a flower with iron ingots above it and on both sides, and redstone below. Shift + right-click to pick up to 9 blocks for its mix, then scroll to set how often each appears.",
+        "Right-click places a random block from the mix (keep those blocks in your inventory) - great for paths, old stone walls and forest floors that don't look like a checkerboard."
+      ],
+      "tasks": [
+        {"type": "item", "item": "effortlessbuilding:randomizer_tool", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["builders_kit"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "deco_bricks",
+      "title": "Bricks in Every Color",
+      "subtitle": "Create Deco bricks give walls some character",
+      "description": [
+        "Red bricks are nice. Pearl, Scarlet, Blue, Dean and Verdant bricks are nicer!",
+        "Put one block of Create's colored stone in the middle of 8 Brick items (smelted from clay) to get 4 fancy bricks. Limestone makes Pearl, Crimsite Scarlet, Asurine Blue, Ochrum Dean and Veridium Verdant.",
+        "Those stones show up in thick, colorful bands underground. Limestone also forms where lava touches liquid honey.",
+        "A Stonecutter turns them into long, short, tiled and corner patterns, and a furnace makes cracked bricks.",
+        "Any color is great for building - this quest asks for 8 Pearl Bricks."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createdeco:pearl_bricks", "count": 8}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["effortless_building"],
+      "x": 4, "y": -2
+    },
+    {
+      "key": "roofs_windows_bridges",
+      "title": "Roofs, Windows and Bridges",
+      "subtitle": "Give your house a proper shape",
+      "description": [
+        "Flat roofs and empty holes for windows? Not in this family!",
+        "Oak Roof: two oak logs in a little stair shape plus a stick makes 2. Matching top, steep and attic pieces finish the job. Stone and terracotta roofs come from the Stonecutter.",
+        "Windows: a glass block inside 8 sticks makes 4 Window Bases, and 4 Window Bases around an oak log make 4 Resizeable Oak Windows. Three trapdoors in a column make Shutters.",
+        "Rope Bridge: 2 string over 3 oak slabs makes 4 pieces - perfect for crossing a river or reaching a treehouse.",
+        "Every wood type has its own version (check JEI), but this quest checks for the oak ones."
+      ],
+      "tasks": [
+        {"type": "item", "item": "mcwroofs:oak_roof", "count": 4},
+        {"type": "item", "item": "mcwwindows:oak_window", "count": 4},
+        {"type": "item", "item": "mcwbridges:rope_oak_bridge", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["deco_bricks"],
+      "x": 6, "y": -2
+    },
+    {
+      "key": "copycats",
+      "title": "Copycat Blocks",
+      "subtitle": "Any block in any shape",
+      "description": [
+        "Wish your favorite block came as a slope, a beam or a thin layer? Copycats make it happen.",
+        "Put a Zinc Ingot in a Stonecutter to get Copycat pieces: slopes, stairs, beams, boards, layers and lots more. One ingot makes 2 Copycat Slopes.",
+        "Place a Copycat, then right-click it with any full block to make it look just like that block. A Wrench takes the block back out.",
+        "Smooth slopes make great roofs, hills and sculptures."
+      ],
+      "tasks": [
+        {"type": "item", "item": "copycats:copycat_slope", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["roofs_windows_bridges"],
+      "x": 8, "y": -2
+    },
+    {
+      "key": "town_hall",
+      "title": "Found a Colony",
+      "subtitle": "Start a town with colonists of your own",
+      "icon": "minecolonies:blockhuttownhall",
+      "description": [
+        "Time to start a real town, with colonists who live and work there!",
+        "Craft a Supply Camp (5 chests in a U shape) and right-click it on flat, open ground. Living by the sea? A Supply Ship (5 boats in a U shape) goes on open water instead.",
+        "You can pick your colony's building style before placing it. Look in the camp's racks, chests and barrels for a Town Hall block and a Build Tool.",
+        "Right-click the ground with the Build Tool, find the Town Hall, move it with the arrow buttons and click the checkmark to place it. Colonists will soon start arriving.",
+        "Pick the spot together - the Town Hall is the heart of your colony!",
+        "Need another Build Tool? Cobblestone above two sticks in a diagonal line. The Stone Wand uses the same recipe, so use the small switch button by the output slot if the wrong one appears."
+      ],
+      "tasks": [
+        {"type": "observe", "block": "minecolonies:blockhuttownhall", "title": "Place the Town Hall"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["effortless_building"],
+      "x": 5, "y": 0
+    },
+    {
+      "key": "builders_hut",
+      "title": "Hire a Builder",
+      "subtitle": "The colonist who builds everything else",
+      "icon": "minecolonies:blockhutbuilder",
+      "description": [
+        "Your Builder constructs every other building in the colony, so this hut comes first.",
+        "Craft it: planks all around a wooden door, with the Build Tool in the top middle. The Build Tool is not used up.",
+        "Place it with the Build Tool just like the Town Hall. Then right-click the hut, open Build Options and click Build Building. The Required Resources tab shows what to bring your Builder.",
+        "Once the hut is done, have your Builder build the Town Hall too."
+      ],
+      "tasks": [
+        {"type": "observe", "block": "minecolonies:blockhutbuilder", "title": "Place a Builder's Hut"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["town_hall"],
+      "x": 7.5, "y": 0
+    },
+    {
+      "key": "residences",
+      "title": "Room for Everyone",
+      "subtitle": "Homes for your colonists",
+      "icon": "minecolonies:blockhutcitizen",
+      "description": [
+        "Colonists need beds, and new colonists only move in when there is a free one.",
+        "Each Residence holds one colonist per level, up to five at level 5.",
+        "Craft one: planks all around a torch, with the Build Tool in the top middle. Place a few and keep your Builder busy.",
+        "Upgrade them as your Builder's Hut levels up. Bigger homes make happier colonists!",
+        "Make the street pretty too: flower boxes, lamps and lights turn a row of houses into a neighborhood."
+      ],
+      "tasks": [
+        {"type": "observe", "block": "minecolonies:blockhutcitizen", "title": "Place a Residence"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["builders_hut"],
+      "x": 10, "y": 0
+    },
+    {
+      "key": "little_touches",
+      "title": "Little Touches",
+      "subtitle": "Small details that make a house feel lived in",
+      "icon": "supplementaries:flower_box",
+      "description": [
+        "Supplementaries is full of small things that make a house feel like home.",
+        "Flower Box: a block of dirt in a tray of 5 wooden slabs makes 2. Put one under a window and plant flowers in it - even tall ones fit.",
+        "Way Sign: craft an Oak Sign into 2 Oak Way Signs (other woods work the same way). Set one on a fence post by the road and write where it leads - home, the farm, the colony!",
+        "Lanterns can hang on walls too: just place one against the side of a block.",
+        "More to try: Timber Frames, Item Shelves, Notice Boards, Awnings, Doormats and Clock Blocks."
+      ],
+      "tasks": [
+        {"type": "observe", "block": "supplementaries:flower_box", "title": "Place a Flower Box"},
+        {"type": "item", "item": "supplementaries:way_sign_oak", "count": 1, "title": "Oak Way Sign"},
+        {"type": "observe", "block": "amendments:wall_lantern", "title": "Hang a lantern on a wall"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["effortless_building"],
+      "x": 4, "y": 2
+    },
+    {
+      "key": "cage_lamps",
+      "title": "Cage Lamps",
+      "subtitle": "Warm light for porches and paths",
+      "description": [
+        "Light up porches, paths and the town square with Cage Lamps.",
+        "Stack an iron nugget on top, a torch in the middle and an Iron Sheet at the bottom. Iron Sheets come from pressing iron ingots with a Mechanical Press.",
+        "No press yet? Ask your family's Create engineer for a stack of sheets!",
+        "Swap the torch for a redstone torch, a soul torch or glow berries to get red, blue or green light. Copper, zinc, brass and andesite versions match other metals.",
+        "This quest asks for 4 Yellow Iron Cage Lamps - the plain torch kind."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createdeco:yellow_iron_lamp", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["little_touches"],
+      "x": 6, "y": 2
+    },
+    {
+      "key": "make_it_cozy",
+      "title": "Make It Cozy",
+      "subtitle": "Somewhere to sit and somewhere to nap",
+      "description": [
+        "A house becomes a home when there is somewhere comfy to sit.",
+        "Chairs: a wooden slab, a plank and a wool block, anywhere in the grid. Red wool makes a Red Chair. Right-click to sit; a Wrench toggles the armrests and back.",
+        "Cushions: a plank and a wool block make 2 soft, bouncy Cushions.",
+        "Hammock Cloth: white wool in the middle, string on both sides, and a stick above and below. This quest wants 2 Red Chairs and a White Hammock Cloth.",
+        "Hang it between two Rope and Nails (4 string and an iron ingot make 2) placed facing each other, then nap the afternoon away.",
+        "Going camping? Three wool in a column make a Sleeping Bag. Crouch and use it to lay it down."
+      ],
+      "tasks": [
+        {"type": "item", "item": "interiors:red_chair", "count": 2},
+        {"type": "item", "item": "comforts:hammock_white", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["cage_lamps"],
+      "x": 8, "y": 2
+    },
+    {
+      "key": "fairy_lights",
+      "title": "Fairy Lights",
+      "subtitle": "Make the town sparkle for the holidays",
+      "description": [
+        "Nothing says winter break like twinkly lights strung across the street!",
+        "Fairy Lights: a dye in the center with iron ingots above it and on both sides, and a glass pane below. You get 4 lights in the dye's color.",
+        "Hanging Lights: iron ingot, string, iron ingot in a row. Put your Fairy Lights in the same grid to thread them on.",
+        "Right-click a fence post with the Hanging Lights, walk to another fence post and right-click it to string them up.",
+        "Want more? Star, snowflake and heart lights, Pennant Bunting and Vine Garlands (a vine between two iron ingots) are all in JEI."
+      ],
+      "tasks": [
+        {"type": "item", "item": "fairylights:fairy_light", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["make_it_cozy"],
+      "x": 10, "y": 2
+    },
+    {
+      "key": "family_photo",
+      "title": "Say Cheese!",
+      "subtitle": "Take, develop and print a photo",
+      "description": [
+        "Snap a picture of your house, your town or the whole family!",
+        "Camera: a lever, a button, six iron ingots and a glass pane. Black and White Film: iron, bone meal, gunpowder and dried kelp.",
+        "Sneak + right-click with the Camera to open it and load the film. Right-click to look through it, then right-click again to snap!",
+        "Take the film out the same way and craft it with a Water Bottle to develop it. (Color film needs three potions instead - see JEI.)",
+        "Print in a Lightroom (iron trapdoor, redstone torch and planks) using Paper and Black Dye. It needs bright light above it, so keep a lantern right next to it.",
+        "Hang your best shots in a Photograph Frame. A Camera Stand and the self-timer get everyone in the picture!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "exposure:camera", "count": 1},
+        {"type": "item", "item": "exposure:photograph", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["fairy_lights"],
+      "x": 12, "y": 2
+    },
+    {
+      "key": "hearth_and_home",
+      "final": true,
+      "title": "Hearth and Home",
+      "subtitle": "A finished town with 10 colonists",
+      "icon": "minecraft:campfire",
+      "description": [
+        "A town is its people. Grow your colony to 10 colonists!",
+        "Build a Tavern: planks all around a barrel, with the Build Tool in the top middle. It houses 4 colonists and brings in visitors. A colony can only have one.",
+        "Right-click a visitor to see what gift they want. Give it to them and they join your colony. (Once in a while a sneaky one runs off with it!)",
+        "Every new colonist needs a free bed, so keep building and upgrading Residences.",
+        "Open the Town Hall to check the citizen count. When it says 10, tick the checkmark below.",
+        "Then switch on the lights, line everyone up in the town square and take a photo. Welcome home!"
+      ],
+      "tasks": [
+        {"type": "observe", "block": "minecolonies:blockhuttavern", "title": "Place a Tavern"},
+        {"type": "checkmark", "title": "Our town has 10 colonists"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["residences", "family_photo"],
+      "x": 14, "y": 1
+    }
+  ]
+}

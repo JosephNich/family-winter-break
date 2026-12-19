@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "to_the_moon"
+	group: ""
+	icon: { id: "rocketnautics:rocket_thruster" }
+	id: "38802E99C7F80F32"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "rocketnautics:titanium_ore" }
+			id: "2DB8A0F75BF8A0C9"
+			rewards: [{ id: "2B26448A976C43AF", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 6L
+				id: "345B68C9538DE668"
+				item: { count: 1, id: "rocketnautics:titanium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DB8A0F75BF8A0C9"]
+			id: "2006541D70D13A9B"
+			rewards: [{ id: "5B769C9497EF9A88", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "177725A821DBF68A"
+				item: { count: 1, id: "rocketnautics:titanium_alloy" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2006541D70D13A9B"]
+			id: "5DDE360E16E309BF"
+			rewards: [{ id: "0FB17E95B33EC83B", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "586BBE58C4E08D77"
+				item: { count: 1, id: "rocketnautics:titanium_nozzle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DDE360E16E309BF"]
+			id: "47B36A2025459959"
+			rewards: [{ id: "0D229253852AE65E", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "56B7127BDACBC6A1"
+				item: { count: 1, id: "rocketnautics:rocket_thruster" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47B36A2025459959"]
+			id: "5209009100FFBADC"
+			rewards: [{ id: "6281057EDA9B7B19", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "4BE2A25B5F01CED8"
+				item: { count: 1, id: "rocketnautics:booster_thruster" }
+				type: "item"
+			}{
+				count: 8L
+				id: "3377783C6914487F"
+				item: { count: 1, id: "minecraft:coal_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["47B36A2025459959"]
+			id: "22EC287DDDA4E85F"
+			rewards: [{ id: "3399AC94E730749D", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "36B7008631263B8E"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}{
+				id: "2972D5E31CE971A7"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}{
+				id: "41E7022530EA008A"
+				item: { count: 1, id: "simulated:red_portable_engine" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22EC287DDDA4E85F"]
+			id: "2AE2818275B62A90"
+			rewards: [{ id: "3129AF866260778F", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "505E38F3E228BF8E"
+				item: { count: 1, id: "tfmg:kerosene_bucket" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["22EC287DDDA4E85F"]
+			id: "1027B62BDDA031E1"
+			rewards: [{ id: "24BC591BEEE5B3C0", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "33480424B8129D4D"
+				item: { count: 1, id: "simulated:physics_assembler" }
+				type: "item"
+			}{
+				id: "15CECBA305567E26"
+				item: { count: 1, id: "create:super_glue" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1027B62BDDA031E1"]
+			id: "5E0B0E604A627079"
+			rewards: [{ id: "34ECF7776BC5B524", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "60B73E75B426FDB0"
+				item: { count: 1, id: "simulated:throttle_lever" }
+				type: "item"
+			}{
+				id: "7ADA2D633684232B"
+				item: { count: 1, id: "simulated:analog_transmission" }
+				type: "item"
+			}{
+				count: 4L
+				id: "4D6E115B04F3774C"
+				item: { count: 1, id: "rocketnautics:rcs_thruster" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1027B62BDDA031E1"]
+			icon: { id: "minecraft:firework_rocket" }
+			id: "363390C542A00A7A"
+			rewards: [{ id: "3961F58D24CA7E29", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "479FC9AB6984D994"
+				item: { count: 1, id: "simulated:altitude_sensor" }
+				type: "item"
+			}{
+				id: "271A9EAC2C02CE0B"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "496EE5B34666B850"
+			rewards: [{ id: "2EA3A877E80D1FF1", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "55374F7C43C15334"
+				item: { count: 1, id: "create:copper_diving_helmet" }
+				type: "item"
+			}{
+				id: "0F12462CCEF5EE3E"
+				item: { count: 1, id: "create:copper_backtank" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["363390C542A00A7A", "496EE5B34666B850"]
+			icon: { id: "rocketnautics:sputnik" }
+			id: "01FD0D39A8D52135"
+			rewards: [{ count: 2, id: "0123ED045EA99078", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				dimension: "rocketnautics:deep_space"
+				id: "322DFE42B05CEA0C"
+				type: "dimension"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01FD0D39A8D52135"]
+			id: "151B32DF3F3EAD2B"
+			rewards: [{ id: "4EDB9FD6EE416052", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "091A9AD002F1285D"
+				item: { count: 1, id: "rocketnautics:hologram_block" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["01FD0D39A8D52135"]
+			icon: { id: "rocketnautics:lunar_regolith" }
+			id: "7405F65411A7D1DF"
+			rewards: [{ count: 2, id: "34E3827337045DC3", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				dimension: "rocketnautics:moon"
+				id: "5926C9BCBC3C067C"
+				type: "dimension"
+			}{
+				count: 16L
+				id: "60B68F3A6D496EAC"
+				item: { count: 1, id: "rocketnautics:lunar_shattered_regolith" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7405F65411A7D1DF"]
+			icon: { id: "rocketnautics:lunar_regolith_brick" }
+			id: "4474DAE4C72D7E80"
+			rewards: [{ count: 8, id: "37BA66BFC1300EC7", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "7D594740BC3DDE63"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "rocketnautics:lunar_regolith_brick"
+				type: "observation"
+			}{
+				id: "4FD0887B5D8A4AC1"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "create:copper_backtank"
+				type: "observation"
+			}{
+				id: "0C32583D6460A33F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:respawn_anchor"
+				type: "observation"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+	]
+}

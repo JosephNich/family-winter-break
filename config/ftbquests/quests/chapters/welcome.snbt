@@ -1,0 +1,170 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: ""
+	icon: { id: "ftbquests:book" }
+	id: "75FB32F2FC186A12"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:campfire" }
+			id: "1B05BFFABE27D0BF"
+			rewards: [{ id: "2B6BEF0F753B9CB2", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "44B08B12BB84BFB5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B05BFFABE27D0BF"]
+			id: "1DED5BFA4B5F4B79"
+			rewards: [{ id: "0BAE3830084B3612", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "79EE8A788E948715"
+				item: { count: 1, id: "ftbquests:book" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1B05BFFABE27D0BF"]
+			id: "01FCEB9A6D0D60A7"
+			rewards: [{ id: "16B23B7C9484DCD7", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "2982EF85F9A00B1D"
+				item: { count: 1, id: "numismatics:sprocket" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B05BFFABE27D0BF"]
+			id: "5463180688974B6A"
+			rewards: [{ id: "609AE560CF902FD3", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "516D4386C898E07D"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5463180688974B6A"]
+			id: "6863DAE36173C788"
+			rewards: [{ id: "7D10BA5B246B79AD", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "1726E0B036D9E958"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5463180688974B6A"]
+			id: "6FBAC9FA560DD635"
+			rewards: [{ id: "654DC5D5C406A804", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "644E88B18391D097"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6FBAC9FA560DD635"]
+			icon: { id: "village_bounties:bounty_board" }
+			id: "6122EE1AFAB114DE"
+			rewards: [{ id: "6DA21410FD22BED7", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "0C914C3274125CD3"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "village_bounties:bounty_board"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1B05BFFABE27D0BF"]
+			icon: { id: "minecraft:chest" }
+			id: "1967E05565C57A1C"
+			rewards: [{ id: "6FA77178AAE038A5", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "466DE732313F0400"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:chest"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1967E05565C57A1C"]
+			icon: { id: "minecraft:map" }
+			id: "470B65DDBDFB4E16"
+			rewards: [{ id: "2E9D659F2282A985", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "146D3C39769A4E17"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1967E05565C57A1C"]
+			id: "101D461D97065157"
+			rewards: [{ id: "2951EA52233FC71E", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "5D03CF27F0D6BD03"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["101D461D97065157"]
+			icon: { id: "waystones:waystone" }
+			id: "59877AD4D705CC8B"
+			rewards: [{ id: "7533C62825B76764", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "024846BAF3CB6784"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "waystones:waystone"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["01FCEB9A6D0D60A7", "470B65DDBDFB4E16", "59877AD4D705CC8B"]
+			icon: { id: "minecraft:cake" }
+			id: "3617D29CCDFD184D"
+			rewards: [{ count: 8, id: "074EC06DEA22CB82", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "38E2A5CAADE6A364"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

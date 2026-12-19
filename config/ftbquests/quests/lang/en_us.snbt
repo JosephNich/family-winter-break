@@ -1,0 +1,1816 @@
+{
+	chapter.02F87FF9ECABE998.chapter_subtitle: ["Cozy homes, bright lights and a town full of neighbors"]
+	chapter.02F87FF9ECABE998.title: "Hearth and Home"
+	chapter.0EC8AFAD2D853D6D.chapter_subtitle: ["Mine uranium, enrich it and run a nuclear reactor - safely"]
+	chapter.0EC8AFAD2D853D6D.title: "Splitting the Atom"
+	chapter.256807A33E6B5067.chapter_subtitle: ["Spells, spirits, hexes, embers and aura: five kinds of magic"]
+	chapter.256807A33E6B5067.title: "The Arcane"
+	chapter.298438909B79F236.chapter_subtitle: ["From your first boat to a submarine on the deep sea floor"]
+	chapter.298438909B79F236.title: "Beneath the Waves"
+	chapter.38802E99C7F80F32.chapter_subtitle: ["Build a rocket, fly to the Moon, and set up camp"]
+	chapter.38802E99C7F80F32.title: "To the Moon"
+	chapter.4CD1C6A6EC0FDFB7.chapter_subtitle: ["Computers, peripherals and scripts that run your machines"]
+	chapter.4CD1C6A6EC0FDFB7.title: "Write the Code"
+	chapter.56CD9EB99FFEBC1F.chapter_subtitle: ["Sleds, gingerbread, lights and gifts, then a photo by the tree"]
+	chapter.56CD9EB99FFEBC1F.title: "Winter Break"
+	chapter.5B94600163D3DC51.chapter_subtitle: ["Balloons, propellers and airships for the whole family"]
+	chapter.5B94600163D3DC51.title: "Off the Ground"
+	chapter.63915FF203758528.chapter_subtitle: ["Water wheels, presses, mixers and your first farm"]
+	chapter.63915FF203758528.title: "Getting Rolling"
+	chapter.708EBBD9851F4150.chapter_subtitle: ["Find oil, pump it up and refine it into fuel"]
+	chapter.708EBBD9851F4150.title: "Strike Oil"
+	chapter.75FB32F2FC186A12.chapter_subtitle: ["Start here! Your book, your home, your first coins and your team"]
+	chapter.75FB32F2FC186A12.title: "Welcome"
+	chapter.7A15B5D27CB440FB.chapter_subtitle: ["Grow it, catch it, cook it - then let machines do the cooking"]
+	chapter.7A15B5D27CB440FB.title: "The Farmhouse"
+	chapter.7D2460CEBEED486F.chapter_subtitle: ["Turn hard-won treasure into machines that never run out"]
+	chapter.7D2460CEBEED486F.title: "The Creative Workshop"
+	quest.005319EBFB39C873.quest_desc: [
+		"Gold makes the advanced versions. An Advanced Computer shows 16 colors and works with the mouse: type paint art to draw a picture."
+		""
+		"Advanced Monitors are touch screens. Right-clicking one sends a monitor_touch event with the x and y of the spot you hit, which is all you need for big START and STOP buttons."
+		""
+		"One craft gives 4 monitors, enough for a 2 by 2 screen."
+	]
+	quest.005319EBFB39C873.quest_subtitle: "Gold upgrades: color, mouse and touch"
+	quest.005319EBFB39C873.title: "Touch Screen"
+	quest.00FDA8FE887D6091.quest_desc: [
+		"A submarine dives by taking in sea water and rises by pushing it back out."
+		"Submarine Ballast Tanks hold the water. A Ballast Vent with one face touching the sea lets it in and out."
+		"Pipe the vent to your tanks through a Mechanical Pump. Pump in to dive, turn the pump around to rise."
+		""
+		"Each tank can move about 75 blocks of submarine, so bigger subs need more tanks."
+	]
+	quest.00FDA8FE887D6091.quest_subtitle: "Sink on purpose, float on command"
+	quest.00FDA8FE887D6091.title: "Fill the Ballast"
+	quest.010BE9787A069C91.quest_desc: [
+		"Same trick as before: right-click a placed stripped log with a Brass Ingot to make Brass Casing."
+		""
+		"Brass Casing goes into clever machines like the Mechanical Arm, the Mechanical Crafter and the Display Link."
+		"Later it even goes into the Drilling Machine, which mines hidden ore veins for you."
+	]
+	quest.010BE9787A069C91.quest_subtitle: "The shiny frame for clever machines"
+	quest.010BE9787A069C91.title: "Brass Casing"
+	quest.0157B636F538A42B.quest_desc: [
+		"Your first real power source! Craft a Water Wheel from 8 planks around a Shaft."
+		""
+		"Place it where flowing water runs past it, like a stream or a waterfall you pour from a bucket. Still water will not turn it."
+		"Put a Shaft on its axle and send the power to your machines."
+		"Need more? A Large Water Wheel turns slower but is much stronger."
+	]
+	quest.0157B636F538A42B.quest_subtitle: "Free power from flowing water"
+	quest.0157B636F538A42B.title: "Water Wheel"
+	quest.01668736EB70FC6E.quest_desc: [
+		"The big one: write a script that does a real job by itself. Pick one, or do both."
+		""
+		"Autopilot: with an Avionics Controller on board, read the Altitude Sensor and set a Throttle Lever to hold a height, or turn toward a Navigation Table target."
+		""
+		"Refinery: read a Fluid Tank with tanks() (amount in mB; each tank block holds 8000) and flip a Redstone Relay that powers a Clutch, so the pumpjack stops when the tank is full and starts again when it runs low."
+		""
+		"Save it as startup.lua so it starts again after a restart. Lua or Python both count. Tick the box once it has run on its own for a while."
+	]
+	quest.01668736EB70FC6E.quest_subtitle: "Ship autopilot or refinery start/stop script"
+	quest.01668736EB70FC6E.title: "Hands Off the Controls"
+	quest.01D9761680685B84.quest_desc: [
+		"Wish your favorite block came as a slope, a beam or a thin layer? Copycats make it happen."
+		"Put a Zinc Ingot in a Stonecutter to get Copycat pieces: slopes, stairs, beams, boards, layers and lots more. One ingot makes 2 Copycat Slopes."
+		"Place a Copycat, then right-click it with any full block to make it look just like that block. A Wrench takes the block back out."
+		"Smooth slopes make great roofs, hills and sculptures."
+	]
+	quest.01D9761680685B84.quest_subtitle: "Any block in any shape"
+	quest.01D9761680685B84.title: "Copycat Blocks"
+	quest.01FCEB9A6D0D60A7.quest_desc: [
+		"Quest rewards are paid in coins. Collect the reward from the Welcome quest and you will be holding your first Sprocket!"
+		""
+		"Coin values, counted in Spurs:"
+		"Spur = 1, Bevel = 8, Sprocket = 16, Cog = 64, Crown = 512, Sun = 4096"
+		""
+		"More ways to earn: finish quests, do jobs from Bounty Boards in villages, or trade at the trading post at spawn."
+		"Spend your coins at the trading post, or save up for something big!"
+	]
+	quest.01FCEB9A6D0D60A7.quest_subtitle: "Coins are the money of this server"
+	quest.01FCEB9A6D0D60A7.title: "Pocket Money"
+	quest.01FD0D39A8D52135.quest_desc: [
+		"Keep climbing! When your rocket passes height 20,000 it leaves the Overworld for Deep Space. Stay on board, or you will be left behind."
+		""
+		"Out here there is no gravity and no air, but falls cannot hurt you. Keep your helmet on and watch your fuel."
+		""
+		"Look around: you can see the planets from here. Find the Moon!"
+	]
+	quest.01FD0D39A8D52135.quest_subtitle: "Where the sky turns to stars"
+	quest.01FD0D39A8D52135.title: "Into Deep Space"
+	quest.02007659A17EC4AF.quest_desc: [
+		"Ritual of the Forest: lay Gold Powder in the pattern from the book, put Wooden Stands (a log and Gold Leaf) around it holding the ingredients, and grow the right sapling in the middle."
+		"First ritual: a Token of Joy (Bottled Sunlight, Gold Leaf, a flower, an apple, a torch and an iron ingot around an oak sapling). It makes two tokens."
+		"For Bottled Sunlight, craft a Bottle and Cork (a glass bottle and planks) and use it on the open air, not on a block, in the Overworld."
+		"Second ritual: the Natural Altar (3 stone, Gold Leaf, a gold ingot and a Token of Joy, again around an oak sapling)."
+		"Build the frame the book shows: stone bricks, chiseled stone bricks, planks and 8 Golden Stone Bricks (Stone Bricks + Brilliant Fiber)."
+		"Place an iron ingot on the altar and it slowly turns into Infused Iron."
+	]
+	quest.02007659A17EC4AF.quest_subtitle: "Gather Aura from the world around you"
+	quest.02007659A17EC4AF.title: "The Natural Altar"
+	quest.023D10E05EE89297.quest_desc: [
+		"Press Gold Ingots into Golden Sheets. Both of these tools need them."
+		""
+		"Engineer's Goggles: wear them and look at a machine to see how much stress it adds, or how much a power source can handle."
+		"Wrench: right-click to turn Create blocks. Sneak and right-click to pick them back up."
+		"If everything suddenly stops, the network is overstressed. Add another power source."
+	]
+	quest.023D10E05EE89297.quest_subtitle: "See what your machines are doing"
+	quest.023D10E05EE89297.title: "Engineer's Tools"
+	quest.053077DAB0500DEB.quest_desc: [
+		"Welcome to Create! Nearly every machine here starts with Andesite Alloy."
+		""
+		"Craft it from 2 Andesite and 2 Iron Nuggets in a checker pattern. Zinc Nuggets work too."
+		""
+		"Stuck on a recipe? Hover over an item and press R to see how it is made."
+		"Hover over a Create machine and hold W to watch its Ponder scene, a little animated how-to."
+	]
+	quest.053077DAB0500DEB.quest_subtitle: "The building block of every machine"
+	quest.053077DAB0500DEB.title: "Andesite Alloy"
+	quest.0593F04C04020C97.quest_desc: [
+		"A Propeller Bearing spins whatever you build on its front, a bit like a Windmill Bearing - but it pushes air instead of making power."
+		""
+		"Recipe: a Wooden Slab, an Iron Sheet and a Brass Casing, stacked top to bottom."
+		"Build at least 2 Windmill Sails or Symmetric Sails onto its front and give it rotation. More sails make more thrust!"
+		"Face one upward for a helicopter rotor. For that job, the Gyroscopic Propeller Bearing keeps the rotor upright and your ship steady."
+	]
+	quest.0593F04C04020C97.quest_subtitle: "Build your own propeller from sails"
+	quest.0593F04C04020C97.title: "Bigger Propellers"
+	quest.05B5731A093F234A.quest_desc: [
+		"Each part is a 5 by 5 Mechanical Crafter recipe: a ring of 16 Reactor Casings with this in the middle:"
+		"Reactor Frame: 4 Steel Ingots, 4 Reinforced Glass and a Bucket."
+		"Reactor Cooler: 4 Steel Ingots, 3 Reinforced Glass and 2 Blue Ice."
+		"Reactor Core: 4 Steel Ingots, 4 Precision Mechanisms and a Uranium Bucket."
+		""
+		"A small reactor needs 19 Frames, 40 Coolers and 5 Cores. Hover over a Reactor Controller and hold W to see where they all go."
+		"Tip: this quest counts what is in your inventory, so carry the full count of each part at once before you start placing them."
+	]
+	quest.05B5731A093F234A.quest_subtitle: "The shopping list for a small reactor"
+	quest.05B5731A093F234A.title: "Frames, Coolers and Cores"
+	quest.06CFDB5CCE85A7C8.quest_desc: [
+		"Craft a Mechanical Press from a Shaft, Andesite Casing and a Block of Iron."
+		""
+		"Place a Depot (Andesite Alloy plus Andesite Casing), then put the Press above it with one empty block in between. Give the Press power."
+		"Right-click Iron Ingots onto the Depot and the Press flattens them into Iron Sheets. Lots of parts need sheets!"
+	]
+	quest.06CFDB5CCE85A7C8.quest_subtitle: "Squash ingots flat"
+	quest.06CFDB5CCE85A7C8.title: "Mechanical Press"
+	quest.0753507528CDC8C5.quest_desc: [
+		"It gets dark down there. A Sonar maps the sea floor, rocks and other ships around you."
+		"On the same sub as an Onboard Computer it adds a map page and an Autopilot that follows the sea floor."
+		"A Pressure Barometer shows how hard the water is pressing on your hull."
+		"Name the little fish inside the Barometer with a Name Tag to get a deep-sea buddy!"
+	]
+	quest.0753507528CDC8C5.quest_subtitle: "Ping the sea floor"
+	quest.0753507528CDC8C5.title: "Eyes in the Dark"
+	quest.07781D80C9A0B3CD.quest_desc: [
+		"An airlock is a small sealed room with an outer door to the sea and an inner door to your sub."
+		"Place one Decompression Chamber facing into the airlock and one facing the sea. Link their back faces with pipes and a Mechanical Pump."
+		"Pump sea water in, then open the outer door and swim out. To come back, close it and reverse the pump."
+		"Never open the outer door deep down while the airlock still holds air!"
+	]
+	quest.07781D80C9A0B3CD.quest_subtitle: "Step outside, deep underwater"
+	quest.07781D80C9A0B3CD.title: "Airlock"
+	quest.0A61B2A84F7562B5.quest_desc: [
+		"Propellers too slow? A Thruster pushes hard whenever it has fuel and a redstone signal."
+		""
+		"Recipe: Copper Sheets, a Portable Fluid Interface, Iron Sheets, a Fluid Tank and a Chute."
+		"Fuel: Turpentine. Crush Spruce Logs into Pine Resin with Crushing Wheels, then mix the resin with water in a Mechanical Mixer. Refinery fuels like Kerosene and Diesel work too."
+		"Pipe fuel in, then power it with redstone. 8 or 27 Thrusters join into one giant 2x2 or 3x3 thruster (feed those from the back)."
+		"Rather burn coal? The Solid Fuel Thruster runs on coal, charcoal or wood."
+	]
+	quest.0A61B2A84F7562B5.quest_subtitle: "Fuel-burning thrusters for fast ships"
+	quest.0A61B2A84F7562B5.title: "Jet Power"
+	quest.0A767FFF32E481E6.quest_desc: [
+		"A Spirit Rite is a spell cast by a totem pole."
+		""
+		"Infuse a Runewood Totem Base: put 4 Runewood Logs and the spirits on the Spirit Altar, and 6 Runewood Planks and 2 Hex Ash on Runewood Item Stands within 4 blocks of it."
+		"It takes 2 each of Aerial, Aqueous, Earthen, Infernal and Eldritch spirits. Chickens, squid, cows, Creepers and Endermen give them, so no Nether trip is needed."
+		"Stack Runewood Logs on top of the base and use a spirit on each log to carve a rune. Then right-click the base to start the rite."
+		"A gentle first rite is the Rite of Healing: an Arcane rune on the lowest log, then two Sacred runes above it. The Encyclopedia Arcana lists every rite."
+		""
+		"This is the Malum goal for the chapter's final quest."
+	]
+	quest.0A767FFF32E481E6.quest_subtitle: "A totem pole that casts a helpful spell"
+	quest.0A767FFF32E481E6.title: "Totem Magic"
+	quest.0BB4071D9ACB40FB.quest_desc: [
+		"Build a gingerbread house together! Use Gingerbread for the walls, Frosted Gingerbread for icing and a Gingerbread Door (6 Gingerbread makes 3)."
+		"Decorate with Gumdrops (Sugar and any dye), which stick to walls like buttons, and Candy Cane Blocks (Sugar and Honeycomb make Candy Canes, and 4 canes make a block)."
+		""
+		"Need ideas? Real gingerbread houses hide in snowy biomes, but a witch may be home, so peek carefully!"
+	]
+	quest.0BB4071D9ACB40FB.quest_subtitle: "A sweet build for the whole family"
+	quest.0BB4071D9ACB40FB.title: "Gingerbread House"
+	quest.0D5497BF81736EF7.quest_desc: [
+		"Casing is the frame of most Create machines."
+		""
+		"Strip a log with an axe and place it. Then right-click it with Andesite Alloy and it turns into Andesite Casing! Mine it to pick it up."
+		"Lots of machines need casing, so keep a stack of logs around."
+	]
+	quest.0D5497BF81736EF7.quest_subtitle: "A sturdy shell for your machines"
+	quest.0D5497BF81736EF7.title: "Andesite Casing"
+	quest.0DA08C2F32030B5D.quest_desc: [
+		"Film with photos on it must be developed first: craft Black and White Film with a Water Bottle, or Color Film with Awkward, Thick and Mundane Potions."
+		""
+		"Craft a Lightroom: Iron Trapdoor and Redstone Torch on top, 4 Planks below. Load the developed film, Paper and dye, pick a frame and press Print."
+		"Black and white prints need Black Dye. Color prints need Cyan, Magenta, Yellow and Black Dye."
+		""
+		"The Lightroom needs bright light: print in daylight or put a torch on top of it."
+	]
+	quest.0DA08C2F32030B5D.quest_subtitle: "Develop the film and print your photos"
+	quest.0DA08C2F32030B5D.title: "Photo Lab"
+	quest.0E58C4A5C134F829.quest_desc: [
+		"Load your crafter wall with 8 Sturdy Sheets, 4 Nether Stars, 4 Precision Mechanisms, 2 Blocks of Brass, 2 Blocks of Netherite and a Heart of the Sea in the middle."
+		"Look up the exact pattern in JEI (press R over the Creative Core)."
+		""
+		"Every creative machine in this chapter needs its own Core, so pick the machine you want most and start there."
+	]
+	quest.0E58C4A5C134F829.quest_subtitle: "The heart of every creative machine"
+	quest.0E58C4A5C134F829.title: "The Creative Core"
+	quest.0F060500BF6678EB.quest_desc: [
+		"When a Distillation Output's tank is full, the whole tower stops. Pipe the products you don't need into a Flarestack and it burns them away."
+		"You can also set an Output to void its extra fluid. Either way, the tower keeps running."
+	]
+	quest.0F060500BF6678EB.quest_subtitle: "A safety valve for full tanks"
+	quest.0F060500BF6678EB.title: "Burn Off the Extras"
+	quest.101D461D97065157.quest_desc: [
+		"A Warp Stone is the heart of every waystone."
+		"Craft it from 4 Ender Pearls, 4 Amethyst Shards and an Emerald."
+		"Ender Pearls drop from Endermen, and Cleric villagers trade them. Amethyst Shards grow in purple geodes underground."
+		"Make two: one goes into your Waystone, and one stays in your pocket. Hold right-click with it to travel to any waystone you have activated. It wears out after 128 trips."
+	]
+	quest.101D461D97065157.quest_subtitle: "The magic inside every waystone"
+	quest.101D461D97065157.title: "Warp Stone"
+	quest.1027B62BDDA031E1.quest_desc: [
+		"Before your rocket can fly, it has to become a Simulated Contraption."
+		""
+		"Use Super Glue (or Honey Glue) to select every block of the rocket. Then hold right-click on a Physics Assembler and pull its lever. Any Physics Assembler can turn it back into normal blocks later."
+		""
+		"Every block has weight, so build light and bring enough thrust. Hold W over the Physics Assembler to watch its Ponder."
+	]
+	quest.1027B62BDDA031E1.quest_subtitle: "Blocks that fly together stay together"
+	quest.1027B62BDDA031E1.title: "Make It a Ship"
+	quest.10B216DDA242F042.quest_desc: [
+		"Machines only run while someone is nearby. An Andesite Chunk Loader keeps its chunk working while you are off exploring."
+		""
+		"Craft an Empty Andesite Chunk Loader (it needs a Respawn Anchor), then catch a Ghast in the Nether by right-clicking it with the loader."
+		"Ghasts float and shoot fireballs, so make it a team trip. They do not appear on Peaceful."
+		"Place it in the same chunk as your farm (F3+G shows chunk borders) and give it rotation. If it spins too slowly, it will not work."
+	]
+	quest.10B216DDA242F042.quest_subtitle: "Machines that work while you are away"
+	quest.10B216DDA242F042.title: "Keep It Running"
+	quest.12939E6F64734DB7.quest_desc: [
+		"The Creative Motor is built from 4 Steam Engines."
+		""
+		"Craft each one from a Golden Sheet on top, Andesite Alloy in the middle and a Block of Copper on the bottom."
+	]
+	quest.12939E6F64734DB7.quest_subtitle: "The motor is built from engines"
+	quest.12939E6F64734DB7.title: "Four Steam Engines"
+	quest.12A1337EA215708F.quest_desc: [
+		"Every creative recipe needs 2 Blocks of Netherite, and so does every Creative Core. That is a lot of Ancient Debris!"
+		""
+		"Mine Ancient Debris low in the Nether and smelt it into Netherite Scrap. Craft 4 scrap with 4 Gold Ingots for one Netherite Ingot, and 9 ingots make a block."
+	]
+	quest.12A1337EA215708F.quest_subtitle: "Dig deep in the Nether"
+	quest.12A1337EA215708F.title: "Netherite Blocks"
+	quest.12E8414C4E4E4E97.quest_desc: [
+		"The Reactor Controller is a 5 by 5 Mechanical Crafter recipe: 16 Reactor Casings around 4 Netherite Ingots, 2 Electron Tubes, a Smart Observer, an Item Vault and your second Nether Star."
+		"It checks the structure, holds the blueprint and, once a blueprint is in, shows the core's heat when you look at it with goggles on."
+		"Hover over it and hold W to watch its Ponder scenes: one for each reactor size, plus where the inputs and outputs go."
+	]
+	quest.12E8414C4E4E4E97.quest_subtitle: "The Reactor Controller, the priciest block in the build"
+	quest.12E8414C4E4E4E97.title: "The Brain"
+	quest.14958A7F2860A4D8.quest_desc: [
+		"To stop the reactor, right-click the Reactor Controller with an EMPTY hand. The blueprint jumps into your hand and the core shuts off. Put the blueprint back in to restart."
+		"Practice it now, while everything is calm, and show everyone on the server how."
+		"Build a Reactor Alarm into the reactor wall (any spot not on an edge). It sounds when the heat hits red, the same moment the meltdown countdown starts."
+		"Mechanical Crafters make the alarm from 16 Reactor Casings, 4 Note Blocks, 4 Redstone Repeaters and a Clock."
+		"If you see 'WARNING: CORE OVERHEATING', you have less than 15 seconds before a meltdown. Stay calm and pull the blueprint out."
+		"Overheating means the water fell below 1000 mB, the Graphite Rods ran out, or the pattern runs too hot. Fix that first, then start again."
+	]
+	quest.14958A7F2860A4D8.quest_subtitle: "Practice it before you ever need it"
+	quest.14958A7F2860A4D8.title: "Safe Shutdown"
+	quest.151B32DF3F3EAD2B.quest_desc: [
+		"A Hologram Table shows a 3D model of the planets and their orbits around it. Use it to find the Moon and plan your next trip."
+		""
+		"Click its configuration points to zoom in and out."
+		""
+		"Recipe: a Block of Titanium, Glass, 2 Amethyst Shards and 2 Iron Ingots."
+	]
+	quest.151B32DF3F3EAD2B.quest_subtitle: "The whole solar system on a table"
+	quest.151B32DF3F3EAD2B.title: "Mission Control"
+	quest.15A13CBC8D2947D6.quest_desc: [
+		"The Jetpack lets you fly on pressurized air, the same air a Copper Backtank holds."
+		""
+		"Made in Mechanical Crafters from Brass Sheets, Precision Mechanisms, a Copper Backtank, a Shaft, Chutes and an Elytra."
+		"Jump to rise, Sneak to sink. G turns the engine on or off, and H toggles hover mode."
+		"Refill it like a Backtank: place it down and give it rotation."
+		"The Elytra comes from End Cities, so this one is a late-game treat."
+	]
+	quest.15A13CBC8D2947D6.quest_subtitle: "Who needs a ship? Fly on your own!"
+	quest.15A13CBC8D2947D6.title: "Personal Jetpack"
+	quest.15D2ABCBACE3C81F.quest_desc: [
+		"Craft Fairy Lights: an Iron Ingot on top, Iron Ingot, any Dye and Iron Ingot in the middle, and a Glass Pane at the bottom. That makes 4."
+		"Then craft Hanging Lights: Iron Ingot, String and Iron Ingot in a row, with your lights in the other slots. Add White Dye for a white cord."
+		""
+		"Right-click a fence post with the Hanging Lights, walk to another post and right-click it. Tick the box when your lights are up!"
+		""
+		"For a frosty look, try Snowflake Lights (made with Snowballs) or Icicle Lights (made with a Water Bucket)."
+	]
+	quest.15D2ABCBACE3C81F.quest_subtitle: "Hang a string of twinkly lights"
+	quest.15D2ABCBACE3C81F.title: "String Lights"
+	quest.174A7C7A3114A636.quest_desc: [
+		"Supplementaries is full of small things that make a house feel like home."
+		"Flower Box: a block of dirt in a tray of 5 wooden slabs makes 2. Put one under a window and plant flowers in it - even tall ones fit."
+		"Way Sign: craft an Oak Sign into 2 Oak Way Signs (other woods work the same way). Set one on a fence post by the road and write where it leads - home, the farm, the colony!"
+		"Lanterns can hang on walls too: just place one against the side of a block."
+		"More to try: Timber Frames, Item Shelves, Notice Boards, Awnings, Doormats and Clock Blocks."
+	]
+	quest.174A7C7A3114A636.quest_subtitle: "Small details that make a house feel lived in"
+	quest.174A7C7A3114A636.title: "Little Touches"
+	quest.1756DE90DAA1FE5D.quest_desc: [
+		"Brass needs heat, and the best heater is a Blaze in a jar."
+		""
+		"Craft an Empty Blaze Burner from Iron Sheets around Netherrack. Then visit a Nether Fortress and right-click a Blaze with it."
+		"Easier trick: right-click a Blaze Spawner instead and skip the chase."
+		"Go with a buddy and pack some food!"
+	]
+	quest.1756DE90DAA1FE5D.quest_subtitle: "A tiny fire buddy for your Basin"
+	quest.1756DE90DAA1FE5D.title: "Catch a Blaze"
+	quest.183F5514EDF65856.quest_desc: [
+		"Build a tall Steel Fluid Tank: at least 2 blocks of height for every Output (6 tall for 3 Outputs). Place a Steel Distillation Controller against it, near the bottom."
+		"Stack the tower on top of the Controller: Steel Distillation Output, Industrial Pipe, Output, Pipe, Output... up to 6 Outputs."
+		"Put a lit Blaze Burner (keep it fed) or a running Firebox under the tank, and pump crude oil into the Controller. Hold W over the Controller for the Ponder scene."
+		""
+		"The number of Outputs picks the recipe: 3 make Heavy Oil, Diesel and Gasoline. 5 add Kerosene and LPG, and 6 add Naphtha too. 4 Outputs do nothing with crude oil."
+	]
+	quest.183F5514EDF65856.quest_subtitle: "A Distillation Tower splits crude oil into fuels"
+	quest.183F5514EDF65856.title: "Raise the Tower"
+	quest.18C4C770D302A8CE.quest_desc: [
+		"python-computer-craft lets Python scripts on the owner's PC control computers in the world over the home network. It is not a mod, so nothing goes in the mods folder."
+		""
+		"One server change is needed: CC: Tweaked blocks home-network addresses by default, so its server config must allow the PC's address. Follow the pack README for the steps, then connect an in-game computer."
+		""
+		"Goal: a Python script on your PC switches a redstone output in the world, on the computer itself or through a Redstone Relay. Tick the box when it works."
+	]
+	quest.18C4C770D302A8CE.quest_subtitle: "Control in-game computers from a real PC"
+	quest.18C4C770D302A8CE.title: "Python Bridge"
+	quest.1967E05565C57A1C.quest_desc: [
+		"Pick a spot you love and make it home! Every home needs a chest, so place one there."
+		""
+		"Moving a full chest? With both hands empty, hold Shift and right-click it to pick it up with everything inside."
+		"Right-click where you want to set it down. You can carry animals the same way!"
+	]
+	quest.1967E05565C57A1C.quest_subtitle: "Set up your first home"
+	quest.1967E05565C57A1C.title: "Moving Day"
+	quest.1A0235BB9E94AC92.quest_desc: [
+		"Each Creative Core needs 4 Nether Stars, and the only way to get one is to defeat the Wither."
+		""
+		"Wither Skeletons in Nether Fortresses sometimes drop their skulls. Build the Wither from 4 Soul Sand and 3 skulls far away from home, then face it together with good armor and plenty of food."
+		"Each Wither drops one Nether Star."
+	]
+	quest.1A0235BB9E94AC92.quest_subtitle: "A family boss night"
+	quest.1A0235BB9E94AC92.title: "Stars from the Wither"
+	quest.1A32EB25FF25C33B.quest_desc: [
+		"Starbuncles are little golden helpers that carry items between chests."
+		""
+		"Find a wild Starbuncle in a forest and toss it a gold nugget. It grabs the nugget, vanishes, and leaves a Starbuncle Token behind."
+		"Place an Enchanting Apparatus on top of an Arcane Core, with Arcane Pedestals around it. Put 4 gold ingots on the pedestals, then use the token on the apparatus to make a Starbuncle Charm."
+		"Use the charm on the ground to summon your Starbuncle, and a Dominion Wand to show it which chests to empty and fill."
+		"Bonus: a Starbuncle Charm and a Water Wheel craft a Starbuncle Wheel that runs Create machines!"
+	]
+	quest.1A32EB25FF25C33B.quest_subtitle: "The cutest item mover around"
+	quest.1A32EB25FF25C33B.title: "A Starbuncle Friend"
+	quest.1B05BFFABE27D0BF.quest_desc: [
+		"Hi, and welcome to the family server! This Quest Book is full of fun goals to try."
+		"Every quest is optional, so do them in any order, at your own pace."
+		""
+		"Item quests finish when the item is in your inventory (it is not taken away). Build quests finish when you look at the block you placed."
+		"Finished quests pay you in coins. Open a finished quest and click its reward to collect it."
+		"Open this book any time with the Quests button at the top-left of your inventory screen."
+		"If something goes wrong and you die, a Grave appears where you fell and holds your things. Go back to it to get them."
+		"Playing with family? Join a team early (it is the last quest in this chapter) so your quest progress is shared."
+	]
+	quest.1B05BFFABE27D0BF.quest_subtitle: "Read me first"
+	quest.1B05BFFABE27D0BF.title: "Welcome to Winter Break!"
+	quest.1B5EAE80011B70D1.quest_desc: [
+		"Oil hides underground in Oil Rock, mostly between Y 60 and Y -32. Don't dig blind!"
+		""
+		"Surface Scanner: place it on top of a Machine Input spinning at 64 RPM or faster. Chunks with Oil Rock glow on its 7x7 top, with the scanner's own chunk in the middle."
+		"No glow after a few seconds means no oil nearby, so try somewhere else. Press F3+G to see chunk borders."
+		""
+		"Oil Hammer: right-click the ground. It only checks the chunk you are in: Strong traces = Oil Rock within about 20 blocks, Traces = 50, Small traces = 100, Very faint = farther, No traces = none in this chunk."
+	]
+	quest.1B5EAE80011B70D1.quest_subtitle: "Two tools that tell you where to dig"
+	quest.1B5EAE80011B70D1.title: "Oil Prospector"
+	quest.1BFF60B27E47F59E.quest_desc: [
+		"Craft a sled from 2 planks and 4 sticks: two planks and a stick on top, three sticks below. Any wood works, but this quest looks for an Oak Sled."
+		""
+		"Put it down, hop in and steer with your movement keys. Sleds zoom on snow and ice and speed up going downhill."
+		""
+		"Tip: lead your own tamed wolf (or a fox that trusts you) next to the sled on a Lead, then right-click the sled to hitch it up. A chest adds cargo space, and a carpet makes a comfy seat."
+	]
+	quest.1BFF60B27E47F59E.quest_subtitle: "Winter break starts at the top of a hill"
+	quest.1BFF60B27E47F59E.title: "Sled Ride"
+	quest.1DB531AA8AF3A4D2.quest_desc: [
+		"Dawnstone is a shiny mix of copper and gold, and the key to bigger Ember tech."
+		""
+		"Melt copper and gold in Melters: metal goes in the top block, Ember goes to the bottom block."
+		"Pipe each molten metal into a different side of a Mixer Centrifuge's bottom block. Give its top block Ember and pipe molten Dawnstone out of the top."
+		"Embers pipes only push. To pull metal out of a Melter or Mixer top block, put a Fluid Extractor next to it, connect a Fluid Pipe and power the extractor with redstone."
+		"Pipe that into a Stamp Base. Place a Stamper two blocks above it and give the Stamper Ember and an Ingot Stamp (smelt a Raw Ingot Stamp made of Caminite Blend). Out come Dawnstone Ingots!"
+		""
+		"This is the Embers goal for the chapter's final quest."
+	]
+	quest.1DB531AA8AF3A4D2.quest_subtitle: "Mix copper and gold into Dawnstone"
+	quest.1DB531AA8AF3A4D2.title: "Bright Alloy"
+	quest.1DED5BFA4B5F4B79.quest_desc: [
+		"You can carry your own Quest Book too. Right-click it to open your quests."
+		"Craft it from a Book and a block of Stone."
+		"Tip: smelt Cobblestone in a furnace to get Stone."
+	]
+	quest.1DED5BFA4B5F4B79.quest_subtitle: "Open your quests anywhere"
+	quest.1DED5BFA4B5F4B79.title: "A Book for Your Pocket"
+	quest.1DFE9E9A57D1B477.quest_desc: [
+		"Light up porches, paths and the town square with Cage Lamps."
+		"Stack an iron nugget on top, a torch in the middle and an Iron Sheet at the bottom. Iron Sheets come from pressing iron ingots with a Mechanical Press."
+		"No press yet? Ask your family's Create engineer for a stack of sheets!"
+		"Swap the torch for a redstone torch, a soul torch or glow berries to get red, blue or green light. Copper, zinc, brass and andesite versions match other metals."
+		"This quest asks for 4 Yellow Iron Cage Lamps - the plain torch kind."
+	]
+	quest.1DFE9E9A57D1B477.quest_subtitle: "Warm light for porches and paths"
+	quest.1DFE9E9A57D1B477.title: "Cage Lamps"
+	quest.1F1A10E9C9BD672D.quest_desc: [
+		"Peripherals do not have to touch the computer. Put a Wired Modem on the computer and one on each device, then join the modems with Networking Cable."
+		""
+		"Right-click a modem to connect the block it sits on. Chat shows the block's network name, like monitor_0, and typing peripherals lists everything the computer can reach."
+	]
+	quest.1F1A10E9C9BD672D.quest_subtitle: "Reach blocks that are far from the computer"
+	quest.1F1A10E9C9BD672D.title: "Wired Up"
+	quest.2006541D70D13A9B.quest_desc: [
+		"Rocket parts need Titanium Alloy. Mix 3 Titanium Ingots and 1 Netherite Scrap in a Mechanical Mixer to get 4 Titanium Alloy."
+		""
+		"The mixer needs a superheated Blaze Burner under its Basin. Feed the burner a Blaze Cake to superheat it."
+	]
+	quest.2006541D70D13A9B.quest_subtitle: "Mixed hot. Very hot."
+	quest.2006541D70D13A9B.title: "Titanium Alloy"
+	quest.21BE6A983304E1A6.quest_desc: [
+		"You have explored every kind of magic in this pack! Finish the goal quest of each magic mod:"
+		"- Ars Nouveau: Warp Portal"
+		"- Malum: Totem Magic"
+		"- Hex Casting: A Hex to Keep"
+		"- Embers: Bright Alloy"
+		"- Nature's Aura: Herbivorous Absorber"
+		"Tick the box any time. The reward unlocks once all five linked quests are done. Well done, archmage!"
+	]
+	quest.21BE6A983304E1A6.quest_subtitle: "One finished goal in each magic mod"
+	quest.21BE6A983304E1A6.title: "Master of the Five Arts"
+	quest.22ADBBDF6B094E54.quest_desc: [
+		"Time to fly! Build a small wooden deck with a Hot Air Burner, a balloon above it and a Physics Assembler."
+		""
+		"Glue it all, pull the assembler's lever, then power the burner. Up you go! Turn the burner down to sink gently."
+		"Stay low on your first try, sit in a seat or chair so you ride along safely, and keep out of the burner's flame - it burns while lit!"
+		"Aviator's Goggles (Engineer's Goggles + Leather) look great and show balloon lift and propeller thrust."
+		"Stuck on the ground? Right-click your ship with a Contraption Diagram (Paper + Physics Assembler) to see the forces on it."
+		"Tick the box once you've flown!"
+	]
+	quest.22ADBBDF6B094E54.quest_subtitle: "Up, up and away!"
+	quest.22ADBBDF6B094E54.title: "First Flight"
+	quest.22E58E03FBC5C03D.quest_desc: [
+		"Ocean Monuments sit on the floor of deep oceans, far below the waves. An Explorer's Compass can point the way: pick Monument in its list."
+		"Dive down in your sub, swim out through the airlock and look at the monument's Prismarine up close."
+		""
+		"Careful: Guardians live there and shoot lasers. Keep your visit short and stay close to your sub."
+	]
+	quest.22E58E03FBC5C03D.quest_subtitle: "Find an Ocean Monument on the sea floor"
+	quest.22E58E03FBC5C03D.title: "Into the Deep"
+	quest.22EC287DDDA4E85F.quest_desc: [
+		"A Rocket Thruster burns liquid fuel, and plain lava works fine to start. Pipe it from Fluid Tanks into the thruster with a Mechanical Pump."
+		""
+		"The faster the pump spins, the more fuel flows and the more thrust you get. With too little flow it only warms up and puffs steam."
+		""
+		"In flight you need power on board: a Portable Engine burns coal to spin the pump. Engineer's Goggles on the thruster show thrust, fuel and flow."
+		""
+		"Do a test fire on the ground first!"
+	]
+	quest.22EC287DDDA4E85F.quest_subtitle: "Rocket Thrusters drink lava"
+	quest.22EC287DDDA4E85F.title: "Fuel Up"
+	quest.22F03AEFCD7F06E5.quest_desc: [
+		"Build a 5 by 5 grid of Mechanical Crafters. Put Enriched Yellowcake in the 5 crafters along one corner-to-corner diagonal, and a Crafter Slot Cover on each of the other 20."
+		"Out comes a Uranium Rod, the reactor's fuel. Each Uranium Rod in your blueprint pattern burns one real rod about every 3 minutes, so plan a steady supply."
+		"These are VERY radioactive. Wear the full suit, and keep spare rods in a chest or right in a Reactor Rod Input."
+	]
+	quest.22F03AEFCD7F06E5.quest_subtitle: "Five enriched yellowcakes in a diagonal line"
+	quest.22F03AEFCD7F06E5.title: "Fuel Rods"
+	quest.2372D31C98B842F7.quest_desc: [
+		"Avionics instruments are peripherals too. Place a Barometer next to your computer, type lua, then peripheral.find(\"barometer\").getValue() to read the air pressure in hPa."
+		""
+		"Pressure drops as you climb. It also drops in rain and storms, but only when the Barometer can see the sky. The Thermometer and Hygrometer work the same way."
+		""
+		"Try a small program that shows the weather on your monitor every few seconds."
+	]
+	quest.2372D31C98B842F7.quest_subtitle: "Read an Avionics instrument from code"
+	quest.2372D31C98B842F7.title: "Weather Station"
+	quest.23823C8ED5DF1264.quest_desc: [
+		"Not ready to fly yet? Build a car! It uses the same Physics Assembler, so it's great practice."
+		""
+		"Tire: 4 Dried Kelp around a Shaft. Wheel Mount: Andesite Casing, Spring and Iron Sheet, stacked top to bottom."
+		"Springs: an Iron Nugget between 2 Iron Sheets (makes 2)."
+		"Right-click a Tire onto the front of each Wheel Mount, then spin the mounts with a Portable Engine to drive."
+		"Redstone on the side of a mount steers its wheel; redstone on top works the brakes."
+		"Monster truck time? Try the Large Tire or the Monstrous Tire."
+	]
+	quest.23823C8ED5DF1264.quest_subtitle: "Practice on the ground with a physics car"
+	quest.23823C8ED5DF1264.title: "Test Drive"
+	quest.24592596B0D51EA7.quest_desc: [
+		"Eating lots of different foods makes you stronger. A higher Food Diversity gives you extra hearts and buffs like Strength and Speed."
+		""
+		"Craft a Food Book (a Book and a Potato) to see the foods you ate lately and your current Food Diversity."
+		"Eating the same meal again and again does not help, so mix it up! Your diversity resets if you die."
+		""
+		"Tip: a Lunchbag (made from Paper) holds snacks and feeds you the one that helps your diversity most."
+		""
+		"Tick the box once you have eaten 20 different foods."
+	]
+	quest.24592596B0D51EA7.quest_subtitle: "Variety is the spice of life"
+	quest.24592596B0D51EA7.title: "Twenty Different Foods"
+	quest.2733623DE8B81727.quest_desc: [
+		"Turn your airship into a flying home base! A Waystone built into the ship travels with it, and you can warp to it wherever it is."
+		""
+		"Recipe: Stone Bricks around a Warp Stone, with 3 Obsidian along the bottom. Warp Stone: Ender Pearls, Amethyst Shards and an Emerald."
+		"Place it on the deck and make sure your glue covers both halves of the Waystone before you assemble."
+		"Everyone right-clicks it once to activate it. After that, any other waystone can send them straight to the ship."
+	]
+	quest.2733623DE8B81727.quest_subtitle: "Let the whole family warp aboard"
+	quest.2733623DE8B81727.title: "Airship Waystone"
+	quest.27EE85E818A64BA4.quest_desc: [
+		"Pick a spot well away from your base, then follow the Reactor T1 Ponder scene floor by floor. The bottom and top floors are all Reactor Casings."
+		"Each of the 5 middle floors: a Core in the center, 8 Coolers around it, a Frame in the middle of each side, and casings in the other outside spots. The Controller takes one Frame spot on floor 4."
+		"Swap some casings that are not on the reactor's edges for I/O blocks (the roof is handy): 2 Reactor Rod Inputs (fuel and cooling), a Reactor Fluid Input and a Reactor Output."
+		"Make the I/O blocks with a Deployer: apply a Hopper, a Fluid Pipe or a Shaft to a Reactor Casing."
+		"When the shape is right, your action bar says 'Reactor has been assembled'."
+	]
+	quest.27EE85E818A64BA4.quest_subtitle: "5 wide, 5 deep, 7 tall - and far from home"
+	quest.27EE85E818A64BA4.title: "Assemble the Reactor"
+	quest.28C66EDAE39739B0.quest_desc: [
+		"The Cooking Pot makes soups, stews and hearty meals. It needs heat from below."
+		""
+		"A Stove (iron, bricks and a campfire) is the best heat, but a plain campfire works too."
+		""
+		"Open the pot and add up to 6 ingredients, plus a bowl if the meal is served in one. Try Vegetable Soup: a carrot, a potato, a beetroot and a Cabbage Leaf."
+	]
+	quest.28C66EDAE39739B0.quest_subtitle: "A Cooking Pot on a Stove - the heart of the farmhouse"
+	quest.28C66EDAE39739B0.title: "A Real Kitchen"
+	quest.28F8F7AA064D93EF.quest_desc: [
+		"Time to start a real town, with colonists who live and work there!"
+		"Craft a Supply Camp (5 chests in a U shape) and right-click it on flat, open ground. Living by the sea? A Supply Ship (5 boats in a U shape) goes on open water instead."
+		"You can pick your colony's building style before placing it. Look in the camp's racks, chests and barrels for a Town Hall block and a Build Tool."
+		"Right-click the ground with the Build Tool, find the Town Hall, move it with the arrow buttons and click the checkmark to place it. Colonists will soon start arriving."
+		"Pick the spot together - the Town Hall is the heart of your colony!"
+		"Need another Build Tool? Cobblestone above two sticks in a diagonal line. The Stone Wand uses the same recipe, so use the small switch button by the output slot if the wrong one appears."
+	]
+	quest.28F8F7AA064D93EF.quest_subtitle: "Start a town with colonists of your own"
+	quest.28F8F7AA064D93EF.title: "Found a Colony"
+	quest.2AE2818275B62A90.quest_desc: [
+		"Refined fuels beat lava. Kerosene is the best: more push from every drop, and it lasts longer. Diesel, LPG and gasoline also beat lava."
+		""
+		"Pump Crude Oil up from an Oil Deposit with a Pumpjack, then split it in a heated Distillation Tower. Crude Oil only makes Kerosene in a tower with 5 or 6 Steel Distillation Outputs (see the Strike Oil chapter)."
+		""
+		"Engineer's Goggles on a thruster show its Fuel Quality."
+	]
+	quest.2AE2818275B62A90.quest_subtitle: "Lava works. Kerosene works better."
+	quest.2AE2818275B62A90.title: "Premium Rocket Fuel"
+	quest.2B54768F60ADCDF5.quest_desc: [
+		"Create machines run on rotation. Shafts carry it in a straight line, and Cogwheels pass it to the cogs touching them."
+		""
+		"2 Andesite Alloy make 8 Shafts. A Shaft plus a plank makes a Cogwheel."
+		"A Large Cogwheel turning a small one doubles the speed. Small to large halves it."
+	]
+	quest.2B54768F60ADCDF5.quest_subtitle: "Carry spinning power where you need it"
+	quest.2B54768F60ADCDF5.title: "Shafts and Cogwheels"
+	quest.2BC511F348C1A3EB.quest_desc: [
+		"Every creative recipe here uses 2 Blocks of Brass. The Creative Core and the Creative Motor also need 4 Precision Mechanisms each."
+		""
+		"Precision Mechanisms come from a sequenced assembly line: Deployers add a Cogwheel, a Large Cogwheel and an Iron Nugget to a Golden Sheet, five times around."
+		"Some tries fail and drop scraps instead, so make a few extra."
+	]
+	quest.2BC511F348C1A3EB.quest_subtitle: "Parts that go into every creative machine"
+	quest.2BC511F348C1A3EB.title: "Brass and Precision"
+	quest.2BEE6CABA97AC124.quest_desc: [
+		"Mechanical Craft it from a Creative Core, 4 Chutes, 4 Item Vaults, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite."
+		""
+		"Put an item in its filter slot and anything pulling from the crate gets an endless supply. Items pushed into it are deleted."
+		"Next to a Schematicannon it supplies every block a schematic needs. Perfect for giant builds!"
+	]
+	quest.2BEE6CABA97AC124.quest_subtitle: "An endless supply of one item"
+	quest.2BEE6CABA97AC124.title: "Creative Crate"
+	quest.2BF5AFAF19D83844.quest_desc: [
+		"Gather the whole family at your decorated tree, with the presents underneath and the lights glowing."
+		""
+		"Put the camera on its Camera Stand, look through it and set the Self Timer in the camera controls (hold Sneak). Take the shot, then hurry into the picture and smile!"
+		""
+		"Develop the film, print the photo and hang it in a Photograph Frame (Sticks, Planks and an Item Frame) right next to the tree."
+		""
+		"Happy winter break, everyone!"
+	]
+	quest.2BF5AFAF19D83844.quest_subtitle: "Everyone together by the tree"
+	quest.2BF5AFAF19D83844.title: "Family Photo"
+	quest.2BFE494DB4FC74A3.quest_desc: [
+		"Different waters hide different fish, and each new kind fills a page in your Fishing Journal."
+		""
+		"Catch a Guppy in a lake or river in a warm place like a savanna, jungle or desert, a Tuna in an ocean that is not too warm, and a Cave Eel in underground water between y=40 and y=-45."
+		""
+		"Some fish only bite in certain seasons, biomes or times of day. The Journal tells you where each one lives."
+		"Cook your catch - fish dishes help with your 20 different foods too!"
+	]
+	quest.2BFE494DB4FC74A3.quest_subtitle: "Rivers, oceans and caves all hide different fish"
+	quest.2BFE494DB4FC74A3.title: "Fishing Journal Pages"
+	quest.2C5F56F7402B7C67.quest_desc: [
+		"A pumpjack pulls oil up through a straight column of Industrial Pipes, from the Pumpjack Base down to an Oil Rock. No gaps: the lowest pipe must sit right on the Oil Rock."
+		"From the surface down to Oil Rock is usually about a stack of pipe. A Stonecutter turns each Steel Ingot into 8 Industrial Pipes."
+	]
+	quest.2C5F56F7402B7C67.quest_subtitle: "A pipe from the Oil Rock all the way up"
+	quest.2C5F56F7402B7C67.title: "Pipe to the Deep"
+	quest.2CAAAE4F6278EEDD.quest_desc: [
+		"Grow your tower to 5 or 6 Distillation Outputs and it splits crude oil into more products. The tank must grow too: at least 2x2 wide and 10 tall for 5 Outputs, 12 tall for 6."
+		"Collect a bucket of Kerosene, a bucket of Gasoline and a tank of LPG. LPG is a gas, so fill an empty bucket with it using a Spout."
+		"Kerosene goes into better diesel, and LPG is a great Firebox fuel."
+	]
+	quest.2CAAAE4F6278EEDD.quest_subtitle: "More floors, more products"
+	quest.2CAAAE4F6278EEDD.title: "A Taller Tower"
+	quest.2DB8A0F75BF8A0C9.quest_desc: [
+		"Titanium Ore hides in stone and deepslate, from deep caves up into the hills. You need a diamond pickaxe to mine it."
+		""
+		"Smelt or blast Raw Titanium into Titanium Ingots. Your first rocket engine needs about 6 of them."
+		""
+		"Tip: crush Raw Titanium with Crushing Wheels, then wash it with an Encased Fan blowing through water. You get 9 nuggets, and sometimes Netherite Scrap for the next quest!"
+	]
+	quest.2DB8A0F75BF8A0C9.quest_subtitle: "Every rocket starts with a shiny new metal"
+	quest.2DB8A0F75BF8A0C9.title: "Titanium Hunt"
+	quest.2E115AA7AC426BB7.quest_desc: [
+		"A Computer runs small programs written in Lua. Craft one from stone, redstone and a glass pane, place it, and right-click it to open the screen."
+		""
+		"First steps: type hello, then help. To write your own program, type edit test.lua and add the line print(\"It works!\"). Press Ctrl and pick Save, then Ctrl again and pick Exit. Type test to run it."
+		""
+		"Just for fun: type worm to play a snake game."
+	]
+	quest.2E115AA7AC426BB7.quest_subtitle: "Craft a Computer and run your first program"
+	quest.2E115AA7AC426BB7.title: "Hello, Computer"
+	quest.2FA21DAEB8C2B781.quest_desc: [
+		"A Turtle is a computer that can move, dig and build. Craft one from a Computer, a chest and iron ingots."
+		""
+		"Put some coal in it and type refuel all, then try dance. Craft it with a Diamond Pickaxe to make a Mining Turtle, and tunnel 10 digs a tunnel for you."
+	]
+	quest.2FA21DAEB8C2B781.quest_subtitle: "A little robot that runs your code"
+	quest.2FA21DAEB8C2B781.title: "Turtle Power"
+	quest.2FE42B497319A5ED.quest_desc: [
+		"Every sub needs windows! Pressurized Glass is built to take the crushing pressure deep down."
+		"Craft Copper Pressurized Glass from 8 Glass around a Block of Copper."
+		"Iron Pressurized Glass, made with a Block of Industrial Iron, is just as strong."
+	]
+	quest.2FE42B497319A5ED.quest_subtitle: "See out, keep the sea out"
+	quest.2FE42B497319A5ED.title: "Windows on the Deep"
+	quest.3070382BB1BC9FEC.quest_desc: [
+		"Snap a picture of your house, your town or the whole family!"
+		"Camera: a lever, a button, six iron ingots and a glass pane. Black and White Film: iron, bone meal, gunpowder and dried kelp."
+		"Sneak + right-click with the Camera to open it and load the film. Right-click to look through it, then right-click again to snap!"
+		"Take the film out the same way and craft it with a Water Bottle to develop it. (Color film needs three potions instead - see JEI.)"
+		"Print in a Lightroom (iron trapdoor, redstone torch and planks) using Paper and Black Dye. It needs bright light above it, so keep a lantern right next to it."
+		"Hang your best shots in a Photograph Frame. A Camera Stand and the self-timer get everyone in the picture!"
+	]
+	quest.3070382BB1BC9FEC.quest_subtitle: "Take, develop and print a photo"
+	quest.3070382BB1BC9FEC.title: "Say Cheese!"
+	quest.31296FD49A7EB202.quest_desc: [
+		"Honey Glue marks which blocks belong to your ship. Unlike Super Glue, it only sticks to Simulated Contraptions, so it won't grab other machines by mistake."
+		""
+		"Fill an Iron Sheet with 500 mB of Honey in a Spout. Empty Honey Bottles in an Item Drain to get liquid honey."
+		"Click two corners to glue a box, Ctrl + scroll to grow or shrink it, or hold Alt to place a corner in mid-air."
+		"Tip: a Slimeball can merge two contraptions into one."
+	]
+	quest.31296FD49A7EB202.quest_subtitle: "Glue made just for Simulated Contraptions"
+	quest.31296FD49A7EB202.title: "Sticky Business"
+	quest.3258BEBCA645DC27.quest_desc: [
+		"The Pumpjack Base fills with Crude Oil as it pumps, but no side lets it out until you pick one. Right-click a side of the base with a Wrench until it says Side set to oil."
+		"Use a Mechanical Pump and pipes on that side to fill a Fluid Tank, then fill a bucket from the tank."
+		"Goggles on the base show its tank and which side does what. Goggles on an Oil Rock show how much oil is left."
+	]
+	quest.3258BEBCA645DC27.quest_subtitle: "Your first bucket of Crude Oil"
+	quest.3258BEBCA645DC27.title: "Black Gold"
+	quest.329954585CD5B7C1.quest_desc: [
+		"Welcome to the endgame! Every creative recipe in this chapter is a 5x5 Mechanical Crafting recipe with empty corners, so you need at least 21 Mechanical Crafters."
+		""
+		"One Electron Tube, one Brass Casing and one Crafting Table make 3 crafters."
+		"Build a 5x5 wall without the four corners, use a Wrench so every arrow leads to one exit, and give the wall rotation."
+		""
+		"Not sure how? Hold W over a Mechanical Crafter to watch its Ponder scenes."
+	]
+	quest.329954585CD5B7C1.quest_subtitle: "Every recipe here is a big 5x5 Mechanical Crafting job"
+	quest.329954585CD5B7C1.title: "The Crafter Wall"
+	quest.32F80B7DB7861E6C.quest_desc: [
+		"Craft an Oak Boat, put it in the water and paddle out past the shore."
+		""
+		"Tip: an Oak Boat with Chest carries your treasure home."
+	]
+	quest.32F80B7DB7861E6C.quest_subtitle: "Every sailor starts small"
+	quest.32F80B7DB7861E6C.title: "First Boat"
+	quest.345CE79A962437EF.quest_desc: [
+		"The Onboard Computer steers your dive. Click its screen to set a target depth and a speed."
+		"Pipe Pump Controllers between the Ballast Vent and your tanks. The computer finds them by itself, no wiring needed."
+		"Spin the Pump Controllers with rotation and the computer fills or drains the ballast to hold your depth."
+		""
+		"Open its DIAGNOSTIC page to find leaks and see how deep your hull can safely go."
+	]
+	quest.345CE79A962437EF.quest_subtitle: "Let the computer drive the dive"
+	quest.345CE79A962437EF.title: "Onboard Computer"
+	quest.35975CAE11C5F705.quest_desc: [
+		"Drawing the same hex over and over gets tiring. Store it in an item instead!"
+		""
+		"Craft an empty Trinket (iron ingots around an Amethyst Shard). Hold it in your off-hand and cast Craft Trinket as the Hex Notebook shows."
+		"The spell costs about five Charged Amethyst, plus a dropped stack of amethyst that becomes the Trinket's battery."
+		"Then anyone in the family can right-click the Trinket to cast your hex. Tick the box once your Trinket holds a hex."
+		""
+		"This is the Hex Casting goal for the chapter's final quest."
+	]
+	quest.35975CAE11C5F705.quest_subtitle: "Save a spell anyone can cast"
+	quest.35975CAE11C5F705.title: "A Hex to Keep"
+	quest.35AFC8082E082844.quest_desc: [
+		"Craft a Triangle from 6 Copper Ingots. The Piano, Flute, Lute and other instruments work for caroling too."
+		"Right-click an instrument to open its song menu. Use Upload to add a carol as a .midi file, or play notes on your keyboard."
+		""
+		"A music disc that plays 'A Carol' turns up in villager presents and igloo sled chests."
+	]
+	quest.35AFC8082E082844.quest_subtitle: "Make some holiday music together"
+	quest.35AFC8082E082844.title: "Carol Night"
+	quest.3617D29CCDFD184D.quest_desc: [
+		"On a team, everyone shares quest progress, so the whole family can work on goals together."
+		""
+		"Make a team: open your inventory and click the My Team button at the top-left. Choose Create a Party, give it a name, then invite your family."
+		"Got an invite? Click Accept in the chat message."
+		"Like commands? Type /ftbteams party create <name>, then /ftbteams party invite <player>."
+		""
+		"Tick the box below once you are on a team. Welcome to the family!"
+	]
+	quest.3617D29CCDFD184D.quest_subtitle: "Everything is more fun together"
+	quest.3617D29CCDFD184D.title: "Join a Team"
+	quest.363390C542A00A7A.quest_desc: [
+		"Time for a test flight! Start with a short hop and a gentle landing before you aim for the stars."
+		""
+		"An Altitude Sensor gives a stronger redstone signal the higher it goes. Wear Engineer's Goggles to read your exact height."
+		""
+		"Climb gently while the air is thick: going too fast down low can shake blocks off your rocket and hurt the crew."
+	]
+	quest.363390C542A00A7A.quest_subtitle: "3... 2... 1..."
+	quest.363390C542A00A7A.title: "Liftoff!"
+	quest.3688DA971CCF99A4.quest_desc: [
+		"Pick a chunk that glowed on the scanner and dig down. Bring torches and a water bucket."
+		"Oil Rock forms clusters of dark, streaky rock inside stone, mostly between Y 60 and Y -32 (F3 shows your Y). Where a cluster touches a cave, black Crude Oil leaks out."
+		""
+		"Look right at an Oil Rock to finish this quest. Mark the spot and leave the rock in place: your pumpjack gets built straight above it."
+		"Careful: Crude Oil burns! Fire, lava, Flint and Steel or an explosion can set a whole pool alight."
+	]
+	quest.3688DA971CCF99A4.quest_subtitle: "Find a cluster of Oil Rock underground"
+	quest.3688DA971CCF99A4.title: "Strike Oil!"
+	quest.36C1E96A4C7F7D26.quest_desc: [
+		"Ship Sails catch the wind and push your ship toward its front."
+		"Put a Rudder at the back, below the waterline, so the sails know which way is forward. Mount it under a Swivel Bearing to steer."
+		"Make 2 Ship Sails from 2 Windmill Sails and a String. A Wind Vane shows which way the wind blows."
+		""
+		"Use dye on a sail to paint it any color you like!"
+	]
+	quest.36C1E96A4C7F7D26.quest_subtitle: "The wind is free"
+	quest.36C1E96A4C7F7D26.title: "Set Sail"
+	quest.36EB877EF45841E9.quest_desc: [
+		"Malum is magic made from spirits: glowing crystals that mobs leave behind when defeated with a scythe."
+		""
+		"Mine Soulstone Ore underground and smelt it into Refined Soulstone. Craft a Crude Scythe, plus the Encyclopedia Arcana (book + Refined Soulstone), the Malum guide."
+		"Runewood trees have orange-yellow leaves and grow on open plains. Build a Spirit Altar from Runewood Planks, gold and Refined Soulstone."
+		"First infusion: put Gunpowder and one Arcane Spirit on the altar to make Hex Ash. Farm animals give Sacred Spirits; skeletons give Arcane ones."
+	]
+	quest.36EB877EF45841E9.quest_subtitle: "Magic made from spirits"
+	quest.36EB877EF45841E9.title: "The Spirit Altar"
+	quest.3756CEDFB206EAD7.quest_desc: [
+		"Submarine Propellers push your sub through the water when you spin them with rotation."
+		"Place 4 in a 2x2 square, all facing the same way, and they merge into one big propeller!"
+		""
+		"Another option: a Water Thruster pushes the sub with pumped water."
+	]
+	quest.3756CEDFB206EAD7.quest_subtitle: "Great in water, useless in air"
+	quest.3756CEDFB206EAD7.title: "Underwater Propellers"
+	quest.37E8950752232A08.quest_desc: [
+		"Build a hull from any blocks you like and glue it together with Super Glue."
+		"Then use a Physics Assembler to turn the glued blocks into a ship that really moves. Hold W over it to watch how."
+		""
+		"Add Floaters to keep it on the surface. Each one holds up about 25 blocks of ship."
+		"Floater: 8 Wool around a Phycological Membrane. The membrane is Kelp squashed in a Mechanical Press."
+		"No engine yet? Hold an Oar of Boat near the water and right-click to row."
+	]
+	quest.37E8950752232A08.quest_subtitle: "Build a real ship out of blocks"
+	quest.37E8950752232A08.title: "Shipwright"
+	quest.3A46D340CFD7D328.quest_desc: [
+		"Farmer's Delight adds new crops that grow wild. Break the wild plants to get something you can plant at home."
+		""
+		"Wild Cabbages grow on beaches, Wild Onions in mild places like plains and forests, and Wild Tomatoes in hot, dry places like savannas."
+		""
+		"Careful: village farms can also have a look-alike Onion and Cabbage Seeds from Productive Farming. Those do not count here - the wild plants are the sure way."
+		""
+		"Tip: a Nature's Compass can lead you to the biome you need."
+	]
+	quest.3A46D340CFD7D328.quest_subtitle: "New crops grow wild - find them and start a garden"
+	quest.3A46D340CFD7D328.title: "Wild Vegetables"
+	quest.3B033AF874D63684.quest_desc: [
+		"Make a portal your whole family can walk through!"
+		""
+		"Craft a Warp Scroll (Blank Parchment, lapis and Source Gems). Stand where the portal should lead and use the scroll while sneaking to save that spot."
+		"Blank Parchment is paper ringed by Magebloom Fiber. Put any seeds on your Enchanting Apparatus with 4 Source Gems on the pedestals, plant the Magebloom Seed, and craft each flower into 4 fiber."
+		"Build a rectangle frame of Sourcestone, keep a full Source Jar nearby, then toss the saved scroll into the frame (press Q). Portals are one-way and only work within one dimension."
+		""
+		"This is the Ars Nouveau goal for the chapter's final quest."
+	]
+	quest.3B033AF874D63684.quest_subtitle: "A one-way magic doorway to a saved spot"
+	quest.3B033AF874D63684.title: "Warp Portal"
+	quest.3B8184FF329927C1.quest_desc: [
+		"Finish the Anti Radiation suit. Chestplate: 2 Brass Ingots, 4 Lead Ingots, 2 Graphite Rods. Leggings: 4 Brass, 3 Lead. Boots: 2 Brass, 2 Lead."
+		"Each piece blocks a quarter of the radiation, so all four pieces together block it completely."
+		"Wear the whole suit before you make Uranium Rods: a single rod is more radioactive than 30 Raw Uranium!"
+	]
+	quest.3B8184FF329927C1.quest_subtitle: "Four pieces, zero radiation"
+	quest.3B8184FF329927C1.title: "Full Suit"
+	quest.3BEC76EC1C134E27.quest_desc: [
+		"Village farms now grow all kinds of new crops. Look for Broccoli in plains, savanna, taiga or snowy villages and harvest it for seeds."
+		""
+		"Hold Shift over the seeds to see their traits: Growth speed, Yield, Resistance and Mutability."
+		""
+		"Right-click a ripe crop to harvest it and replant it in one go."
+	]
+	quest.3BEC76EC1C134E27.quest_subtitle: "Productive Farming gives every crop its own traits"
+	quest.3BEC76EC1C134E27.title: "Seeds with Stats"
+	quest.3C29300EE80D675E.quest_desc: [
+		"A Mechanical Bearing turns the blocks attached to its face into a spinning contraption."
+		""
+		"Super Glue sticks blocks together so they move as one: click two corners to glue everything between them."
+		"No slimes nearby? Dough plus Lime Dye makes a Slimeball. Dough is Wheat Flour (from a Millstone) plus a Water Bucket."
+		"Try it: glue a row of planks onto a Bearing and give it power. Wheee!"
+	]
+	quest.3C29300EE80D675E.quest_subtitle: "Your first contraption"
+	quest.3C29300EE80D675E.title: "Make It Move"
+	quest.3C6DB3D7DC09112A.quest_desc: [
+		"Colonists need beds, and new colonists only move in when there is a free one."
+		"Each Residence holds one colonist per level, up to five at level 5."
+		"Craft one: planks all around a torch, with the Build Tool in the top middle. Place a few and keep your Builder busy."
+		"Upgrade them as your Builder's Hut levels up. Bigger homes make happier colonists!"
+		"Make the street pretty too: flower boxes, lamps and lights turn a row of houses into a neighborhood."
+	]
+	quest.3C6DB3D7DC09112A.quest_subtitle: "Homes for your colonists"
+	quest.3C6DB3D7DC09112A.title: "Room for Everyone"
+	quest.3D63DB96B0BDFD6E.quest_desc: [
+		"Before you handle much uranium, make an Anti Radiation Helmet: 2 Brass Ingots, 3 Lead Ingots and 1 Reinforced Glass."
+		"Lead Ore is common underground; smelt Raw Lead into Lead Ingots. Reinforced Glass is 5 Lead Ingots and 4 Glass in a checker pattern."
+		""
+		"Bonus: the helmet works just like Engineer's Goggles, so you can read heat and stress while you wear it."
+		"Need protection right now? A Potion of Iodine (brew Dried Kelp into an Awkward Potion) blocks radiation while it lasts."
+	]
+	quest.3D63DB96B0BDFD6E.quest_subtitle: "Safety first - and it works as goggles, too"
+	quest.3D63DB96B0BDFD6E.title: "Hard Hat"
+	quest.3D89ED32FE36E836.quest_desc: [
+		"Pipe Diesel from its Distillation Output into a tank and fill a bucket."
+		"Diesel runs engines and can also heat a Firebox. You will want lots of it."
+	]
+	quest.3D89ED32FE36E836.quest_subtitle: "The fuel that will run your oil field"
+	quest.3D89ED32FE36E836.title: "Diesel!"
+	quest.3E04385671CA9386.quest_desc: [
+		"An autopilot has to sense and act. With an Avionics Controller on board, the computer can read an Altitude Sensor with getHeight() and move a Throttle Lever with setSignal, from 0 to 15."
+		""
+		"A Navigation Table with a map or compass in it gives getBearing (degrees to turn toward its target) and getDistanceToTarget. getHeading is the way the ship faces. Velocity and Gimbal Sensors report speed and tilt."
+		""
+		"Try a loop that prints your height every second while you fly."
+	]
+	quest.3E04385671CA9386.quest_subtitle: "Eyes and hands for an autopilot"
+	quest.3E04385671CA9386.title: "Flight Instruments"
+	quest.3E770A56CBF7CC4F.quest_desc: [
+		"Every builder needs a good kit. These two make building faster - and a lot more fun."
+		""
+		"Iron Wand: an iron ingot on top of two sticks in a diagonal line. Right-click the side of a wall or floor to add up to 27 blocks at once, using matching blocks from your inventory."
+		"Look the wand up in JEI to read all its tricks, including how to undo a mistake."
+		""
+		"Chalk: craft it from a block of Calcite (found around amethyst geodes). Right-click any block to draw an arrow - great for marking the way home or planning where walls go."
+		"Craft Chalk with a dye to change its color. Sleep in one spot three nights in a row to learn the house symbol, then sneak + right-click a block to pick it from the symbol menu!"
+	]
+	quest.3E770A56CBF7CC4F.quest_subtitle: "Two handy tools for every builder"
+	quest.3E770A56CBF7CC4F.title: "Builder's Kit"
+	quest.3EE1F0BFEABB1939.quest_desc: [
+		"Place an Avionics Controller on your airship and link it to a computer on board with a Wired Modem and Networking Cable. Every computer-ready block on the ship then joins that network."
+		""
+		"The arrow on top marks the ship's bow (front). Propellers and engines get names from where they sit, like fore, aft, port or starboard. Type peripherals to see the list."
+		""
+		"Right-click a side with a Wrench to turn the bow. Right-click the top with it to switch the radar transponder on or off."
+	]
+	quest.3EE1F0BFEABB1939.quest_subtitle: "Connect a whole airship to one computer"
+	quest.3EE1F0BFEABB1939.title: "Ship's Brain"
+	quest.3EEF962F8E2FE93D.quest_desc: [
+		"Use a Steel Ingot on a placed Brass Casing to turn it into a Reactor Casing. A Deployer can do this for you all day long."
+		"Plan big: a small reactor is 5 by 5 and 7 blocks tall, and each Frame, Cooler, Core and Controller is crafted from 16 casings. That adds up to about 1,150 Reactor Casings!"
+		"Automate brass, steel and casings now, and the rest of the build gets much easier."
+	]
+	quest.3EEF962F8E2FE93D.quest_subtitle: "Steel on brass, again and again"
+	quest.3EEF962F8E2FE93D.title: "Reactor Casing"
+	quest.3F3CEC2C0881E19C.quest_desc: [
+		"Monitors placed side by side join into one big screen. Put a few next to your computer, all facing the same way."
+		""
+		"To show a program on it, type monitor, the side it is on, and the program name, like monitor right hello. In your own code, peripheral.find(\"monitor\") gives you a screen to write on."
+		""
+		"Tip: setTextScale(0.5) fits more text, and bigger scales make giant letters for signs."
+	]
+	quest.3F3CEC2C0881E19C.quest_subtitle: "Monitors join into one big screen"
+	quest.3F3CEC2C0881E19C.title: "Big Screen"
+	quest.40AC5D63447D1252.quest_desc: [
+		"The big one: keep your reactor running for a whole Minecraft day (20 real minutes), from one sunrise to the next, without the heat ever reaching red."
+		"Each rod in your pattern uses up about one real rod every 3 minutes, so a full day needs roughly 7 rods per pattern slot. Stock the Rod Inputs, or feed them from a vault with funnels."
+		"Keep the water pumping, check the heat with goggles now and then, and remember the empty-hand shutdown."
+		"Never let the Graphite Rods run out while fuel is left, or the core overheats. Warnings only show for players within 100 blocks of the controller."
+		"Engineer bonus: attach a Display Link to the controller to show a Reactor Summary on a Display Board in your control room."
+		""
+		"When the sun rises again and the core is still calm, you have truly split the atom. Well done!"
+	]
+	quest.40AC5D63447D1252.quest_subtitle: "From one sunrise to the next"
+	quest.40AC5D63447D1252.title: "A Full Day of Power"
+	quest.40EEC7D35DAD68B2.quest_desc: [
+		"Nothing says winter break like twinkly lights strung across the street!"
+		"Fairy Lights: a dye in the center with iron ingots above it and on both sides, and a glass pane below. You get 4 lights in the dye's color."
+		"Hanging Lights: iron ingot, string, iron ingot in a row. Put your Fairy Lights in the same grid to thread them on."
+		"Right-click a fence post with the Hanging Lights, walk to another fence post and right-click it to string them up."
+		"Want more? Star, snowflake and heart lights, Pennant Bunting and Vine Garlands (a vine between two iron ingots) are all in JEI."
+	]
+	quest.40EEC7D35DAD68B2.quest_subtitle: "Make the town sparkle for the holidays"
+	quest.40EEC7D35DAD68B2.title: "Fairy Lights"
+	quest.4195A5D3C7424339.quest_desc: [
+		"Each time a crop finishes growing, it has a small chance to improve one of its traits. Its seeds keep those traits."
+		""
+		"Plant lots of the same crop, check the seeds after each harvest and replant the best ones. Over time your crops grow faster and give more."
+		""
+		"Bees living in a hive can cross-breed crops planted close to it into brand new kinds. Look up Crop Mutation in the recipe viewer."
+		""
+		"A Seeds Bag (9 seeds) plants a 3x3 patch in one click, but the bag does not keep traits - plant your best seeds by hand."
+	]
+	quest.4195A5D3C7424339.quest_subtitle: "Breed better plants, one harvest at a time"
+	quest.4195A5D3C7424339.title: "Prize-Winning Crops"
+	quest.41B4C21C6433F944.quest_desc: [
+		"Aquathorns are small, gentle ancestors of the Guardians, and they only live inside Ocean Monuments."
+		"Swim in, scoop one into a Water Bucket and carry it all the way home."
+		"They are rare. If none show up, wait nearby for a while or try another monument in open deep ocean."
+		""
+		"Build it a cozy aquarium. Your crew has been to the bottom of the sea and back!"
+	]
+	quest.41B4C21C6433F944.quest_subtitle: "Bring a living treasure home from the sea floor"
+	quest.41B4C21C6433F944.title: "Treasure of the Deep"
+	quest.4225088DB6CAFB84.quest_desc: [
+		"Put 2 Nitrate Dust, 750 mB of Diesel and 250 mB of Kerosene in a Basin under a Mechanical Mixer. Out comes a full bucket of High Cetane Diesel."
+		"Crushing Dirt with Crushing Wheels gives Nitrate Dust about 1 time in 20 (the rest of the dirt is used up), so crush a few stacks."
+		"Kerosene needs a tower with at least 5 Distillation Outputs."
+	]
+	quest.4225088DB6CAFB84.quest_subtitle: "Mix your diesel into something stronger"
+	quest.4225088DB6CAFB84.title: "High Cetane Diesel"
+	quest.4268B25568DB76E1.quest_desc: [
+		"Source is the power behind most Ars Nouveau magic."
+		""
+		"Find a rare Archwood tree (bright red, blue, green or purple leaves) and build an Imbuement Chamber from Archwood Planks and gold. Put an Amethyst Shard or Lapis inside and wait for it to become a Source Gem."
+		"Later, keep a Source Jar within 2 blocks of the chamber to speed it up. An Agronomic Sourcelink near growing crops fills jars within 5 blocks of it."
+		"Fun fact: Ars Technica's Source Motor can even turn Source into Create power."
+	]
+	quest.4268B25568DB76E1.quest_subtitle: "Magic fuel made from amethyst"
+	quest.4268B25568DB76E1.title: "Source Gems"
+	quest.441482DEF6667D8E.quest_desc: [
+		"Nature's Aura is magic drawn from the life of the land. Craft its guide first: the Book of Natural Aura (2 paper, leather and a sapling)."
+		""
+		"Craft Brilliant Fiber (gold nuggets, Short Grass and leaf blocks; collect both with shears) and place it in the leafy top of a tree. Over time its leaves turn to gold."
+		"Break fully golden leaves for Gold Leaf. Crafting a Gold Leaf turns it into Gold Powder for rituals."
+	]
+	quest.441482DEF6667D8E.quest_subtitle: "Golden leaves for nature magic"
+	quest.441482DEF6667D8E.title: "Brilliant Trees"
+	quest.4474DAE4C72D7E80.quest_desc: [
+		"Time to stay a while! Build a real base on the Moon with these three things:"
+		""
+		"Walls: smelt Shattered Lunar Regolith back into Lunar Regolith, then use a Stonecutter to make Lunar Regolith Bricks."
+		"Air: there is no air anywhere on the Moon, even inside your base, so build a refill station. A placed Backtank fills up when it gets rotation (even a Hand Crank works)."
+		"Home point: beds explode on the Moon! Use a charged Respawn Anchor, and keep a spare helmet and a full backtank in a chest beside it."
+		""
+		"Keep enough fuel for the trip home, and come back down gently: hitting thick air too fast heats up your ship."
+	]
+	quest.4474DAE4C72D7E80.quest_subtitle: "A home among the craters"
+	quest.4474DAE4C72D7E80.title: "Base on the Moon"
+	quest.45212DFE252F6FAB.quest_desc: [
+		"Balloons take you up; propellers take you places. The Andesite Propeller is the easy one to make."
+		""
+		"Recipe: a Propeller (Iron Sheets around Andesite Alloy), a Wooden Slab and a Shaft, stacked top to bottom."
+		"Spin it with a shaft and it pushes air. Reverse the spin, or use a Wrench on it, to push the other way."
+		"Thrust gets weaker high up where the air is thin, and as your ship speeds up."
+		"Engineer's Goggles show how much thrust each propeller makes. Craft it on its own to swap to a Wooden Propeller and back."
+	]
+	quest.45212DFE252F6FAB.quest_subtitle: "Spin it to push your ship along"
+	quest.45212DFE252F6FAB.title: "Propeller Power"
+	quest.4648C52D4C5308AE.quest_desc: [
+		"Pick a tree near home (a big spruce looks great) or grow your own."
+		"Craft Glow Lights from Glowstone Dust, an Amethyst Shard, String and a Dye, then right-click leaves with them to make the leaves glow. Red ones count for this quest - mix in any colors you like!"
+		""
+		"Top it off with a Star Light: Iron Ingot on top, White Stained Glass Pane, any Dye and White Stained Glass Pane in the middle, a Gold Nugget at the bottom. It sits right on the leaves."
+		""
+		"Glowstone comes from the Nether or from Cleric villagers. Use a Diamond instead of a dye for rainbow Prismatic Glow Lights."
+	]
+	quest.4648C52D4C5308AE.quest_subtitle: "Glowing branches and a star on top"
+	quest.4648C52D4C5308AE.title: "Deck the Tree"
+	quest.4653738B4981213B.quest_desc: [
+		"The Navigation Table gives off a redstone signal toward a destination. The signal is strongest when your ship faces right at it."
+		""
+		"Recipe: a Brass Sheet, a Precision Mechanism and a Brass Casing, stacked top to bottom."
+		"Give it a Compass (it points to spawn), a Lodestone Compass, an Explorer's Compass, a Cartographer's explorer map, a treasure map with a red X, or a map with a banner marked on it."
+		"Marking home is easy: right-click a banner at your base while holding a map."
+		"A Display Link can show the distance and arrival time. Clever builders can wire the signal into the steering for an autopilot!"
+	]
+	quest.4653738B4981213B.quest_subtitle: "Point your ship at faraway places"
+	quest.4653738B4981213B.title: "Find Your Way"
+	quest.470B65DDBDFB4E16.quest_desc: [
+		"Claim the land around your home. Claimed land is protected, so other players cannot break your builds."
+		"The world is split into chunks of 16 by 16 blocks, and you claim whole chunks."
+		""
+		"Quick way: stand at home, press the ' key (apostrophe) to open the Parties and Claims menu, and click Claim."
+		"Map way: stand near home and press M to open the world map. Hold right-click and drag over your land. Let go, and a menu pops up: pick Claim Selected."
+		"The same menu lets you choose who else may build on your land."
+		"Tick the box below when your land is claimed."
+	]
+	quest.470B65DDBDFB4E16.quest_subtitle: "Keep your home safe"
+	quest.470B65DDBDFB4E16.title: "Stake Your Claim"
+	quest.4723C0D28F946FA2.quest_desc: [
+		"This block turns a glued group of blocks into a Simulated Contraption: a build with real weight that can roll, float and fly."
+		""
+		"Recipe: a Lever on top of an Andesite Casing, with Andesite Alloy on both sides."
+		"Place it on your build and mark the whole thing with Super Glue or Honey Glue. Then hold right-click on the assembler and pull its lever."
+		"Afterwards you can still walk on it, open chests and keep building. Any Physics Assembler can take it apart again."
+		"Build light: wood and wool are light, while stone and metal blocks are heavy."
+	]
+	quest.4723C0D28F946FA2.quest_subtitle: "The heart of every flying machine"
+	quest.4723C0D28F946FA2.title: "The Physics Assembler"
+	quest.47B36A2025459959.quest_desc: [
+		"The Rocket Thruster is made on Mechanical Crafters set up 3 wide and 4 tall. Check JEI for the exact layout."
+		""
+		"You need: your Titanium Nozzle, 4 Sturdy Sheets, 2 Iron Sheets, 1 Iron Ingot, 1 Titanium Sheet and 1 Titanium Ingot."
+		""
+		"Careful: the exhaust is extremely hot! Keep people, pets and anything that can burn away from the flame."
+	]
+	quest.47B36A2025459959.quest_subtitle: "The heart of every rocket"
+	quest.47B36A2025459959.title: "Rocket Engine"
+	quest.48959F02F6753BA4.quest_desc: [
+		"Craft 1 Ginger with 3 Wheat for 2 Gingerbread blocks, or a Hay Bale with 3 Ginger for 6."
+		""
+		"Craft a Gingerbread block with Sugar for Frosted Gingerbread. Gingerbread also makes stairs, slabs, doors and trapdoors."
+	]
+	quest.48959F02F6753BA4.quest_subtitle: "Mix ginger and wheat into building blocks"
+	quest.48959F02F6753BA4.title: "Gingerbread Blocks"
+	quest.491466B8843AE8FF.quest_desc: [
+		"A Redstone Relay gives a computer six more redstone sides, anywhere on its network. It does the job of the Redstone Integrator from older packs. It is not a modem itself, so put a Wired Modem on it."
+		""
+		"Right-click that modem, then try this in the lua prompt: r = peripheral.find(\"redstone_relay\") and then r.setOutput(\"top\", true). A lamp on top of the relay lights up. getInput reads redstone coming in."
+		""
+		"This is how scripts switch machines on and off, for example by powering a Clutch to stop a shaft."
+	]
+	quest.491466B8843AE8FF.quest_subtitle: "Switch redstone anywhere on your network"
+	quest.491466B8843AE8FF.title: "Redstone Relay"
+	quest.496EE5B34666B850.quest_desc: [
+		"The air runs out high above the clouds. Above about height 5000 you cannot breathe, and there is no air at all in Deep Space or on the Moon."
+		""
+		"Wear a Copper Diving Helmet and a Copper Backtank full of air. They work in space just like underwater."
+		"Fill the backtank by placing it down and giving it rotation. Bring spare air for long trips!"
+		""
+		"Extra: Copper Anchor Boots let you walk around your ship in zero gravity."
+	]
+	quest.496EE5B34666B850.quest_subtitle: "There is no air up there"
+	quest.496EE5B34666B850.title: "Suit Up"
+	quest.4A42E4446D288B96.quest_desc: [
+		"Zinc Ore is common underground in the Overworld, anywhere below Y level 70."
+		""
+		"Mine it with an iron pickaxe or better, then smelt the Raw Zinc into Zinc Ingots. Grab some Copper Ingots too - brass needs both."
+	]
+	quest.4A42E4446D288B96.quest_subtitle: "A shiny metal for brass"
+	quest.4A42E4446D288B96.title: "Zinc Hunting"
+	quest.4D48BA36CB34F4B6.quest_desc: [
+		"Craft a Kettle (copper, a bucket, leather and sticks) and set it on a Stove or campfire - it needs heat from below."
+		""
+		"Fill it with a Milk Bucket, add cocoa beans and sugar, and it brews Hot Cocoa. Scoop it out with Glass Bottles."
+		""
+		"Hot Cocoa clears one bad effect. A Cooking Pot can make it too."
+	]
+	quest.4D48BA36CB34F4B6.quest_subtitle: "A warm drink after a snowy day"
+	quest.4D48BA36CB34F4B6.title: "Hot Cocoa Break"
+	quest.4E4CBC9AEC6E9BB4.quest_desc: [
+		"Craft a Keg (iron, planks and a honeycomb). Open it and add a Milk Bucket, a brown mushroom, pumpkin seeds and sugar."
+		""
+		"Cheese needs a Warm Keg. Place a campfire or another heat source within 2 blocks of it (in snowy places use two) - the Keg screen shows the temperature."
+		""
+		"When it is done, use a Honeycomb on the Keg to pour an Unripe Flaxen Cheese Wheel. Place it and wait for it to ripen."
+		"Cut the ripe wheel with a knife to get cheese wedges."
+	]
+	quest.4E4CBC9AEC6E9BB4.quest_subtitle: "A Keg turns milk into a wheel of cheese"
+	quest.4E4CBC9AEC6E9BB4.title: "Say Cheese!"
+	quest.4E642A239EA75300.quest_desc: [
+		"Bountiful Fares adds wild fruit trees. Orange trees grow in jungles, Lemon trees along rivers, and Plum trees in meadows and flower forests."
+		""
+		"Collect one of each fruit. Take some saplings home too and plant your own orchard!"
+	]
+	quest.4E642A239EA75300.quest_subtitle: "Wild fruit trees hide in faraway biomes"
+	quest.4E642A239EA75300.title: "Fruit Hunter"
+	quest.4FF668CA31C14035.quest_desc: [
+		"Mount a Boat Engine at the back of your ship with its propeller in the water."
+		"Sneak + right-click it to add fuel like coal, then right-click to take the tiller."
+		"Hold right-click and move the mouse to set your speed. Sneak to let go."
+	]
+	quest.4FF668CA31C14035.quest_subtitle: "No wind? Bring an engine"
+	quest.4FF668CA31C14035.title: "Full Speed Ahead"
+	quest.5209009100FFBADC.quest_desc: [
+		"A Booster Thruster burns Blocks of Coal stacked behind it, on the side away from the flame. It gives a huge push, great for lifting a heavy rocket off the pad."
+		"Build it on Mechanical Crafters (3 wide, 4 tall) like a Rocket Thruster, but it needs 6 Sturdy Sheets instead of 4, plus its own Titanium Nozzle."
+		""
+		"A redstone signal lights it. Once lit, it cannot be throttled or turned off until the coal runs out! Each Block of Coal burns for 10 seconds."
+		""
+		"Drop empty boosters with a Stage Separator: it pops apart when it gets a redstone pulse."
+	]
+	quest.5209009100FFBADC.quest_subtitle: "A huge push with no off switch"
+	quest.5209009100FFBADC.title: "Solid Rocket Booster"
+	quest.538E26A0C14AB007.quest_desc: [
+		"Each Creative Core also needs a Heart of the Sea. You only find them in Buried Treasure chests."
+		""
+		"Look for treasure maps in shipwreck and ocean ruin chests, travel to the X and dig down. An Explorer's Compass can search for Buried Treasure too."
+	]
+	quest.538E26A0C14AB007.quest_subtitle: "X marks the spot"
+	quest.538E26A0C14AB007.title: "Heart of the Sea"
+	quest.53AAB484C931137D.quest_desc: [
+		"A town is its people. Grow your colony to 10 colonists!"
+		"Build a Tavern: planks all around a barrel, with the Build Tool in the top middle. It houses 4 colonists and brings in visitors. A colony can only have one."
+		"Right-click a visitor to see what gift they want. Give it to them and they join your colony. (Once in a while a sneaky one runs off with it!)"
+		"Every new colonist needs a free bed, so keep building and upgrading Residences."
+		"Open the Town Hall to check the citizen count. When it says 10, tick the checkmark below."
+		"Then switch on the lights, line everyone up in the town square and take a photo. Welcome home!"
+	]
+	quest.53AAB484C931137D.quest_subtitle: "A finished town with 10 colonists"
+	quest.53AAB484C931137D.title: "Hearth and Home"
+	quest.5463180688974B6A.quest_desc: [
+		"A Backpack holds lots of extra items, like a chest you can take anywhere."
+		"Craft it from 4 Leather, 4 String and a Chest."
+		"Right-click it to open it. B opens the backpack you carry, but the minimap uses B for waypoints too. If B opens a waypoint screen instead, set a new Open Backpack key in Controls."
+	]
+	quest.5463180688974B6A.quest_subtitle: "A chest you can carry"
+	quest.5463180688974B6A.title: "Pack Your Bags"
+	quest.552FE0909889387A.quest_desc: [
+		"Craft Nameplates from Paper, a Stick and Andesite Alloy (makes 4)."
+		""
+		"Put one on your ship and right-click it to write a name. Every Nameplate on the ship shares the name."
+		"Right-click with dye to color the letters, or with Honeycomb to lock the name."
+		"Let the youngest crew member pick the name!"
+	]
+	quest.552FE0909889387A.quest_subtitle: "Every great airship needs a great name"
+	quest.552FE0909889387A.title: "Name Your Ship"
+	quest.555795E13A4D1387.quest_desc: [
+		"Put it all together: a sealed hull with Ballast Tanks, Pressurized Glass windows, propellers, air and an Onboard Computer."
+		"Assemble it with a Physics Assembler, just like your first ship."
+		"Then take it under, look around, and bring everyone back up safely!"
+		""
+		"Tip: wood hulls crack in deep water, while iron goes much deeper. Run DIAGNOSTIC before a long dive."
+	]
+	quest.555795E13A4D1387.quest_subtitle: "Build your first submarine"
+	quest.555795E13A4D1387.title: "Dive, Dive, Dive!"
+	quest.56C0164BD9167508.quest_desc: [
+		"Hex Casting is magic you draw: patterns on a glowing grid that work like a tiny program."
+		""
+		"Mine an amethyst geode with a pickaxe. Fully grown clusters drop Amethyst Dust, and about 1 in 4 also drops a Charged Amethyst (Fortune raises the odds)."
+		"Craft a Staff (Charged Amethyst, sticks and planks) and a Hex Notebook (book + Amethyst Dust)."
+		"Keep Amethyst Dust in your inventory to pay for spells. Right-click with the staff and draw Mind's Reflection, then Compass' Purification, then Conjure Light."
+		"A light appears right where your head was. Step back and look at it!"
+	]
+	quest.56C0164BD9167508.quest_subtitle: "Draw a spell in the air"
+	quest.56C0164BD9167508.title: "Your First Hex"
+	quest.593C1A82AD664D05.quest_desc: [
+		"Make a Hand Crank from planks and Andesite Alloy, then combine it with a Cogwheel to get a Crank Wheel."
+		""
+		"Hold right-click on it to spin it. Sneak while you hold to spin the other way."
+		"It meshes with the Cogwheels next to it, so you can test small machines by hand. It gets tiring, though!"
+	]
+	quest.593C1A82AD664D05.quest_subtitle: "Power by hand, no water needed"
+	quest.593C1A82AD664D05.title: "Crank It!"
+	quest.598145048DBA5F86.quest_desc: [
+		"The big one! Fly your airship across the map to a spot at least 2,000 blocks from home, with the whole crew aboard."
+		""
+		"Open your world map (press M), pick a far-off goal on the opposite side, and plan the route together."
+		"Pack spare fuel for the engines, snacks for the crew, and a Navigation Table pointed at your goal."
+		"Late crew members can warp aboard through the airship Waystone mid-trip."
+		"Land safely, take a screenshot of the whole crew, and tick the box!"
+	]
+	quest.598145048DBA5F86.quest_subtitle: "The great family airship voyage"
+	quest.598145048DBA5F86.title: "Across the Map"
+	quest.59877AD4D705CC8B.quest_desc: [
+		"Put a Waystone at your home so you can always get back."
+		"Craft it from 3 Stone Bricks, 3 Obsidian and a Warp Stone in the middle. Mine Obsidian with a Diamond Pickaxe."
+		"Place it near your home and give it a name. Right-click a waystone to travel to any other waystone you have activated."
+		"Some villages have a waystone too. Right-click it once to activate it."
+		"Family members must activate your waystone once before they can travel there. Trips cost a little XP (more for longer trips), so keep some XP handy."
+		"Other styles like Mossy or Deepslate Waystones work the same, but this quest looks for the plain Waystone."
+	]
+	quest.59877AD4D705CC8B.quest_subtitle: "Your way home, from anywhere"
+	quest.59877AD4D705CC8B.title: "Home Waystone"
+	quest.5A469370B90083A0.quest_desc: [
+		"Your Builder constructs every other building in the colony, so this hut comes first."
+		"Craft it: planks all around a wooden door, with the Build Tool in the top middle. The Build Tool is not used up."
+		"Place it with the Build Tool just like the Town Hall. Then right-click the hut, open Build Options and click Build Building. The Required Resources tab shows what to bring your Builder."
+		"Once the hut is done, have your Builder build the Town Hall too."
+	]
+	quest.5A469370B90083A0.quest_subtitle: "The colonist who builds everything else"
+	quest.5A469370B90083A0.title: "Hire a Builder"
+	quest.5AF54AD4434D9E58.quest_desc: [
+		"Craft a Reactor Blueprint (6 Steel Ingots, a Display Board, a Precision Mechanism and an Empty Schematic). Right-click it to set a pattern of Uranium Rods (heat) and Graphite Rods (cooling)."
+		"Load real rods that match the pattern into the Reactor Rod Inputs, and pipe water into the Reactor Fluid Input. Never let the water drop below 1000 mB."
+		"Right-click the Reactor Controller with the blueprint to start it. Then hook shafts to the Reactor Output and power something big!"
+		"Start gentle: lots of cooling, not much fuel. Check the controller with goggles and keep the heat in the green Safety zone."
+		""
+		"Server tip: make a world backup before the very first start-up."
+	]
+	quest.5AF54AD4434D9E58.quest_subtitle: "Pattern, rods, water... go!"
+	quest.5AF54AD4434D9E58.title: "First Start-Up"
+	quest.5AFF693A4FC63569.quest_desc: [
+		"Wild Ginger grows in jungles. Break it to get Ginger Flowers (shears give you the whole plant instead)."
+		"Plant Ginger Flowers on farmland like seeds. Fully grown plants give Ginger and extra flowers."
+		""
+		"No jungle nearby? Sniffers can dig up Ginger Flowers, and igloos often have a sled outside with Ginger already in its chest."
+	]
+	quest.5AFF693A4FC63569.quest_subtitle: "Every gingerbread house starts with ginger"
+	quest.5AFF693A4FC63569.title: "Ginger Hunt"
+	quest.5B843A63BD5842B3.quest_desc: [
+		"Build an Ember Bore (it needs a Mechanical Core) and place it so its blades touch bedrock. Use hoppers to feed it coal and to pull out the Ember Shards and Crystals it digs up."
+		"An Ember Activator is two blocks tall. Point a hopper into the side of its bottom block to feed it the crystals, and it makes Ember, the power for every Embers machine."
+		"To move Ember, link an Ember Emitter to an Ember Receptor by right-clicking each with the Tinker's Hammer. Emitters need a redstone signal. A Copper Cell stores Ember."
+	]
+	quest.5B843A63BD5842B3.quest_subtitle: "Dig up crystals and burn them for power"
+	quest.5B843A63BD5842B3.title: "Ember from the Deep"
+	quest.5B9BAFC82866E4BA.quest_desc: [
+		"Red bricks are nice. Pearl, Scarlet, Blue, Dean and Verdant bricks are nicer!"
+		"Put one block of Create's colored stone in the middle of 8 Brick items (smelted from clay) to get 4 fancy bricks. Limestone makes Pearl, Crimsite Scarlet, Asurine Blue, Ochrum Dean and Veridium Verdant."
+		"Those stones show up in thick, colorful bands underground. Limestone also forms where lava touches liquid honey."
+		"A Stonecutter turns them into long, short, tiled and corner patterns, and a furnace makes cracked bricks."
+		"Any color is great for building - this quest asks for 8 Pearl Bricks."
+	]
+	quest.5B9BAFC82866E4BA.quest_subtitle: "Create Deco bricks give walls some character"
+	quest.5B9BAFC82866E4BA.title: "Bricks in Every Color"
+	quest.5DD71D7AA28ED27B.quest_desc: [
+		"Place a Regular Engine and right-click it with a Shaft to add the output."
+		"Then right-click it with the parts it asks for: a Crankshaft, a Steel Cogwheel, a Large Steel Cogwheel, a Mechanical Belt, Steel Pipes and a Steel Mechanism. Engineer's Goggles show the next one."
+		"Finish it with Diesel Engine Cylinders, made from Aluminum Sheets."
+		"Pump Diesel in. The engine also makes Carbon Dioxide: pump it out into an Exhaust, or the engine chokes and stops."
+		"Hold W over the Regular Engine to watch the Ponder scene."
+	]
+	quest.5DD71D7AA28ED27B.quest_subtitle: "Turn diesel into rotation"
+	quest.5DD71D7AA28ED27B.title: "Diesel Engine"
+	quest.5DDE360E16E309BF.quest_desc: [
+		"Use a Mechanical Press to flatten Titanium Ingots into Titanium Sheets, and Titanium Alloy into Titanium Alloy Sheets."
+		""
+		"You also need Sturdy Sheets. Crush Obsidian into Powdered Obsidian, then run it through a sequenced assembly: Spout lava on it and press it twice. Make 5: 1 for the nozzle and 4 for the engine."
+		""
+		"Nozzle recipe: 1 Sturdy Sheet, 1 Titanium Sheet, 2 Titanium Alloy Sheets and 2 Titanium Alloy."
+	]
+	quest.5DDE360E16E309BF.quest_subtitle: "Where the fire comes out"
+	quest.5DDE360E16E309BF.title: "Titanium Nozzle"
+	quest.5E0B0E604A627079.quest_desc: [
+		"Throttle: run the pump's drive shaft through an Analog Transmission set by a Throttle Lever. Driven from the shaft side, more signal slows the pump and full signal stops it. A Wrench flips the lever's signal."
+		""
+		"Steering: RCS Thrusters on the nose and tail push while they get a redstone signal, but they are weak below height 2000. A Vector Thruster (a Rocket Thruster plus redstone) tilts with redstone on its sides."
+		""
+		"A Linked Typewriter turns keyboard keys into Redstone Link signals. Like code? A ComputerCraft computer next to a thruster can read it and set its thrust."
+	]
+	quest.5E0B0E604A627079.quest_subtitle: "Throttle up, steer, and try not to spin"
+	quest.5E0B0E604A627079.title: "Flight Controls"
+	quest.5E326D29075C3220.quest_desc: [
+		"Craft a Present from 8 Paper in a ring (8 Cardboard works too)."
+		"Place it, put a gift inside, type a family member's player name in the To: box and press Pack. Only they (and you) can open it!"
+		""
+		"Craft a present with any dye to change its color, but this quest only counts a plain, undyed Present."
+	]
+	quest.5E326D29075C3220.quest_subtitle: "Something special for someone special"
+	quest.5E326D29075C3220.title: "Wrap a Gift"
+	quest.5F1355DD92EBBF7E.quest_desc: [
+		"Place the Blaze Burner right under your Basin and feed it logs or coal so it burns brightly."
+		""
+		"Add Copper Ingots and Zinc Ingots to the Basin. The Mixer turns each pair into 2 Brass Ingots."
+		"Brass opens up the clever half of Create."
+	]
+	quest.5F1355DD92EBBF7E.quest_subtitle: "Copper and zinc, mixed hot"
+	quest.5F1355DD92EBBF7E.title: "Brass!"
+	quest.5F447F2FE80A7262.quest_desc: [
+		"Make a Whisk from Andesite Alloy and Iron Sheets, then craft a Mechanical Mixer and a Basin."
+		""
+		"Put the Basin down, place the Mixer above it with one empty block in between, and power the Mixer."
+		"Toss ingredients into the Basin and the Mixer combines them."
+		"Fun fact: mixing Andesite with Iron Nuggets makes Andesite Alloy at half the crafting cost."
+	]
+	quest.5F447F2FE80A7262.quest_subtitle: "Stir things together"
+	quest.5F447F2FE80A7262.title: "Mechanical Mixer"
+	quest.5F5E18CAAD6AA4C2.quest_desc: [
+		"Ars Nouveau lets you design your own spells from little pieces called glyphs."
+		""
+		"Craft a Novice Spell Book from a book plus an iron sword, pickaxe, axe and shovel. Select it in your hotbar and press C to snap glyphs together into a spell."
+		"Also craft a Tattered Tome (a book and a lapis). It holds the whole Ars Nouveau guide."
+	]
+	quest.5F5E18CAAD6AA4C2.quest_subtitle: "Build your own spells, one glyph at a time"
+	quest.5F5E18CAAD6AA4C2.title: "Novice Spell Book"
+	quest.6122EE1AFAB114DE.quest_desc: [
+		"Most villages have a Bounty Board, sometimes a short walk from the center. Very small villages do not have one."
+		"Right-click the board, pick a job and click Accept. Some jobs ask you to deliver supplies like bread or wheat, others to defeat a few mobs. Pick the kind you like!"
+		"When the job is done, come back and click Complete to collect your reward."
+		"Everyone gets their own jobs, so the whole family can help out."
+	]
+	quest.6122EE1AFAB114DE.quest_subtitle: "Help a village and get paid"
+	quest.6122EE1AFAB114DE.title: "Odd Jobs"
+	quest.619E87B2C3E68EC5.quest_desc: [
+		"Steering Wheel (Large Cogwheel, Andesite Casing and Shaft, top to bottom): it turns a shaft exactly as far as you turn the wheel."
+		"Hook it to a Mechanical Bearing holding Symmetric Sails to make a rudder. Set the bearing's Movement Mode to Only Place when Anchor Destroyed so it stays put."
+		""
+		"Throttle Lever (a Stick on a Brass Casing): drag it to set a smooth redstone signal from 0 to 15. Wire it to your Hot Air Burner to climb and sink gently."
+		""
+		"Want keyboard controls? A Linked Typewriter turns key presses into Redstone Link signals. Got a gamepad? A Tweaked Linked Controller lets you fly with it."
+	]
+	quest.619E87B2C3E68EC5.quest_subtitle: "Climb, sink and steer like a pilot"
+	quest.619E87B2C3E68EC5.title: "Take the Controls"
+	quest.623DE1E8E080BC1B.quest_desc: [
+		"Time to put it all together!"
+		""
+		"Sink a Mechanical Bearing, facing up, into the middle of a round field so the arm on top sits at crop height. Line the glued arm with Mechanical Harvesters facing the way the arm spins."
+		"Power the Bearing and the arm circles the field, picking ripe crops and replanting them."
+		"Glue a chest onto the arm and the harvest lands right inside."
+		"Out of season, crops grow very slowly. A glass roof (up to 16 blocks above the crops) lets them grow at full speed all year."
+		"Stuck? Hold W over the Mechanical Harvester to watch its Ponder scene."
+	]
+	quest.623DE1E8E080BC1B.quest_subtitle: "Crops that harvest themselves"
+	quest.623DE1E8E080BC1B.title: "First Automated Farm"
+	quest.64EB2BF1B4416A1B.quest_desc: [
+		"Smelt a Book to get Cooking for Blockheads I. Add 2 Crafting Tables and 2 Diamonds to make book II, which goes into the Cooking Table."
+		""
+		"Place the Fridge and the Oven right next to the Cooking Table. Kitchen Counters can join more blocks to your kitchen."
+		""
+		"The Cooking Table then shows every meal you can make from the food in your kitchen - a great help for eating 20 different foods!"
+		"You can dye the Fridge and Oven any color you like."
+	]
+	quest.64EB2BF1B4416A1B.quest_subtitle: "A Cooking Table that knows every recipe you can make"
+	quest.64EB2BF1B4416A1B.title: "Dream Kitchen"
+	quest.67611A61032A7659.quest_desc: [
+		"Mechanical Craft it from a Creative Core, 4 Fluid Tanks, 2 Water Buckets, 2 Lava Buckets, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite."
+		""
+		"Right-click it with a bucket of any fluid to set it. Pipes can then pull that fluid out forever, and any fluid pushed back in is deleted."
+	]
+	quest.67611A61032A7659.quest_subtitle: "A bottomless tank"
+	quest.67611A61032A7659.title: "Creative Fluid Tank"
+	quest.67E05EE837A22B2B.quest_desc: [
+		"The altar slowly drains Aura from the land. Time to give some back!"
+		""
+		"Craft a Herbivorous Absorber (planks, Infused Iron, a Peony and your second Token of Joy) and place it in the Overworld among small flowers. It eats them and turns them into Aura."
+		"Plant many kinds of flowers. It gets tired of eating the same one, and about six kinds keep it working well."
+		""
+		"This is the Nature's Aura goal for the chapter's final quest."
+	]
+	quest.67E05EE837A22B2B.quest_subtitle: "Feed it flowers, get Aura back"
+	quest.67E05EE837A22B2B.title: "Herbivorous Absorber"
+	quest.68023E936828BD37.quest_desc: [
+		"Put the wrapped presents under the tree, then look at a plain Present there to check the first box."
+		"When the whole family is online, take turns opening them. Who got what?"
+		""
+		"Tick the box once everyone has given a gift and opened one."
+	]
+	quest.68023E936828BD37.quest_subtitle: "Presents under the tree"
+	quest.68023E936828BD37.title: "Gift Exchange"
+	quest.6863DAE36173C788.quest_desc: [
+		"A Nature's Compass points to the nearest biome you choose, like Snowy Plains or a Cherry Grove."
+		"Craft it from a Compass, 4 Saplings and 4 Logs of any kind."
+		"Right-click it, pick a biome and start the search. Then follow the needle!"
+	]
+	quest.6863DAE36173C788.quest_subtitle: "Find any biome you like"
+	quest.6863DAE36173C788.title: "Which Way to the Snow?"
+	quest.69625C40FA934FE5.quest_desc: [
+		"Mechanical Craft it from a Creative Core, 4 Blaze Cakes, 4 Blaze Burners, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite."
+		""
+		"Use it on a Blaze Burner and that burner never needs fuel again. Use it again to change the heat level."
+	]
+	quest.69625C40FA934FE5.quest_subtitle: "Fuel forever"
+	quest.69625C40FA934FE5.title: "Creative Blaze Cake"
+	quest.6A0B6525FE48A804.quest_desc: [
+		"Gingerbread plus any Gumdrop makes 16 Gingerbread Cookies."
+		"Eggnog takes Ginger, a Milk Bucket, an Egg and a Glass Bottle. You get the bottle back after drinking."
+		""
+		"Leave a plate out by the tree!"
+		""
+		"Bonus: stick a Gumdrop on the side of a Gingerbread block and put a Carved Pumpkin on top to make a Gingerbread Golem buddy."
+	]
+	quest.6A0B6525FE48A804.quest_subtitle: "A house-warming snack"
+	quest.6A0B6525FE48A804.title: "Cookies and Eggnog"
+	quest.6A8E67E8A818391E.quest_desc: [
+		"In engines, High Cetane Diesel only burns in High Cetane Engine Cylinders. Craft one from a Diesel Engine Cylinder, a Fire Charge and a Precision Mechanism."
+		"An engine built with them runs on High Cetane Diesel, spinning faster and pushing harder than a plain Diesel engine."
+	]
+	quest.6A8E67E8A818391E.quest_subtitle: "Engine cylinders made for the good stuff"
+	quest.6A8E67E8A818391E.title: "Tuned for Cetane"
+	quest.6AABB5B3CE940866.quest_desc: [
+		"Pipe water into an Electrolyzer and it makes Oxygen."
+		"No electricity? Put a Shaft in its module slot and spin it. The Electrolyzer makes its own power from the rotation!"
+		"Pipe the Oxygen to an Oxygen Diffuser and give the diffuser a redstone signal. It fills your sealed sub with breathable air."
+		"Bigger subs use more oxygen."
+	]
+	quest.6AABB5B3CE940866.quest_subtitle: "Your crew needs to breathe"
+	quest.6AABB5B3CE940866.title: "Fresh Air"
+	quest.6AB07D90C2040135.quest_desc: [
+		"Hold Left Alt (Option on a Mac) to open the Build Modes wheel: Line, Wall, Floor, Cube, Circle, Sphere, Dome and more."
+		"Pick a mode and hold a block. Right-click where the shape starts, aim where it should end, and right-click again to build it all at once. Pick Disable on the wheel to go back to normal."
+		"Open Modifier Settings from the wheel for Mirror and Array - they copy everything you place, perfect for matching towers. Oops? Undo is on the wheel too."
+		""
+		"Now craft the Randomizer Tool: a flower with iron ingots above it and on both sides, and redstone below. Shift + right-click to pick up to 9 blocks for its mix, then scroll to set how often each appears."
+		"Right-click places a random block from the mix (keep those blocks in your inventory) - great for paths, old stone walls and forest floors that don't look like a checkerboard."
+	]
+	quest.6AB07D90C2040135.quest_subtitle: "Walls, floors and domes in a couple of clicks"
+	quest.6AB07D90C2040135.title: "Effortless Building"
+	quest.6B5B5EB0F308A478.quest_desc: [
+		"Each creative recipe needs 8 Sturdy Sheets, and so does each Creative Core. Time for a small production line!"
+		""
+		"Crush Obsidian with Crushing Wheels to get Powdered Obsidian. Then send it down a sequenced assembly belt: a Spout pours in lava, then two Mechanical Presses in a row each press it once."
+	]
+	quest.6B5B5EB0F308A478.quest_subtitle: "Obsidian, lava and a lot of pressing"
+	quest.6B5B5EB0F308A478.title: "Sturdy Sheets"
+	quest.6DD21F867D2A2B37.quest_desc: [
+		"A computer next to a Vendor can read and change its price. Type peripherals to see its side, then v = peripheral.wrap(\"left\") (your side). v.getTotalPrice() reads it in spurs, and v.setTotalPrice(64) sets it to one cog."
+		""
+		"Ideas: a weekend sale, or a Chat Box that tells everyone about new stock. Brass Depositors can be priced from code the same way."
+	]
+	quest.6DD21F867D2A2B37.quest_subtitle: "Let a computer set your shop's prices"
+	quest.6DD21F867D2A2B37.title: "Robot Shopkeeper"
+	quest.6DE351198CECB53C.quest_desc: [
+		"Craft a Wreath from 4 leaves around an empty middle. Right-click your front door with it to hang it there (shears take it back off), or place it on a wall."
+		""
+		"A Snow Globe is just Glass on top of a Smooth Stone Slab. Set one on a table or a windowsill."
+		""
+		"From December 20 to January 30 (real-world dates), villagers decorate too: they hang wreaths on doors and leave presents, and kids in snowy and taiga villages have snowball fights!"
+	]
+	quest.6DE351198CECB53C.quest_subtitle: "A wreath for the door, a snow globe for the shelf"
+	quest.6DE351198CECB53C.title: "Deck the Halls"
+	quest.6FBAC9FA560DD635.quest_desc: [
+		"An Explorer's Compass points to places like villages, shipwrecks and temples."
+		"Craft it from a Compass, 4 Cobwebs and 4 Cracked Stone Bricks."
+		"Cut Cobwebs with Shears (old mineshafts are full of them). Smelt Stone Bricks in a furnace to crack them."
+		"Right-click it, pick a structure and search. A Village is a great first pick!"
+	]
+	quest.6FBAC9FA560DD635.quest_subtitle: "Find villages, shipwrecks, temples and more"
+	quest.6FBAC9FA560DD635.title: "Point Me to a Village"
+	quest.70844F14B059492D.quest_desc: [
+		"A house becomes a home when there is somewhere comfy to sit."
+		"Chairs: a wooden slab, a plank and a wool block, anywhere in the grid. Red wool makes a Red Chair. Right-click to sit; a Wrench toggles the armrests and back."
+		"Cushions: a plank and a wool block make 2 soft, bouncy Cushions."
+		"Hammock Cloth: white wool in the middle, string on both sides, and a stick above and below. This quest wants 2 Red Chairs and a White Hammock Cloth."
+		"Hang it between two Rope and Nails (4 string and an iron ingot make 2) placed facing each other, then nap the afternoon away."
+		"Going camping? Three wool in a column make a Sleeping Bag. Crouch and use it to lay it down."
+	]
+	quest.70844F14B059492D.quest_subtitle: "Somewhere to sit and somewhere to nap"
+	quest.70844F14B059492D.title: "Make It Cozy"
+	quest.70E937744A97E004.quest_desc: [
+		"Crush Coal (not Charcoal - in this pack it turns into Charcoal Dust, which will not work) with Crushing Wheels to get Coal Dust about half the time, then press Coal Dust into Graphene with a Mechanical Press."
+		"You also need Steel Ingots. Any Steel Ingot works; one way is to mix Coal Dust and an Iron Ingot in a Basin."
+		"A Graphite Rod is a 3 wide, 4 tall Mechanical Crafter recipe: Steel Ingots down both sides and Graphene down the middle."
+		"Graphite Rods cool the reactor, and the Anti Radiation Chestplate needs two of them."
+		"Tip: a reactor eats well over a thousand Steel Ingots, so automate steel early."
+	]
+	quest.70E937744A97E004.quest_subtitle: "Steel and graphene keep the core calm"
+	quest.70E937744A97E004.title: "Cooling Rods"
+	quest.714260FA9B80B707.quest_desc: [
+		"A Player Detector sees who is nearby, and a Chat Box can post messages in chat. Both are built from a Peripheral Casing."
+		""
+		"Put both next to a computer and write a loop: check the detector with getPlayersInRange(8), and when someone new arrives, call sendMessage(\"Welcome home!\") on the Chat Box."
+		""
+		"Right-clicking the Player Detector sends a player_click event, so it works as a doorbell too."
+	]
+	quest.714260FA9B80B707.quest_subtitle: "A doorbell that greets the family"
+	quest.714260FA9B80B707.title: "Welcome Home"
+	quest.7317B0A4513D4F2C.quest_desc: [
+		"The Creative Blaze Cake needs 4 Blaze Cakes and 4 Blaze Burners."
+		""
+		"Blaze Cake: press an Egg, Sugar and Cinder Flour (crushed Netherrack) together in a Basin to get a Blaze Cake Base, then fill it with lava from a Spout."
+		"Blaze Burner: right-click a Blaze or a Blaze Spawner with an Empty Blaze Burner."
+	]
+	quest.7317B0A4513D4F2C.quest_subtitle: "A treat for your blazes"
+	quest.7317B0A4513D4F2C.title: "Cakes and Burners"
+	quest.734D70BBEE5BFB7A.quest_desc: [
+		"Uranium Ore lights up when you touch it or walk on it. Look deep in the Overworld, from Y=16 down to bedrock (most common around Y=-24). You need a diamond pickaxe."
+		"Run Raw Uranium through Crushing Wheels to get Crushed Raw Uranium, then crush that again for 9 Uranium Powder each."
+		""
+		"Careful: uranium is radioactive! Even one piece in your inventory gives you Radiation, which hurts fast and spreads to anyone within about 10 blocks of you."
+		"Bigger stacks hurt more. Put uranium in a chest right away, and drink a Potion of Iodine first if you have to carry some."
+	]
+	quest.734D70BBEE5BFB7A.quest_subtitle: "Uranium hides deep underground"
+	quest.734D70BBEE5BFB7A.title: "Glowing Rocks"
+	quest.73762F597AF7ED34.quest_desc: [
+		"Set the Pumpjack Base on top of your pipe column. Place the Pumpjack Hammer Holder behind it, and a Pumpjack Crank on top of a Machine Input."
+		"Build the hammer above them: a Hammer Head over the base, a Hammer Connector over the crank, and Hammer Parts in between. Super Glue the whole hammer together."
+		"Give the Machine Input rotation and the pumpjack starts nodding."
+		""
+		"Hold W over the Pumpjack Base to watch the Ponder scene. If goggles on the base still say Machine Invalid while it nods, the pipe column under it does not reach an Oil Rock."
+	]
+	quest.73762F597AF7ED34.quest_subtitle: "The nodding machine that brings oil up"
+	quest.73762F597AF7ED34.title: "Build a Pumpjack"
+	quest.73D5E1784AC12835.quest_desc: [
+		"Propellers need spinning, and a water wheel won't come along for the ride. The Portable Engine burns fuel to make rotation anywhere."
+		""
+		"Recipe: an Iron Sheet, an Engine Assembly and a Blast Furnace, stacked top to bottom. It comes out red; dye it later if you like."
+		"Engine Assembly: a sequenced assembly where an Iron Sheet goes through a Mechanical Saw, then a Mechanical Press, 8 times."
+		"Feed it coal or charcoal by hand, hopper or funnel. A Blaze Cake superheats it for extra power."
+		"Set which way it spins on its value panel."
+		"Advanced: Universal Joint Heads can carry rotation between two separate moving parts."
+	]
+	quest.73D5E1784AC12835.quest_subtitle: "Rotation you can take on board"
+	quest.73D5E1784AC12835.title: "Engine Room"
+	quest.7405F65411A7D1DF.quest_desc: [
+		"Steer for the Moon. When you get close enough, you drop into its sky. Fire your engines to slow down and land softly."
+		""
+		"Moon gravity is weak, so falls hurt much less. It is quiet up here: no mobs live on the Moon."
+		""
+		"Bring home some Moon dust: in the bright highlands, dig under the loose top layer. Lunar Regolith breaks into Shattered Lunar Regolith. The dark seas are basalt."
+	]
+	quest.7405F65411A7D1DF.quest_subtitle: "Touch down softly on the Moon"
+	quest.7405F65411A7D1DF.title: "One Small Step"
+	quest.74BAD4D4641EED4D.quest_desc: [
+		"Flat roofs and empty holes for windows? Not in this family!"
+		"Oak Roof: two oak logs in a little stair shape plus a stick makes 2. Matching top, steep and attic pieces finish the job. Stone and terracotta roofs come from the Stonecutter."
+		"Windows: a glass block inside 8 sticks makes 4 Window Bases, and 4 Window Bases around an oak log make 4 Resizeable Oak Windows. Three trapdoors in a column make Shutters."
+		"Rope Bridge: 2 string over 3 oak slabs makes 4 pieces - perfect for crossing a river or reaching a treehouse."
+		"Every wood type has its own version (check JEI), but this quest checks for the oak ones."
+	]
+	quest.74BAD4D4641EED4D.quest_subtitle: "Give your house a proper shape"
+	quest.74BAD4D4641EED4D.title: "Roofs, Windows and Bridges"
+	quest.74E958AD63695D02.quest_desc: [
+		"A Source Block is like a monitor nobody can see: a computer writes on it, and a Display Link carries the text to a Display Board."
+		""
+		"Right-click a Display Board with the Display Link, attach the link to the Source Block, and pick Given data from computer in the link's menu. Then use write and setCursorPos on the Source Block."
+		""
+		"Display Boards need rotation to flip. Great for train times, tank levels or a family message board."
+	]
+	quest.74E958AD63695D02.quest_subtitle: "Put computer text on Create Display Boards"
+	quest.74E958AD63695D02.title: "On the Board"
+	quest.75AB2FE4D8898992.quest_desc: [
+		"Build a Slicer from a Cogwheel, an Andesite Casing and a Turntable, then right-click it with a knife to give it a blade."
+		""
+		"Set it above a Depot or a belt and give it rotation. It does Cutting Board recipes for you and slowly wears down the knife. If it says it is turning the wrong way, reverse the rotation."
+		""
+		"For hot meals, put a Mechanical Mixer over a Basin with a Blaze Burner under it. Keep the burner fed with fuel, put the ingredients and the bowls in the Basin, and the Mixer cooks Cooking Pot recipes."
+		""
+		"Hold W over any of these blocks to watch its Ponder scene. Link it all with belts and the kitchen runs itself!"
+	]
+	quest.75AB2FE4D8898992.quest_subtitle: "Slice and Dice puts Create machines to work in the kitchen"
+	quest.75AB2FE4D8898992.title: "Automated Kitchen"
+	quest.7643893FFC444372.quest_desc: [
+		"Craft Enriched Soul Soil: 4 Soul Soil in the corners, 4 Obsidian on the sides and a Nether Star in the middle. Light it with Flint and Steel to get green Enriching Fire."
+		"Or craft an Enriching Campfire from the soil, 3 Sticks and 3 Logs. For more campfires, use an Encased Fan to blow normal Campfire items through the green fire."
+		"Now point an Encased Fan through the green fire. Yellowcake in the airflow (dropped, or on a belt or Depot) comes out as Enriched Yellowcake."
+	]
+	quest.7643893FFC444372.quest_subtitle: "Enrich yellowcake with a fan"
+	quest.7643893FFC444372.title: "Green Fire"
+	quest.76F903AC04BDB1AB.quest_desc: [
+		"A Roast Chicken is a feast you set on the table. Craft it from cooked chicken, 2 baked potatoes, 2 carrots, an onion, an egg, bread and a bowl."
+		""
+		"Place it, then right-click it with a bowl to serve a Plate of Roast Chicken. One feast serves several plates, so call everyone to dinner!"
+	]
+	quest.76F903AC04BDB1AB.quest_subtitle: "One big meal, plates for everyone"
+	quest.76F903AC04BDB1AB.title: "Feast for the Family"
+	quest.7720084746253DD0.quest_desc: [
+		"Every airship starts with a balloon: a dome of Hot Air Envelopes with a Hot Air Burner right underneath. Hot air rises, fills the dome from the top down and lifts your ship."
+		""
+		"Envelopes: 2 White Wool and 2 Sticks make 4. The book counts white ones - right-click them with dye to paint them later."
+		"Hot Air Burner: 4 Iron Sheets, a Block of Coal, 2 Andesite Alloy and a Redstone Dust."
+		"Give the burner a redstone signal to start heating, and set its max output on its value panel. Plain wool walls hold hot air too."
+		"Bigger balloons lift more. Keep the inside empty - blocks in there take up space."
+		"Hover over an envelope or the burner in your inventory and hold W to watch its Ponder scene."
+	]
+	quest.7720084746253DD0.quest_subtitle: "Hot air in a dome of envelopes makes lift"
+	quest.7720084746253DD0.title: "Lighter Than Air"
+	quest.78CA9F2F0F615301.quest_desc: [
+		"Put Uranium Powder in a Basin under a Mechanical Mixer. Each powder melts into 25 mB of Liquid Uranium (no heat needed)."
+		"A Mechanical Press over a Basin of Liquid Uranium squeezes every 100 mB into one Yellowcake."
+		"Also fill a Bucket with Liquid Uranium using a Spout. Every Reactor Core needs one Uranium Bucket, and a small reactor has 5 cores. The bucket is very radioactive."
+	]
+	quest.78CA9F2F0F615301.quest_subtitle: "Melt it, press it, bucket it"
+	quest.78CA9F2F0F615301.title: "Yellowcake"
+	quest.79E663C17A70C75C.quest_desc: [
+		"Craft a Camera: Lever, Iron Ingot and a Button on top, Iron Ingot, Glass Pane and Iron Ingot in the middle, and 3 Iron Ingots at the bottom."
+		"Sneak + right-click it to load Film. Black and White Film uses an Iron Nugget, Bone Meal, Iron Ingots, Gunpowder and Dried Kelp. Color Film swaps in Gold and Lapis."
+		""
+		"Right-click to raise the camera, then right-click again to snap. A sled race makes a great first photo!"
+		""
+		"A Camera Stand (Iron Ingot, 4 Sticks, 2 Smooth Stone Slabs) holds the camera, so the photographer can be in the picture too."
+	]
+	quest.79E663C17A70C75C.quest_subtitle: "Every family needs a camera"
+	quest.79E663C17A70C75C.title: "Say Cheese!"
+	quest.7A93DCC96CA44701.quest_desc: [
+		"Mechanical Craft the Creative Motor from a Creative Core, 4 Steam Engines, 4 Precision Mechanisms, 8 Sturdy Sheets, 2 Blocks of Brass and 2 Blocks of Netherite."
+		""
+		"Place it, then hold right-click on its panel and move the mouse to pick a speed. It spins forever without any fuel and has power to spare for your biggest machines."
+		""
+		"Hoping for a creative thruster too? The Creative Rocket Thruster and the other creative thrusters have no survival recipe in this pack, so this motor is the crown of your workshop."
+	]
+	quest.7A93DCC96CA44701.quest_subtitle: "The crown of the Creative Workshop"
+	quest.7A93DCC96CA44701.title: "Endless Power"
+	quest.7AC95A58A94BFB7B.quest_desc: [
+		"Nearly every machine in this chapter is built from Steel Mechanisms and Heavy Machinery Casing, so make a few of each before you go looking for oil."
+		""
+		"Heavy Machinery Casing: use a Heavy Plate on a placed Steel Casing."
+		"Steel Mechanisms come off a Deployer assembly line that starts with a Heavy Plate. JEI shows every step."
+		"Steel Ingots: crush Coal into Coal Dust with Crushing Wheels, then mix Coal Dust and an Iron Ingot in a Basin under a Mechanical Mixer. (A regular Blast Furnace can't make steel.)"
+		"Aluminum Sheets (for the Oil Hammer and engine parts) need electric power: crushed Bauxite is split in a heated Steel Chemical Vat with two Electrode Holders. JEI shows the setup."
+	]
+	quest.7AC95A58A94BFB7B.quest_subtitle: "Every oil machine starts with steel parts"
+	quest.7AC95A58A94BFB7B.title: "Steel for the Oil Field"
+	quest.7B8059EE00E4C395.quest_desc: [
+		"The full Copper Diving Suit is a Copper Diving Helmet, Diving Chestplate, Diving Leggings and Copper Diving Boots."
+		"Wear all four to swim safely down to 280 m. Without the full suit, deep water starts to hurt past 120 m."
+		"The chestplate takes your backtank's spot, so keep a Copper Backtank in your inventory. The helmet breathes from it."
+		""
+		"Tip: a Seaglide pulls you through the water like a little torpedo!"
+	]
+	quest.7B8059EE00E4C395.quest_subtitle: "Swim where your sub can't go"
+	quest.7B8059EE00E4C395.title: "Deep-Sea Diver"
+	quest.7C4E10DE3EA82DA7.quest_desc: [
+		"Every new fish you catch is written in your Fishing Journal. Lost it? Craft a new one from a Book and any fish."
+		""
+		"Craft Bait from rotten flesh, bone meal, seeds and a plant or mushroom. To load it, open your inventory, pick up the Bait and right-click it onto your rod. Bait makes fish bite faster."
+		""
+		"An Angling Table (string, copper and planks) lets you upgrade your rod with new lines, hooks and bobbers."
+	]
+	quest.7C4E10DE3EA82DA7.quest_subtitle: "Every catch goes in your Fishing Journal"
+	quest.7C4E10DE3EA82DA7.title: "Gone Fishing"
+	quest.7CADC59AAE415361.quest_desc: [
+		"This chapter needs two Nether Stars: one for Enriched Soul Soil (the green fire) and one for the Reactor Controller."
+		"The only way to get one is to defeat the Wither. Each Wither takes 3 Wither Skeleton Skulls and 4 Soul Sand or Soul Soil."
+		"Make it a family event: summon it far from home, bring your best armor and some healing, and fight it together."
+	]
+	quest.7CADC59AAE415361.quest_subtitle: "Two Nether Stars, one Wither each"
+	quest.7CADC59AAE415361.title: "Star Power"
+	quest.7D811A95BCA4DB02.quest_desc: [
+		"Embers is magical machinery that runs on glowing crystals from deep underground. It all starts with Caminite."
+		""
+		"Mix 4 clay balls and some sand into Caminite Blend, then smelt it into Caminite Bricks."
+		"Mine Lead Ore and craft a Tinker's Hammer (iron, lead and sticks). Put it in a crafting grid with two ingots to pound them into a plate."
+	]
+	quest.7D811A95BCA4DB02.quest_subtitle: "Bricks and a hammer for Ember machines"
+	quest.7D811A95BCA4DB02.title: "Sturdy Ceramic"
+	quest.7E7B742F2AC1F434.quest_desc: [
+		"Craft a Farm Controller: Stone Bricks around a Daylight Detector, a Composter and a Comparator."
+		""
+		"Build a wall of Stone Bricks, Bricks, glass or Hoppers around your field and add the controller. The smallest farm is 3x3 and the corners can be left open. Hold W over the controller for its Ponder scene."
+		""
+		"Right-click the controller to check it: it says the farm is assembled, or what is wrong. Crops inside are harvested into the controller automatically and still get chances to improve their traits."
+	]
+	quest.7E7B742F2AC1F434.quest_subtitle: "A Farm Controller harvests your crops for you"
+	quest.7E7B742F2AC1F434.title: "Walled Farm"
+	quest.7E9D48DAB2EC0AC0.quest_desc: [
+		"Craft a Flint Knife (a flint on top of a stick) and a Cutting Board (sticks and planks)."
+		""
+		"Place the board and right-click it with some food to set it down, then right-click with your knife to slice it. A Cabbage becomes Cabbage Leaves and raw beef becomes Minced Beef."
+		""
+		"Knives also cut grass. Now and then you get Straw, which makes rope and canvas."
+	]
+	quest.7E9D48DAB2EC0AC0.quest_subtitle: "Every cook needs a sharp knife"
+	quest.7E9D48DAB2EC0AC0.title: "Knife and Cutting Board"
+	quest.7ED025D3D0D57D6A.quest_desc: [
+		"Close the loop so your refinery runs all by itself:"
+		"- Your Diesel Engine turns the pumpjack's Machine Input, fed by Diesel piped straight from the tower."
+		"- A Firebox under the tower burns the tower's own LPG for heat. Pump its Carbon Dioxide into an Exhaust."
+		"- Extra products flow into tanks or a Flarestack, so nothing backs up."
+		""
+		"Tick the box once it has run for a whole Minecraft day without your help. You built a real oil refinery!"
+	]
+	quest.7ED025D3D0D57D6A.quest_subtitle: "Oil in, fuel out, nobody pushing buttons"
+	quest.7ED025D3D0D57D6A.title: "Refinery on Autopilot"
+	quest.7F162EC06D3B266D.quest_desc: [
+		"Craft a White Sleeping Bag from 3 White Wool stacked in a column (or dye any sleeping bag with White Dye). Other colors won't count for this quest."
+		"Crouch and right-click to roll it out next to the tree, then the whole family camps out together."
+		""
+		"Sweet dreams - there might be presents in the morning!"
+	]
+	quest.7F162EC06D3B266D.quest_subtitle: "Camp out by the tree"
+	quest.7F162EC06D3B266D.title: "Holiday Sleepover"
+	task.024846BAF3CB6784.title: "Look at your placed Waystone"
+	task.037259352F668069.title: "Craft an Ember Bore"
+	task.0393AF03ECA4556B.title: "Place a Basin"
+	task.03A0E0423B7D9D44.title: "I shut it down by hand"
+	task.03EECF1A1A18A814.title: "Star Light"
+	task.05A2B04111AC9125.title: "Place a Regular Engine"
+	task.064E52282C176DFA.title: "Place a Monitor"
+	task.09C6B9D213150A28.title: "Put a Cooking Pot on top"
+	task.0B01EF2FBF6C824D.title: "Rode down a snowy hill"
+	task.0C32583D6460A33F.title: "Respawn Anchor"
+	task.0C885A3F55A1162B.title: "Place a Flarestack"
+	task.0C914C3274125CD3.title: "Find a Bounty Board"
+	task.0D4506352CE8DB52.title: "21 Mechanical Crafters"
+	task.0E40FB0CECEF3C34.title: "Check on the Reactor Controller"
+	task.0F7B34593031A406.title: "Place a Thruster"
+	task.10A330D08EA98EAC.title: "Place a Builder's Hut"
+	task.11066054934200DA.title: "Craft an Empty Chunk Loader"
+	task.125C6A549F06C900.title: "Make a Broccoli Seeds Bag"
+	task.12F53A44638D1752.title: "Look at your sub's Onboard Computer"
+	task.146D3C39769A4E17.title: "My land is claimed"
+	task.156AB90EF01CA90E.title: "My script runs it on its own"
+	task.17D532769B1E8C71.title: "Oak Sled"
+	task.1D208A0EC5810285.title: "Place a Tavern"
+	task.1DA9829234454FBC.title: "I ate 20 different foods"
+	task.1DB8ED0295746F5B.title: "We dove and came back up!"
+	task.1F148784B17D58AE.title: "The family photo"
+	task.1FE741556B8CAE92.title: "Place a Mechanical Harvester"
+	task.208F0ACFAAE07AF9.title: "Flew across the map"
+	task.214FE0F6975AE91F.title: "Place a Keg"
+	task.2626E2BA9FC5E460.title: "Place a Crank Wheel"
+	task.26698661CC95D3B3.title: "Place a Firebox"
+	task.26788657E637C249.title: "Place an Ember Activator"
+	task.271A9EAC2C02CE0B.title: "We had liftoff and landed!"
+	task.286C0E4A0922A3C2.title: "Place a Runewood Totem Base"
+	task.28CFCE229AA91C98.title: "4 Fairy Lights"
+	task.29A9F300520B42A8.title: "Place a Residence"
+	task.29F70F3289A3676B.title: "We swapped gifts!"
+	task.2D5C27E24A1354E7.title: "Build the Natural Altar"
+	task.30EDE502CBDD00CD.title: "Place a Slicer"
+	task.3142E0467F5B1919.title: "Place a Kettle"
+	task.31F94C5547FE4B69.title: "Look at a monument's Prismarine"
+	task.322DFE42B05CEA0C.title: "Reach Deep Space"
+	task.33BC236ABEC630A4.title: "Our town has 10 colonists"
+	task.33C8BAD59ABDE15B.title: "Place a Mechanical Mixer"
+	task.33E2D152372B8967.title: "Press Graphene"
+	task.369A0CEF21F18058.title: "All five arts mastered"
+	task.37456712E4B3D45C.title: "Place a Herbivorous Absorber"
+	task.3759A7280B50C5F9.title: "My Trinket holds a hex"
+	task.379CEA6F853BAA77.title: "Craft an Empty Blaze Burner"
+	task.380ADD0A21EBAB4B.title: "Craft Enriched Soul Soil"
+	task.38E2A5CAADE6A364.title: "I am on a team"
+	task.3934A46BAF746078.title: "Catch a Blaze"
+	task.39B52D1B60177AB4.title: "White Sleeping Bag"
+	task.3B85F3D8FB600982.title: "Place a Distillation Output"
+	task.3BFF7994F95BA4D1.title: "Look at a Reactor Rod Input"
+	task.3D1C99432C3635F2.title: "Place an Avionics Controller"
+	task.3EA11F6FC2CCEF50.title: "It runs on its own!"
+	task.414CA9D0CD34E934.title: "Place a Roast Chicken"
+	task.41E7022530EA008A.title: "Red Portable Engine (dye it later)"
+	task.422999CAE4D7378D.title: "Carve a rune into a log"
+	task.426350BE6194F84B.title: "Place a Mechanical Mixer"
+	task.42DBE48AC5CF8885.title: "Craft a Reactor Blueprint"
+	task.443E99A490980C4C.title: "Build an Enchanting Apparatus"
+	task.44B08B12BB84BFB5.title: "I read the welcome page"
+	task.45C768A4DA3A0C91.title: "Lights hung up"
+	task.466DE732313F0400.title: "Look at a placed Chest"
+	task.46B4CF0F9B9A6AA7.title: "Red Glow Lights on leaves"
+	task.4731CDEF277389F0.title: "Cook 16 Vegetable Soup"
+	task.474721E71790EC75.title: "Enrich some Yellowcake"
+	task.48490B16DBB644DF.title: "Place a Water Wheel"
+	task.4BC91E581FC86149.title: "I started the reactor!"
+	task.4E5D02F7BE38D2DA.title: "Mine Raw Uranium"
+	task.4FB9622FCBB1C41C.title: "We have lift-off!"
+	task.4FD0887B5D8A4AC1.title: "Air refill station (placed Backtank)"
+	task.50E1FB42EB893744.title: "Look at your Reactor Alarm"
+	task.52A9E9808F8BF0C5.title: "Place a Mechanical Press"
+	task.52CB31D1B3CA99D0.title: "Serve a plate"
+	task.533503EBE33F1020.title: "My Python script ran in-game"
+	task.5446B10232A5C9EA.title: "Hang a lantern on a wall"
+	task.558AF5C5FC59DD2E.title: "Place a Flower Box"
+	task.5601352CCB6A42FE.title: "Place a Stove"
+	task.564E2431645FCBDD.title: "Gingerbread Door"
+	task.579AB1F35F171329.title: "Cut grass with a knife for Straw"
+	task.587DA59AA78A1B22.title: "It ran for a full day!"
+	task.5926C9BCBC3C067C.title: "Land on the Moon"
+	task.59656FA041F65807.title: "Build an Imbuement Chamber"
+	task.5C5516D3028116CF.title: "Place an Andesite Chunk Loader"
+	task.5C59149403482EB0.title: "Place a Pumpjack Hammer Holder"
+	task.5FB88BBC3364D313.title: "Place it and watch it spin"
+	task.60B68F3A6D496EAC.title: "Moon dust samples"
+	task.60E98A68D42E1FB1.title: "Place a Pumpjack Base"
+	task.61D3157A8E25D24C.title: "Place a Pumpjack Crank"
+	task.61E91BCAD05BB8E0.title: "One of my crops gained a better trait"
+	task.63F34662739D0978.title: "Place a Vendor"
+	task.65532BBEB9F5CB90.title: "Place a Distillation Controller"
+	task.6762E875D5EE9A8C.title: "Place an Angling Table"
+	task.6D07C7A1C1AABF8D.title: "Crush it into Uranium Powder"
+	task.6DCF59E0D1F19EEE.title: "Craft a Creative Motor"
+	task.6ECBD7DF322F48EC.title: "Look at a Reactor Output"
+	task.6EF980E9F642A366.title: "Oak Way Sign"
+	task.6F859960E7146172.title: "Look at a Reactor Fluid Input"
+	task.6FA1CBE7C7DBF021.title: "Place a Farm Controller"
+	task.70A11C126485BBDF.title: "Build a Spirit Altar"
+	task.70AD975A15604E92.title: "A present under the tree"
+	task.71932F17FA7189CA.title: "Fill a Uranium Bucket"
+	task.72E4F8EE1B1F9654.title: "Look at your Conjured Light"
+	task.735265D27B694590.title: "Place a Barometer"
+	task.735D943BA79E6F72.title: "Craft Graphite Rods"
+	task.739C802375C5BD9D.title: "My farm harvests by itself!"
+	task.76BD29AF1EDA7252.title: "Place a Redstone Relay"
+	task.773065746A752BE5.title: "Frosted Gingerbread icing"
+	task.7736D4621E664ACE.title: "Look at your Warp Portal"
+	task.79BE23B4F5E92945.title: "Place an Exhaust"
+	task.79D1C949A7E7C203.title: "Gingerbread walls"
+	task.7B19A2B20C05C110.title: "Look at an Oil Rock"
+	task.7B8C483C9CADD712.title: "Place the Town Hall"
+	task.7BB426A05A2E6C47.title: "Place a Hot Air Burner"
+	task.7CC3934893BFE43A.title: "Place a Mechanical Bearing"
+	task.7D594740BC3DDE63.title: "Lunar Regolith Brick walls"
+	task.7DD185F37B5A8C88.title: "Press Yellowcake"
+	task.7E8C850C19F734BB.title: "Ripen a Flaxen Cheese Wheel"
+}

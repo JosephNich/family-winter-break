@@ -1,0 +1,271 @@
+{
+  "slug": "strike_oil",
+  "order": 4,
+  "title": "Strike Oil",
+  "subtitle": "Find oil, pump it up and refine it into fuel",
+  "icon": "tfmg:crude_oil_bucket",
+  "quests": [
+    {
+      "key": "steel_parts",
+      "title": "Steel for the Oil Field",
+      "subtitle": "Every oil machine starts with steel parts",
+      "description": [
+        "Nearly every machine in this chapter is built from Steel Mechanisms and Heavy Machinery Casing, so make a few of each before you go looking for oil.",
+        "",
+        "Heavy Machinery Casing: use a Heavy Plate on a placed Steel Casing.",
+        "Steel Mechanisms come off a Deployer assembly line that starts with a Heavy Plate. JEI shows every step.",
+        "Steel Ingots: crush Coal into Coal Dust with Crushing Wheels, then mix Coal Dust and an Iron Ingot in a Basin under a Mechanical Mixer. (A regular Blast Furnace can't make steel.)",
+        "Aluminum Sheets (for the Oil Hammer and engine parts) need electric power: crushed Bauxite is split in a heated Steel Chemical Vat with two Electrode Holders. JEI shows the setup."
+      ],
+      "icon": "tfmg:steel_mechanism",
+      "tasks": [
+        {"type": "item", "item": "tfmg:steel_mechanism", "count": 4},
+        {"type": "item", "item": "tfmg:heavy_machinery_casing", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": [],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "oil_prospector",
+      "title": "Oil Prospector",
+      "subtitle": "Two tools that tell you where to dig",
+      "description": [
+        "Oil hides underground in Oil Rock, mostly between Y 60 and Y -32. Don't dig blind!",
+        "",
+        "Surface Scanner: place it on top of a Machine Input spinning at 64 RPM or faster. Chunks with Oil Rock glow on its 7x7 top, with the scanner's own chunk in the middle.",
+        "No glow after a few seconds means no oil nearby, so try somewhere else. Press F3+G to see chunk borders.",
+        "",
+        "Oil Hammer: right-click the ground. It only checks the chunk you are in: Strong traces = Oil Rock within about 20 blocks, Traces = 50, Small traces = 100, Very faint = farther, No traces = none in this chunk."
+      ],
+      "icon": "tfmg:surface_scanner",
+      "tasks": [
+        {"type": "item", "item": "tfmg:surface_scanner", "count": 1},
+        {"type": "item", "item": "tfmg:oil_hammer", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["steel_parts"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "strike_oil",
+      "title": "Strike Oil!",
+      "subtitle": "Find a cluster of Oil Rock underground",
+      "description": [
+        "Pick a chunk that glowed on the scanner and dig down. Bring torches and a water bucket.",
+        "Oil Rock forms clusters of dark, streaky rock inside stone, mostly between Y 60 and Y -32 (F3 shows your Y). Where a cluster touches a cave, black Crude Oil leaks out.",
+        "",
+        "Look right at an Oil Rock to finish this quest. Mark the spot and leave the rock in place: your pumpjack gets built straight above it.",
+        "Careful: Crude Oil burns! Fire, lava, Flint and Steel or an explosion can set a whole pool alight."
+      ],
+      "icon": "tfmgtweaks:oil_rock",
+      "tasks": [
+        {"type": "observe", "block": "tfmgtweaks:oil_rock", "title": "Look at an Oil Rock"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["oil_prospector"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "pipe_down",
+      "title": "Pipe to the Deep",
+      "subtitle": "A pipe from the Oil Rock all the way up",
+      "description": [
+        "A pumpjack pulls oil up through a straight column of Industrial Pipes, from the Pumpjack Base down to an Oil Rock. No gaps: the lowest pipe must sit right on the Oil Rock.",
+        "From the surface down to Oil Rock is usually about a stack of pipe. A Stonecutter turns each Steel Ingot into 8 Industrial Pipes."
+      ],
+      "icon": "tfmg:industrial_pipe",
+      "tasks": [
+        {"type": "item", "item": "tfmg:industrial_pipe", "count": 64}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["strike_oil"],
+      "x": 5, "y": 2
+    },
+    {
+      "key": "pumpjack",
+      "title": "Build a Pumpjack",
+      "subtitle": "The nodding machine that brings oil up",
+      "description": [
+        "Set the Pumpjack Base on top of your pipe column. Place the Pumpjack Hammer Holder behind it, and a Pumpjack Crank on top of a Machine Input.",
+        "Build the hammer above them: a Hammer Head over the base, a Hammer Connector over the crank, and Hammer Parts in between. Super Glue the whole hammer together.",
+        "Give the Machine Input rotation and the pumpjack starts nodding.",
+        "",
+        "Hold W over the Pumpjack Base to watch the Ponder scene. If goggles on the base still say Machine Invalid while it nods, the pipe column under it does not reach an Oil Rock."
+      ],
+      "icon": "tfmg:pumpjack_base",
+      "tasks": [
+        {"type": "observe", "block": "tfmg:pumpjack_base", "title": "Place a Pumpjack Base"},
+        {"type": "observe", "block": "tfmg:pumpjack_hammer", "title": "Place a Pumpjack Hammer Holder"},
+        {"type": "observe", "block": "tfmg:pumpjack_crank", "title": "Place a Pumpjack Crank"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["pipe_down"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "black_gold",
+      "title": "Black Gold",
+      "subtitle": "Your first bucket of Crude Oil",
+      "description": [
+        "The Pumpjack Base fills with Crude Oil as it pumps, but no side lets it out until you pick one. Right-click a side of the base with a Wrench until it says Side set to oil.",
+        "Use a Mechanical Pump and pipes on that side to fill a Fluid Tank, then fill a bucket from the tank.",
+        "Goggles on the base show its tank and which side does what. Goggles on an Oil Rock show how much oil is left."
+      ],
+      "icon": "tfmg:crude_oil_bucket",
+      "tasks": [
+        {"type": "item", "item": "tfmg:crude_oil_bucket", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["pumpjack"],
+      "x": 8, "y": 0
+    },
+    {
+      "key": "distillation_tower",
+      "title": "Raise the Tower",
+      "subtitle": "A Distillation Tower splits crude oil into fuels",
+      "description": [
+        "Build a tall Steel Fluid Tank: at least 2 blocks of height for every Output (6 tall for 3 Outputs). Place a Steel Distillation Controller against it, near the bottom.",
+        "Stack the tower on top of the Controller: Steel Distillation Output, Industrial Pipe, Output, Pipe, Output... up to 6 Outputs.",
+        "Put a lit Blaze Burner (keep it fed) or a running Firebox under the tank, and pump crude oil into the Controller. Hold W over the Controller for the Ponder scene.",
+        "",
+        "The number of Outputs picks the recipe: 3 make Heavy Oil, Diesel and Gasoline. 5 add Kerosene and LPG, and 6 add Naphtha too. 4 Outputs do nothing with crude oil."
+      ],
+      "icon": "tfmg:steel_distillation_controller",
+      "tasks": [
+        {"type": "observe", "block": "tfmg:steel_distillation_controller", "title": "Place a Distillation Controller"},
+        {"type": "observe", "block": "tfmg:steel_distillation_output", "title": "Place a Distillation Output"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["black_gold"],
+      "x": 10, "y": 0
+    },
+    {
+      "key": "diesel",
+      "title": "Diesel!",
+      "subtitle": "The fuel that will run your oil field",
+      "description": [
+        "Pipe Diesel from its Distillation Output into a tank and fill a bucket.",
+        "Diesel runs engines and can also heat a Firebox. You will want lots of it."
+      ],
+      "icon": "tfmg:diesel_bucket",
+      "tasks": [
+        {"type": "item", "item": "tfmg:diesel_bucket", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["distillation_tower"],
+      "x": 12, "y": 0
+    },
+    {
+      "key": "taller_tower",
+      "title": "A Taller Tower",
+      "subtitle": "More floors, more products",
+      "description": [
+        "Grow your tower to 5 or 6 Distillation Outputs and it splits crude oil into more products. The tank must grow too: at least 2x2 wide and 10 tall for 5 Outputs, 12 tall for 6.",
+        "Collect a bucket of Kerosene, a bucket of Gasoline and a tank of LPG. LPG is a gas, so fill an empty bucket with it using a Spout.",
+        "Kerosene goes into better diesel, and LPG is a great Firebox fuel."
+      ],
+      "icon": "tfmg:steel_distillation_output",
+      "tasks": [
+        {"type": "item", "item": "tfmg:kerosene_bucket", "count": 1},
+        {"type": "item", "item": "tfmg:gasoline_bucket", "count": 1},
+        {"type": "item", "item": "tfmg:lpg_bucket", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["distillation_tower"],
+      "x": 12, "y": -2
+    },
+    {
+      "key": "flare_stack",
+      "title": "Burn Off the Extras",
+      "subtitle": "A safety valve for full tanks",
+      "description": [
+        "When a Distillation Output's tank is full, the whole tower stops. Pipe the products you don't need into a Flarestack and it burns them away.",
+        "You can also set an Output to void its extra fluid. Either way, the tower keeps running."
+      ],
+      "icon": "tfmg:flarestack",
+      "tasks": [
+        {"type": "observe", "block": "tfmg:flarestack", "title": "Place a Flarestack"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["taller_tower"],
+      "x": 14, "y": -2
+    },
+    {
+      "key": "diesel_engine",
+      "title": "Diesel Engine",
+      "subtitle": "Turn diesel into rotation",
+      "description": [
+        "Place a Regular Engine and right-click it with a Shaft to add the output.",
+        "Then right-click it with the parts it asks for: a Crankshaft, a Steel Cogwheel, a Large Steel Cogwheel, a Mechanical Belt, Steel Pipes and a Steel Mechanism. Engineer's Goggles show the next one.",
+        "Finish it with Diesel Engine Cylinders, made from Aluminum Sheets.",
+        "Pump Diesel in. The engine also makes Carbon Dioxide: pump it out into an Exhaust, or the engine chokes and stops.",
+        "Hold W over the Regular Engine to watch the Ponder scene."
+      ],
+      "icon": "tfmg:regular_engine",
+      "tasks": [
+        {"type": "observe", "block": "tfmg:regular_engine", "title": "Place a Regular Engine"},
+        {"type": "item", "item": "tfmg:diesel_engine_cylinder", "count": 2},
+        {"type": "observe", "block": "tfmg:exhaust", "title": "Place an Exhaust"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["diesel"],
+      "x": 14, "y": 0
+    },
+    {
+      "key": "high_cetane",
+      "title": "High Cetane Diesel",
+      "subtitle": "Mix your diesel into something stronger",
+      "description": [
+        "Put 2 Nitrate Dust, 750 mB of Diesel and 250 mB of Kerosene in a Basin under a Mechanical Mixer. Out comes a full bucket of High Cetane Diesel.",
+        "Crushing Dirt with Crushing Wheels gives Nitrate Dust about 1 time in 20 (the rest of the dirt is used up), so crush a few stacks.",
+        "Kerosene needs a tower with at least 5 Distillation Outputs."
+      ],
+      "icon": "chemica:high_cetane_diesel_bucket",
+      "tasks": [
+        {"type": "item", "item": "chemica:high_cetane_diesel_bucket", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["diesel"],
+      "x": 12, "y": 2
+    },
+    {
+      "key": "cetane_cylinder",
+      "title": "Tuned for Cetane",
+      "subtitle": "Engine cylinders made for the good stuff",
+      "description": [
+        "In engines, High Cetane Diesel only burns in High Cetane Engine Cylinders. Craft one from a Diesel Engine Cylinder, a Fire Charge and a Precision Mechanism.",
+        "An engine built with them runs on High Cetane Diesel, spinning faster and pushing harder than a plain Diesel engine."
+      ],
+      "icon": "chemica:high_cetane_engine_cylinder",
+      "tasks": [
+        {"type": "item", "item": "chemica:high_cetane_engine_cylinder", "count": 2}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["high_cetane"],
+      "x": 14, "y": 2
+    },
+    {
+      "key": "refinery_final",
+      "final": true,
+      "title": "Refinery on Autopilot",
+      "subtitle": "Oil in, fuel out, nobody pushing buttons",
+      "description": [
+        "Close the loop so your refinery runs all by itself:",
+        "- Your Diesel Engine turns the pumpjack's Machine Input, fed by Diesel piped straight from the tower.",
+        "- A Firebox under the tower burns the tower's own LPG for heat. Pump its Carbon Dioxide into an Exhaust.",
+        "- Extra products flow into tanks or a Flarestack, so nothing backs up.",
+        "",
+        "Tick the box once it has run for a whole Minecraft day without your help. You built a real oil refinery!"
+      ],
+      "icon": "tfmg:pumpjack_hammer_head",
+      "tasks": [
+        {"type": "observe", "block": "tfmg:firebox", "title": "Place a Firebox"},
+        {"type": "checkmark", "title": "It runs on its own!"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["diesel_engine", "flare_stack"],
+      "x": 16.5, "y": 0
+    }
+  ]
+}

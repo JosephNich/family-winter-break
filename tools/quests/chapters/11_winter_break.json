@@ -1,0 +1,291 @@
+{
+  "slug": "winter_break",
+  "order": 11,
+  "title": "Winter Break",
+  "subtitle": "Sleds, gingerbread, lights and gifts, then a photo by the tree",
+  "icon": "snowyspirit:snow_globe",
+  "quests": [
+    {
+      "key": "sled_ride",
+      "title": "Sled Ride",
+      "subtitle": "Winter break starts at the top of a hill",
+      "description": [
+        "Craft a sled from 2 planks and 4 sticks: two planks and a stick on top, three sticks below. Any wood works, but this quest looks for an Oak Sled.",
+        "",
+        "Put it down, hop in and steer with your movement keys. Sleds zoom on snow and ice and speed up going downhill.",
+        "",
+        "Tip: lead your own tamed wolf (or a fox that trusts you) next to the sled on a Lead, then right-click the sled to hitch it up. A chest adds cargo space, and a carpet makes a comfy seat."
+      ],
+      "tasks": [
+        {"type": "item", "item": "snowyspirit:sled_oak", "count": 1, "title": "Oak Sled"},
+        {"type": "checkmark", "title": "Rode down a snowy hill"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "deck_the_halls",
+      "title": "Deck the Halls",
+      "subtitle": "A wreath for the door, a snow globe for the shelf",
+      "description": [
+        "Craft a Wreath from 4 leaves around an empty middle. Right-click your front door with it to hang it there (shears take it back off), or place it on a wall.",
+        "",
+        "A Snow Globe is just Glass on top of a Smooth Stone Slab. Set one on a table or a windowsill.",
+        "",
+        "From December 20 to January 30 (real-world dates), villagers decorate too: they hang wreaths on doors and leave presents, and kids in snowy and taiga villages have snowball fights!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "snowyspirit:wreath", "count": 1},
+        {"type": "item", "item": "snowyspirit:snow_globe", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["sled_ride"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "string_lights",
+      "title": "String Lights",
+      "subtitle": "Hang a string of twinkly lights",
+      "description": [
+        "Craft Fairy Lights: an Iron Ingot on top, Iron Ingot, any Dye and Iron Ingot in the middle, and a Glass Pane at the bottom. That makes 4.",
+        "Then craft Hanging Lights: Iron Ingot, String and Iron Ingot in a row, with your lights in the other slots. Add White Dye for a white cord.",
+        "",
+        "Right-click a fence post with the Hanging Lights, walk to another post and right-click it. Tick the box when your lights are up!",
+        "",
+        "For a frosty look, try Snowflake Lights (made with Snowballs) or Icicle Lights (made with a Water Bucket)."
+      ],
+      "tasks": [
+        {"type": "item", "item": "fairylights:fairy_light", "count": 4, "title": "4 Fairy Lights"},
+        {"type": "checkmark", "title": "Lights hung up"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["deck_the_halls"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "deck_the_tree",
+      "title": "Deck the Tree",
+      "subtitle": "Glowing branches and a star on top",
+      "icon": "fairylights:star_light",
+      "description": [
+        "Pick a tree near home (a big spruce looks great) or grow your own.",
+        "Craft Glow Lights from Glowstone Dust, an Amethyst Shard, String and a Dye, then right-click leaves with them to make the leaves glow. Red ones count for this quest - mix in any colors you like!",
+        "",
+        "Top it off with a Star Light: Iron Ingot on top, White Stained Glass Pane, any Dye and White Stained Glass Pane in the middle, a Gold Nugget at the bottom. It sits right on the leaves.",
+        "",
+        "Glowstone comes from the Nether or from Cleric villagers. Use a Diamond instead of a dye for rainbow Prismatic Glow Lights."
+      ],
+      "tasks": [
+        {"type": "observe", "block": "snowyspirit:glow_lights_red", "title": "Red Glow Lights on leaves"},
+        {"type": "item", "item": "fairylights:star_light", "count": 1, "title": "Star Light"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["string_lights"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "say_cheese",
+      "title": "Say Cheese!",
+      "subtitle": "Every family needs a camera",
+      "description": [
+        "Craft a Camera: Lever, Iron Ingot and a Button on top, Iron Ingot, Glass Pane and Iron Ingot in the middle, and 3 Iron Ingots at the bottom.",
+        "Sneak + right-click it to load Film. Black and White Film uses an Iron Nugget, Bone Meal, Iron Ingots, Gunpowder and Dried Kelp. Color Film swaps in Gold and Lapis.",
+        "",
+        "Right-click to raise the camera, then right-click again to snap. A sled race makes a great first photo!",
+        "",
+        "A Camera Stand (Iron Ingot, 4 Sticks, 2 Smooth Stone Slabs) holds the camera, so the photographer can be in the picture too."
+      ],
+      "tasks": [
+        {"type": "item", "item": "exposure:camera", "count": 1},
+        {"type": "item", "item": "exposure:camera_stand", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["deck_the_tree"],
+      "x": 8, "y": 0
+    },
+    {
+      "key": "photo_lab",
+      "title": "Photo Lab",
+      "subtitle": "Develop the film and print your photos",
+      "description": [
+        "Film with photos on it must be developed first: craft Black and White Film with a Water Bottle, or Color Film with Awkward, Thick and Mundane Potions.",
+        "",
+        "Craft a Lightroom: Iron Trapdoor and Redstone Torch on top, 4 Planks below. Load the developed film, Paper and dye, pick a frame and press Print.",
+        "Black and white prints need Black Dye. Color prints need Cyan, Magenta, Yellow and Black Dye.",
+        "",
+        "The Lightroom needs bright light: print in daylight or put a torch on top of it."
+      ],
+      "tasks": [
+        {"type": "item", "item": "exposure:lightroom", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["say_cheese"],
+      "x": 10, "y": 0
+    },
+    {
+      "key": "family_photo",
+      "title": "Family Photo",
+      "subtitle": "Everyone together by the tree",
+      "final": true,
+      "description": [
+        "Gather the whole family at your decorated tree, with the presents underneath and the lights glowing.",
+        "",
+        "Put the camera on its Camera Stand, look through it and set the Self Timer in the camera controls (hold Sneak). Take the shot, then hurry into the picture and smile!",
+        "",
+        "Develop the film, print the photo and hang it in a Photograph Frame (Sticks, Planks and an Item Frame) right next to the tree.",
+        "",
+        "Happy winter break, everyone!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "exposure:photograph", "count": 1, "title": "The family photo"},
+        {"type": "item", "item": "exposure:photograph_frame", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["photo_lab"],
+      "x": 12, "y": 0
+    },
+    {
+      "key": "ginger_hunt",
+      "title": "Ginger Hunt",
+      "subtitle": "Every gingerbread house starts with ginger",
+      "description": [
+        "Wild Ginger grows in jungles. Break it to get Ginger Flowers (shears give you the whole plant instead).",
+        "Plant Ginger Flowers on farmland like seeds. Fully grown plants give Ginger and extra flowers.",
+        "",
+        "No jungle nearby? Sniffers can dig up Ginger Flowers, and igloos often have a sled outside with Ginger already in its chest."
+      ],
+      "tasks": [
+        {"type": "item", "item": "snowyspirit:ginger", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["deck_the_halls"],
+      "x": 3, "y": -2.5
+    },
+    {
+      "key": "gingerbread_blocks",
+      "title": "Gingerbread Blocks",
+      "subtitle": "Mix ginger and wheat into building blocks",
+      "description": [
+        "Craft 1 Ginger with 3 Wheat for 2 Gingerbread blocks, or a Hay Bale with 3 Ginger for 6.",
+        "",
+        "Craft a Gingerbread block with Sugar for Frosted Gingerbread. Gingerbread also makes stairs, slabs, doors and trapdoors."
+      ],
+      "tasks": [
+        {"type": "item", "item": "snowyspirit:gingerbread", "count": 16}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["ginger_hunt"],
+      "x": 5, "y": -2.5
+    },
+    {
+      "key": "gingerbread_house",
+      "title": "Gingerbread House",
+      "subtitle": "A sweet build for the whole family",
+      "icon": "snowyspirit:gingerbread_door",
+      "description": [
+        "Build a gingerbread house together! Use Gingerbread for the walls, Frosted Gingerbread for icing and a Gingerbread Door (6 Gingerbread makes 3).",
+        "Decorate with Gumdrops (Sugar and any dye), which stick to walls like buttons, and Candy Cane Blocks (Sugar and Honeycomb make Candy Canes, and 4 canes make a block).",
+        "",
+        "Need ideas? Real gingerbread houses hide in snowy biomes, but a witch may be home, so peek carefully!"
+      ],
+      "tasks": [
+        {"type": "observe", "block": "snowyspirit:gingerbread", "title": "Gingerbread walls"},
+        {"type": "observe", "block": "snowyspirit:gingerbread_frosted", "title": "Frosted Gingerbread icing"},
+        {"type": "observe", "block": "snowyspirit:gingerbread_door", "title": "Gingerbread Door"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["gingerbread_blocks"],
+      "x": 7, "y": -2.5
+    },
+    {
+      "key": "cookies_and_eggnog",
+      "title": "Cookies and Eggnog",
+      "subtitle": "A house-warming snack",
+      "description": [
+        "Gingerbread plus any Gumdrop makes 16 Gingerbread Cookies.",
+        "Eggnog takes Ginger, a Milk Bucket, an Egg and a Glass Bottle. You get the bottle back after drinking.",
+        "",
+        "Leave a plate out by the tree!",
+        "",
+        "Bonus: stick a Gumdrop on the side of a Gingerbread block and put a Carved Pumpkin on top to make a Gingerbread Golem buddy."
+      ],
+      "tasks": [
+        {"type": "item", "item": "snowyspirit:gingerbread_cookie", "count": 8},
+        {"type": "item", "item": "snowyspirit:eggnog", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["gingerbread_house"],
+      "x": 9, "y": -2.5
+    },
+    {
+      "key": "wrap_a_gift",
+      "title": "Wrap a Gift",
+      "subtitle": "Something special for someone special",
+      "description": [
+        "Craft a Present from 8 Paper in a ring (8 Cardboard works too).",
+        "Place it, put a gift inside, type a family member's player name in the To: box and press Pack. Only they (and you) can open it!",
+        "",
+        "Craft a present with any dye to change its color, but this quest only counts a plain, undyed Present."
+      ],
+      "tasks": [
+        {"type": "item", "item": "supplementaries:present", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["deck_the_halls"],
+      "x": 3, "y": 2.5
+    },
+    {
+      "key": "holiday_sleepover",
+      "title": "Holiday Sleepover",
+      "subtitle": "Camp out by the tree",
+      "description": [
+        "Craft a White Sleeping Bag from 3 White Wool stacked in a column (or dye any sleeping bag with White Dye). Other colors won't count for this quest.",
+        "Crouch and right-click to roll it out next to the tree, then the whole family camps out together.",
+        "",
+        "Sweet dreams - there might be presents in the morning!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "comforts:sleeping_bag_white", "count": 1, "title": "White Sleeping Bag"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["wrap_a_gift"],
+      "x": 5, "y": 2.5
+    },
+    {
+      "key": "gift_exchange",
+      "title": "Gift Exchange",
+      "subtitle": "Presents under the tree",
+      "icon": "supplementaries:present",
+      "description": [
+        "Put the wrapped presents under the tree, then look at a plain Present there to check the first box.",
+        "When the whole family is online, take turns opening them. Who got what?",
+        "",
+        "Tick the box once everyone has given a gift and opened one."
+      ],
+      "tasks": [
+        {"type": "observe", "block": "supplementaries:present", "title": "A present under the tree"},
+        {"type": "checkmark", "title": "We swapped gifts!"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["holiday_sleepover"],
+      "x": 7, "y": 2.5
+    },
+    {
+      "key": "carol_night",
+      "title": "Carol Night",
+      "subtitle": "Make some holiday music together",
+      "description": [
+        "Craft a Triangle from 6 Copper Ingots. The Piano, Flute, Lute and other instruments work for caroling too.",
+        "Right-click an instrument to open its song menu. Use Upload to add a carol as a .midi file, or play notes on your keyboard.",
+        "",
+        "A music disc that plays 'A Carol' turns up in villager presents and igloo sled chests."
+      ],
+      "tasks": [
+        {"type": "item", "item": "immersive_melodies:triangle", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["gift_exchange"],
+      "x": 9, "y": 2.5
+    }
+  ]
+}

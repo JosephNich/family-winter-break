@@ -1,0 +1,244 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hearth_and_home"
+	group: ""
+	icon: { id: "minecolonies:blockhuttownhall" }
+	id: "02F87FF9ECABE998"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3E770A56CBF7CC4F"
+			rewards: [{ id: "376E765C6F887854", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "26894598DE3955A4"
+				item: { count: 1, id: "constructionwand:iron_wand" }
+				type: "item"
+			}{
+				id: "599D54DE382A9EF3"
+				item: { count: 1, id: "chalk:chalk" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E770A56CBF7CC4F"]
+			id: "6AB07D90C2040135"
+			rewards: [{ id: "3F3F3D5A6C0239DE", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "2696E3598FC7E274"
+				item: { count: 1, id: "effortlessbuilding:randomizer_tool" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6AB07D90C2040135"]
+			id: "5B9BAFC82866E4BA"
+			rewards: [{ id: "1794E72DB0B8B6C2", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 8L
+				id: "1C3A4C340A477418"
+				item: { count: 1, id: "createdeco:pearl_bricks" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5B9BAFC82866E4BA"]
+			id: "74BAD4D4641EED4D"
+			rewards: [{ id: "1A09B47CA4A222A4", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "72E982F44D0AD654"
+				item: { count: 1, id: "mcwroofs:oak_roof" }
+				type: "item"
+			}{
+				count: 4L
+				id: "10DB7311AEF16186"
+				item: { count: 1, id: "mcwwindows:oak_window" }
+				type: "item"
+			}{
+				count: 4L
+				id: "1CF768E588FF8F6D"
+				item: { count: 1, id: "mcwbridges:rope_oak_bridge" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["74BAD4D4641EED4D"]
+			id: "01D9761680685B84"
+			rewards: [{ id: "51233976AEA50C8D", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "4F82B463024B064C"
+				item: { count: 1, id: "copycats:copycat_slope" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6AB07D90C2040135"]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "28F8F7AA064D93EF"
+			rewards: [{ id: "198F5ADE319F3D0B", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "7B8C483C9CADD712"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecolonies:blockhuttownhall"
+				type: "observation"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28F8F7AA064D93EF"]
+			icon: { id: "minecolonies:blockhutbuilder" }
+			id: "5A469370B90083A0"
+			rewards: [{ id: "06590FC2CA740DEF", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "10A330D08EA98EAC"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecolonies:blockhutbuilder"
+				type: "observation"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A469370B90083A0"]
+			icon: { id: "minecolonies:blockhutcitizen" }
+			id: "3C6DB3D7DC09112A"
+			rewards: [{ id: "47B0A7C169FAD646", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "29A9F300520B42A8"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecolonies:blockhutcitizen"
+				type: "observation"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6AB07D90C2040135"]
+			icon: { id: "supplementaries:flower_box" }
+			id: "174A7C7A3114A636"
+			rewards: [{ id: "5BC83F0ACBBA3ECE", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "558AF5C5FC59DD2E"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "supplementaries:flower_box"
+				type: "observation"
+			}{
+				id: "6EF980E9F642A366"
+				item: { count: 1, id: "supplementaries:way_sign_oak" }
+				type: "item"
+			}{
+				id: "5446B10232A5C9EA"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "amendments:wall_lantern"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["174A7C7A3114A636"]
+			id: "1DFE9E9A57D1B477"
+			rewards: [{ id: "0C827BC94BE1B36A", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "6456CC7CBA1E9485"
+				item: { count: 1, id: "createdeco:yellow_iron_lamp" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1DFE9E9A57D1B477"]
+			id: "70844F14B059492D"
+			rewards: [{ id: "78158A7F67268B32", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 2L
+				id: "0F14AA21794CA25B"
+				item: { count: 1, id: "interiors:red_chair" }
+				type: "item"
+			}{
+				id: "01F6820F9B678915"
+				item: { count: 1, id: "comforts:hammock_white" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["70844F14B059492D"]
+			id: "40EEC7D35DAD68B2"
+			rewards: [{ id: "275126E92F9DBAFB", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "4793C9B00869174C"
+				item: { count: 1, id: "fairylights:fairy_light" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["40EEC7D35DAD68B2"]
+			id: "3070382BB1BC9FEC"
+			rewards: [{ id: "4AF8F8E3988BFC9F", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "4CB67CD768981729"
+				item: { count: 1, id: "exposure:camera" }
+				type: "item"
+			}{
+				id: "2955029EB6D5700B"
+				item: { count: 1, id: "exposure:photograph" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C6DB3D7DC09112A", "3070382BB1BC9FEC"]
+			icon: { id: "minecraft:campfire" }
+			id: "53AAB484C931137D"
+			rewards: [{ count: 8, id: "1C3515CC72C9A26D", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "1D208A0EC5810285"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecolonies:blockhuttavern"
+				type: "observation"
+			}{
+				id: "33BC236ABEC630A4"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: 1.0d
+		}
+	]
+}

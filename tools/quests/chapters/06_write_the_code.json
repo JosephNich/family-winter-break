@@ -1,0 +1,271 @@
+{
+  "slug": "write_the_code",
+  "order": 6,
+  "title": "Write the Code",
+  "subtitle": "Computers, peripherals and scripts that run your machines",
+  "icon": "computercraft:computer_advanced",
+  "quests": [
+    {
+      "key": "first_computer",
+      "title": "Hello, Computer",
+      "subtitle": "Craft a Computer and run your first program",
+      "description": [
+        "A Computer runs small programs written in Lua. Craft one from stone, redstone and a glass pane, place it, and right-click it to open the screen.",
+        "",
+        "First steps: type hello, then help. To write your own program, type edit test.lua and add the line print(\"It works!\"). Press Ctrl and pick Save, then Ctrl again and pick Exit. Type test to run it.",
+        "",
+        "Just for fun: type worm to play a snake game."
+      ],
+      "tasks": [
+        {"type": "item", "item": "computercraft:computer_normal", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "big_screen",
+      "title": "Big Screen",
+      "subtitle": "Monitors join into one big screen",
+      "description": [
+        "Monitors placed side by side join into one big screen. Put a few next to your computer, all facing the same way.",
+        "",
+        "To show a program on it, type monitor, the side it is on, and the program name, like monitor right hello. In your own code, peripheral.find(\"monitor\") gives you a screen to write on.",
+        "",
+        "Tip: setTextScale(0.5) fits more text, and bigger scales make giant letters for signs."
+      ],
+      "icon": "computercraft:monitor_normal",
+      "tasks": [
+        {"type": "observe", "block": "computercraft:monitor_normal", "title": "Place a Monitor"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["first_computer"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "wired_up",
+      "title": "Wired Up",
+      "subtitle": "Reach blocks that are far from the computer",
+      "description": [
+        "Peripherals do not have to touch the computer. Put a Wired Modem on the computer and one on each device, then join the modems with Networking Cable.",
+        "",
+        "Right-click a modem to connect the block it sits on. Chat shows the block's network name, like monitor_0, and typing peripherals lists everything the computer can reach."
+      ],
+      "tasks": [
+        {"type": "item", "item": "computercraft:wired_modem", "count": 2},
+        {"type": "item", "item": "computercraft:cable", "count": 6}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["big_screen"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "redstone_relay",
+      "title": "Redstone Relay",
+      "subtitle": "Switch redstone anywhere on your network",
+      "description": [
+        "A Redstone Relay gives a computer six more redstone sides, anywhere on its network. It does the job of the Redstone Integrator from older packs. It is not a modem itself, so put a Wired Modem on it.",
+        "",
+        "Right-click that modem, then try this in the lua prompt: r = peripheral.find(\"redstone_relay\") and then r.setOutput(\"top\", true). A lamp on top of the relay lights up. getInput reads redstone coming in.",
+        "",
+        "This is how scripts switch machines on and off, for example by powering a Clutch to stop a shaft."
+      ],
+      "icon": "computercraft:redstone_relay",
+      "tasks": [
+        {"type": "observe", "block": "computercraft:redstone_relay", "title": "Place a Redstone Relay"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["wired_up"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "python_bridge",
+      "title": "Python Bridge",
+      "subtitle": "Control in-game computers from a real PC",
+      "description": [
+        "python-computer-craft lets Python scripts on the owner's PC control computers in the world over the home network. It is not a mod, so nothing goes in the mods folder.",
+        "",
+        "One server change is needed: CC: Tweaked blocks home-network addresses by default, so its server config must allow the PC's address. Follow the pack README for the steps, then connect an in-game computer.",
+        "",
+        "Goal: a Python script on your PC switches a redstone output in the world, on the computer itself or through a Redstone Relay. Tick the box when it works."
+      ],
+      "icon": "naturalist:snake_spawn_egg",
+      "tasks": [
+        {"type": "checkmark", "title": "My Python script ran in-game"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["redstone_relay"],
+      "x": 7.5, "y": 2
+    },
+    {
+      "key": "weather_station",
+      "title": "Weather Station",
+      "subtitle": "Read an Avionics instrument from code",
+      "description": [
+        "Avionics instruments are peripherals too. Place a Barometer next to your computer, type lua, then peripheral.find(\"barometer\").getValue() to read the air pressure in hPa.",
+        "",
+        "Pressure drops as you climb. It also drops in rain and storms, but only when the Barometer can see the sky. The Thermometer and Hygrometer work the same way.",
+        "",
+        "Try a small program that shows the weather on your monitor every few seconds."
+      ],
+      "icon": "create_avionics:barometer",
+      "tasks": [
+        {"type": "observe", "block": "create_avionics:barometer", "title": "Place a Barometer"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["big_screen"],
+      "x": 2, "y": -2
+    },
+    {
+      "key": "ships_brain",
+      "title": "Ship's Brain",
+      "subtitle": "Connect a whole airship to one computer",
+      "description": [
+        "Place an Avionics Controller on your airship and link it to a computer on board with a Wired Modem and Networking Cable. Every computer-ready block on the ship then joins that network.",
+        "",
+        "The arrow on top marks the ship's bow (front). Propellers and engines get names from where they sit, like fore, aft, port or starboard. Type peripherals to see the list.",
+        "",
+        "Right-click a side with a Wrench to turn the bow. Right-click the top with it to switch the radar transponder on or off."
+      ],
+      "icon": "create_avionics:avionics_controller",
+      "tasks": [
+        {"type": "observe", "block": "create_avionics:avionics_controller", "title": "Place an Avionics Controller"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["weather_station", "wired_up"],
+      "x": 4, "y": -2
+    },
+    {
+      "key": "flight_instruments",
+      "title": "Flight Instruments",
+      "subtitle": "Eyes and hands for an autopilot",
+      "description": [
+        "An autopilot has to sense and act. With an Avionics Controller on board, the computer can read an Altitude Sensor with getHeight() and move a Throttle Lever with setSignal, from 0 to 15.",
+        "",
+        "A Navigation Table with a map or compass in it gives getBearing (degrees to turn toward its target) and getDistanceToTarget. getHeading is the way the ship faces. Velocity and Gimbal Sensors report speed and tilt.",
+        "",
+        "Try a loop that prints your height every second while you fly."
+      ],
+      "tasks": [
+        {"type": "item", "item": "simulated:altitude_sensor", "count": 1},
+        {"type": "item", "item": "simulated:throttle_lever", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["ships_brain"],
+      "x": 6, "y": -2
+    },
+    {
+      "key": "turtle_power",
+      "title": "Turtle Power",
+      "subtitle": "A little robot that runs your code",
+      "description": [
+        "A Turtle is a computer that can move, dig and build. Craft one from a Computer, a chest and iron ingots.",
+        "",
+        "Put some coal in it and type refuel all, then try dance. Craft it with a Diamond Pickaxe to make a Mining Turtle, and tunnel 10 digs a tunnel for you."
+      ],
+      "tasks": [
+        {"type": "item", "item": "computercraft:turtle_normal", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["first_computer"],
+      "x": 0, "y": -2
+    },
+    {
+      "key": "welcome_home",
+      "title": "Welcome Home",
+      "subtitle": "A doorbell that greets the family",
+      "description": [
+        "A Player Detector sees who is nearby, and a Chat Box can post messages in chat. Both are built from a Peripheral Casing.",
+        "",
+        "Put both next to a computer and write a loop: check the detector with getPlayersInRange(8), and when someone new arrives, call sendMessage(\"Welcome home!\") on the Chat Box.",
+        "",
+        "Right-clicking the Player Detector sends a player_click event, so it works as a doorbell too."
+      ],
+      "tasks": [
+        {"type": "item", "item": "advancedperipherals:player_detector", "count": 1},
+        {"type": "item", "item": "advancedperipherals:chat_box", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["first_computer"],
+      "x": 0, "y": 2
+    },
+    {
+      "key": "robot_shopkeeper",
+      "title": "Robot Shopkeeper",
+      "subtitle": "Let a computer set your shop's prices",
+      "description": [
+        "A computer next to a Vendor can read and change its price. Type peripherals to see its side, then v = peripheral.wrap(\"left\") (your side). v.getTotalPrice() reads it in spurs, and v.setTotalPrice(64) sets it to one cog.",
+        "",
+        "Ideas: a weekend sale, or a Chat Box that tells everyone about new stock. Brass Depositors can be priced from code the same way."
+      ],
+      "icon": "numismatics:vendor",
+      "tasks": [
+        {"type": "observe", "block": "numismatics:vendor", "title": "Place a Vendor"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["welcome_home"],
+      "x": 0, "y": 4
+    },
+    {
+      "key": "touch_screen",
+      "title": "Touch Screen",
+      "subtitle": "Gold upgrades: color, mouse and touch",
+      "description": [
+        "Gold makes the advanced versions. An Advanced Computer shows 16 colors and works with the mouse: type paint art to draw a picture.",
+        "",
+        "Advanced Monitors are touch screens. Right-clicking one sends a monitor_touch event with the x and y of the spot you hit, which is all you need for big START and STOP buttons.",
+        "",
+        "One craft gives 4 monitors, enough for a 2 by 2 screen."
+      ],
+      "icon": "computercraft:monitor_advanced",
+      "tasks": [
+        {"type": "item", "item": "computercraft:computer_advanced", "count": 1},
+        {"type": "item", "item": "computercraft:monitor_advanced", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["big_screen"],
+      "x": 2, "y": 2
+    },
+    {
+      "key": "on_the_board",
+      "title": "On the Board",
+      "subtitle": "Put computer text on Create Display Boards",
+      "description": [
+        "A Source Block is like a monitor nobody can see: a computer writes on it, and a Display Link carries the text to a Display Board.",
+        "",
+        "Right-click a Display Board with the Display Link, attach the link to the Source Block, and pick Given data from computer in the link's menu. Then use write and setCursorPos on the Source Block.",
+        "",
+        "Display Boards need rotation to flip. Great for train times, tank levels or a family message board."
+      ],
+      "icon": "create:display_board",
+      "tasks": [
+        {"type": "item", "item": "cccbridge:source_block", "count": 1},
+        {"type": "item", "item": "create:display_link", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["touch_screen"],
+      "x": 2, "y": 4
+    },
+    {
+      "key": "hands_off_the_controls",
+      "final": true,
+      "title": "Hands Off the Controls",
+      "subtitle": "Ship autopilot or refinery start/stop script",
+      "description": [
+        "The big one: write a script that does a real job by itself. Pick one, or do both.",
+        "",
+        "Autopilot: with an Avionics Controller on board, read the Altitude Sensor and set a Throttle Lever to hold a height, or turn toward a Navigation Table target.",
+        "",
+        "Refinery: read a Fluid Tank with tanks() (amount in mB; each tank block holds 8000) and flip a Redstone Relay that powers a Clutch, so the pumpjack stops when the tank is full and starts again when it runs low.",
+        "",
+        "Save it as startup.lua so it starts again after a restart. Lua or Python both count. Tick the box once it has run on its own for a while."
+      ],
+      "icon": "computercraft:disk",
+      "tasks": [
+        {"type": "checkmark", "title": "My script runs it on its own"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["redstone_relay", "flight_instruments"],
+      "x": 9, "y": 0
+    }
+  ]
+}

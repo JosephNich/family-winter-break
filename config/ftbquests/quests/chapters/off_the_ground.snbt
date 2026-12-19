@@ -1,0 +1,219 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "off_the_ground"
+	group: ""
+	icon: { id: "aeronautics:andesite_propeller" }
+	id: "5B94600163D3DC51"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7720084746253DD0"
+			rewards: [{ id: "79DF76C67B45983E", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 32L
+				id: "2FF0B366BFF391F0"
+				item: { count: 1, id: "aeronautics:white_envelope" }
+				type: "item"
+			}{
+				id: "7BB426A05A2E6C47"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "aeronautics:adjustable_burner"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7720084746253DD0"]
+			id: "45212DFE252F6FAB"
+			rewards: [{ id: "7FE02ADA6E4C1BE5", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 2L
+				id: "60897B0A8B299DE2"
+				item: { count: 1, id: "aeronautics:andesite_propeller" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45212DFE252F6FAB"]
+			id: "4723C0D28F946FA2"
+			rewards: [{ id: "486BEDE64D8ECA93", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "742EA4633EB739AA"
+				item: { count: 1, id: "simulated:physics_assembler" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4723C0D28F946FA2"]
+			id: "22ADBBDF6B094E54"
+			rewards: [{ count: 2, id: "2F5559D25389C184", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "6165EC783762904C"
+				item: { count: 1, id: "aeronautics:aviators_goggles" }
+				type: "item"
+			}{
+				id: "4FB9622FCBB1C41C"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22ADBBDF6B094E54"]
+			id: "2733623DE8B81727"
+			rewards: [{ id: "094A0377F0160596", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "2DA6A902A13CAEDE"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2733623DE8B81727", "4653738B4981213B"]
+			icon: { id: "minecraft:map" }
+			id: "598145048DBA5F86"
+			rewards: [{ count: 8, id: "300E2142A8B9D2DE", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "208F0ACFAAE07AF9"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45212DFE252F6FAB"]
+			id: "0593F04C04020C97"
+			rewards: [{ id: "68AAA4EB21CBB3FF", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "605BE16E5E13645F"
+				item: { count: 1, id: "aeronautics:propeller_bearing" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4723C0D28F946FA2"]
+			id: "31296FD49A7EB202"
+			rewards: [{ id: "05D8FDF0EC3A022C", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "28AA61D0D2C55C37"
+				item: { count: 1, id: "simulated:honey_glue" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["22ADBBDF6B094E54"]
+			id: "619E87B2C3E68EC5"
+			rewards: [{ id: "229D82317E7A0E6B", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "378D2F6FCC9178F3"
+				item: { count: 1, id: "simulated:steering_wheel" }
+				type: "item"
+			}{
+				id: "488A43AD76A76C91"
+				item: { count: 1, id: "simulated:throttle_lever" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["619E87B2C3E68EC5"]
+			id: "4653738B4981213B"
+			rewards: [{ id: "08CE912533F7C09D", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "41E7A25E941F1A2A"
+				item: { count: 1, id: "simulated:navigation_table" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["45212DFE252F6FAB"]
+			id: "73D5E1784AC12835"
+			rewards: [{ id: "548BCC75A1B5F6A0", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "2D9846BBACC691FE"
+				item: { count: 1, id: "simulated:red_portable_engine" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["73D5E1784AC12835"]
+			id: "23823C8ED5DF1264"
+			rewards: [{ id: "7BF8E039E7B9D904", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "7DD2AEDE0D7090F5"
+				item: { count: 1, id: "offroad:tire" }
+				type: "item"
+			}{
+				count: 4L
+				id: "471CEF32DEAF8783"
+				item: { count: 1, id: "offroad:wheel_mount" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["22ADBBDF6B094E54"]
+			id: "552FE0909889387A"
+			rewards: [{ id: "60BD1BBA8F20D7F5", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "34A2601489999797"
+				item: { count: 1, id: "simulated:white_nameplate" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["22ADBBDF6B094E54"]
+			icon: { id: "minecraft:fire_charge" }
+			id: "0A61B2A84F7562B5"
+			rewards: [{ id: "545FDAB7E611D3F5", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "0F7B34593031A406"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createpropulsion:thruster"
+				type: "observation"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			id: "15A13CBC8D2947D6"
+			rewards: [{ count: 2, id: "595F144CE5768E55", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "388FBECD718A79EF"
+				item: { count: 1, id: "create_jetpack:jetpack" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 2.5d
+		}
+	]
+}

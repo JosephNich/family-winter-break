@@ -1,0 +1,232 @@
+{
+  "slug": "welcome",
+  "order": 0,
+  "title": "Welcome",
+  "subtitle": "Start here! Your book, your home, your first coins and your team",
+  "icon": "ftbquests:book",
+  "quests": [
+    {
+      "key": "welcome",
+      "title": "Welcome to Winter Break!",
+      "subtitle": "Read me first",
+      "description": [
+        "Hi, and welcome to the family server! This Quest Book is full of fun goals to try.",
+        "Every quest is optional, so do them in any order, at your own pace.",
+        "",
+        "Item quests finish when the item is in your inventory (it is not taken away). Build quests finish when you look at the block you placed.",
+        "Finished quests pay you in coins. Open a finished quest and click its reward to collect it.",
+        "Open this book any time with the Quests button at the top-left of your inventory screen.",
+        "If something goes wrong and you die, a Grave appears where you fell and holds your things. Go back to it to get them.",
+        "Playing with family? Join a team early (it is the last quest in this chapter) so your quest progress is shared."
+      ],
+      "icon": "minecraft:campfire",
+      "tasks": [
+        {"type": "checkmark", "title": "I read the welcome page"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": [],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "quest_book",
+      "title": "A Book for Your Pocket",
+      "subtitle": "Open your quests anywhere",
+      "description": [
+        "You can carry your own Quest Book too. Right-click it to open your quests.",
+        "Craft it from a Book and a block of Stone.",
+        "Tip: smelt Cobblestone in a furnace to get Stone."
+      ],
+      "tasks": [
+        {"type": "item", "item": "ftbquests:book", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["welcome"],
+      "x": 0, "y": -2
+    },
+    {
+      "key": "first_coins",
+      "title": "Pocket Money",
+      "subtitle": "Coins are the money of this server",
+      "description": [
+        "Quest rewards are paid in coins. Collect the reward from the Welcome quest and you will be holding your first Sprocket!",
+        "",
+        "Coin values, counted in Spurs:",
+        "Spur = 1, Bevel = 8, Sprocket = 16, Cog = 64, Crown = 512, Sun = 4096",
+        "",
+        "More ways to earn: finish quests, do jobs from Bounty Boards in villages, or trade at the trading post at spawn.",
+        "Spend your coins at the trading post, or save up for something big!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "numismatics:sprocket", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["welcome"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "backpack",
+      "title": "Pack Your Bags",
+      "subtitle": "A chest you can carry",
+      "description": [
+        "A Backpack holds lots of extra items, like a chest you can take anywhere.",
+        "Craft it from 4 Leather, 4 String and a Chest.",
+        "Right-click it to open it. B opens the backpack you carry, but the minimap uses B for waypoints too. If B opens a waypoint screen instead, set a new Open Backpack key in Controls."
+      ],
+      "tasks": [
+        {"type": "item", "item": "sophisticatedbackpacks:backpack", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["welcome"],
+      "x": 2, "y": -2
+    },
+    {
+      "key": "natures_compass",
+      "title": "Which Way to the Snow?",
+      "subtitle": "Find any biome you like",
+      "description": [
+        "A Nature's Compass points to the nearest biome you choose, like Snowy Plains or a Cherry Grove.",
+        "Craft it from a Compass, 4 Saplings and 4 Logs of any kind.",
+        "Right-click it, pick a biome and start the search. Then follow the needle!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "naturescompass:naturescompass", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["backpack"],
+      "x": 4, "y": -4
+    },
+    {
+      "key": "explorers_compass",
+      "title": "Point Me to a Village",
+      "subtitle": "Find villages, shipwrecks, temples and more",
+      "description": [
+        "An Explorer's Compass points to places like villages, shipwrecks and temples.",
+        "Craft it from a Compass, 4 Cobwebs and 4 Cracked Stone Bricks.",
+        "Cut Cobwebs with Shears (old mineshafts are full of them). Smelt Stone Bricks in a furnace to crack them.",
+        "Right-click it, pick a structure and search. A Village is a great first pick!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "explorerscompass:explorerscompass", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["backpack"],
+      "x": 4, "y": -2
+    },
+    {
+      "key": "bounty_board",
+      "title": "Odd Jobs",
+      "subtitle": "Help a village and get paid",
+      "description": [
+        "Most villages have a Bounty Board, sometimes a short walk from the center. Very small villages do not have one.",
+        "Right-click the board, pick a job and click Accept. Some jobs ask you to deliver supplies like bread or wheat, others to defeat a few mobs. Pick the kind you like!",
+        "When the job is done, come back and click Complete to collect your reward.",
+        "Everyone gets their own jobs, so the whole family can help out."
+      ],
+      "icon": "village_bounties:bounty_board",
+      "tasks": [
+        {"type": "observe", "block": "village_bounties:bounty_board", "title": "Find a Bounty Board"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["explorers_compass"],
+      "x": 6, "y": -2
+    },
+    {
+      "key": "moving_day",
+      "title": "Moving Day",
+      "subtitle": "Set up your first home",
+      "description": [
+        "Pick a spot you love and make it home! Every home needs a chest, so place one there.",
+        "",
+        "Moving a full chest? With both hands empty, hold Shift and right-click it to pick it up with everything inside.",
+        "Right-click where you want to set it down. You can carry animals the same way!"
+      ],
+      "icon": "minecraft:chest",
+      "tasks": [
+        {"type": "observe", "block": "minecraft:chest", "title": "Look at a placed Chest"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["welcome"],
+      "x": 2, "y": 2
+    },
+    {
+      "key": "claim_land",
+      "title": "Stake Your Claim",
+      "subtitle": "Keep your home safe",
+      "description": [
+        "Claim the land around your home. Claimed land is protected, so other players cannot break your builds.",
+        "The world is split into chunks of 16 by 16 blocks, and you claim whole chunks.",
+        "",
+        "Quick way: stand at home, press the ' key (apostrophe) to open the Parties and Claims menu, and click Claim.",
+        "Map way: stand near home and press M to open the world map. Hold right-click and drag over your land. Let go, and a menu pops up: pick Claim Selected.",
+        "The same menu lets you choose who else may build on your land.",
+        "Tick the box below when your land is claimed."
+      ],
+      "icon": "minecraft:map",
+      "tasks": [
+        {"type": "checkmark", "title": "My land is claimed"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["moving_day"],
+      "x": 4, "y": 2
+    },
+    {
+      "key": "warp_stone",
+      "title": "Warp Stone",
+      "subtitle": "The magic inside every waystone",
+      "description": [
+        "A Warp Stone is the heart of every waystone.",
+        "Craft it from 4 Ender Pearls, 4 Amethyst Shards and an Emerald.",
+        "Ender Pearls drop from Endermen, and Cleric villagers trade them. Amethyst Shards grow in purple geodes underground.",
+        "Make two: one goes into your Waystone, and one stays in your pocket. Hold right-click with it to travel to any waystone you have activated. It wears out after 128 trips."
+      ],
+      "tasks": [
+        {"type": "item", "item": "waystones:warp_stone", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["moving_day"],
+      "x": 4, "y": 4
+    },
+    {
+      "key": "home_waystone",
+      "title": "Home Waystone",
+      "subtitle": "Your way home, from anywhere",
+      "description": [
+        "Put a Waystone at your home so you can always get back.",
+        "Craft it from 3 Stone Bricks, 3 Obsidian and a Warp Stone in the middle. Mine Obsidian with a Diamond Pickaxe.",
+        "Place it near your home and give it a name. Right-click a waystone to travel to any other waystone you have activated.",
+        "Some villages have a waystone too. Right-click it once to activate it.",
+        "Family members must activate your waystone once before they can travel there. Trips cost a little XP (more for longer trips), so keep some XP handy.",
+        "Other styles like Mossy or Deepslate Waystones work the same, but this quest looks for the plain Waystone."
+      ],
+      "icon": "waystones:waystone",
+      "tasks": [
+        {"type": "observe", "block": "waystones:waystone", "title": "Look at your placed Waystone"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["warp_stone"],
+      "x": 6, "y": 4
+    },
+    {
+      "key": "join_team",
+      "title": "Join a Team",
+      "subtitle": "Everything is more fun together",
+      "description": [
+        "On a team, everyone shares quest progress, so the whole family can work on goals together.",
+        "",
+        "Make a team: open your inventory and click the My Team button at the top-left. Choose Create a Party, give it a name, then invite your family.",
+        "Got an invite? Click Accept in the chat message.",
+        "Like commands? Type /ftbteams party create <name>, then /ftbteams party invite <player>.",
+        "",
+        "Tick the box below once you are on a team. Welcome to the family!"
+      ],
+      "icon": "minecraft:cake",
+      "final": true,
+      "tasks": [
+        {"type": "checkmark", "title": "I am on a team"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["first_coins", "claim_land", "home_waystone"],
+      "x": 8, "y": 0
+    }
+  ]
+}

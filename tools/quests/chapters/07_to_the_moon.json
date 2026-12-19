@@ -1,0 +1,298 @@
+{
+  "slug": "to_the_moon",
+  "order": 7,
+  "title": "To the Moon",
+  "subtitle": "Build a rocket, fly to the Moon, and set up camp",
+  "icon": "rocketnautics:rocket_thruster",
+  "quests": [
+    {
+      "key": "find_titanium",
+      "title": "Titanium Hunt",
+      "subtitle": "Every rocket starts with a shiny new metal",
+      "description": [
+        "Titanium Ore hides in stone and deepslate, from deep caves up into the hills. You need a diamond pickaxe to mine it.",
+        "",
+        "Smelt or blast Raw Titanium into Titanium Ingots. Your first rocket engine needs about 6 of them.",
+        "",
+        "Tip: crush Raw Titanium with Crushing Wheels, then wash it with an Encased Fan blowing through water. You get 9 nuggets, and sometimes Netherite Scrap for the next quest!"
+      ],
+      "icon": "rocketnautics:titanium_ore",
+      "tasks": [
+        {"type": "item", "item": "rocketnautics:titanium_ingot", "count": 6}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "titanium_alloy",
+      "title": "Titanium Alloy",
+      "subtitle": "Mixed hot. Very hot.",
+      "description": [
+        "Rocket parts need Titanium Alloy. Mix 3 Titanium Ingots and 1 Netherite Scrap in a Mechanical Mixer to get 4 Titanium Alloy.",
+        "",
+        "The mixer needs a superheated Blaze Burner under its Basin. Feed the burner a Blaze Cake to superheat it."
+      ],
+      "tasks": [
+        {"type": "item", "item": "rocketnautics:titanium_alloy", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["find_titanium"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "titanium_nozzle",
+      "title": "Titanium Nozzle",
+      "subtitle": "Where the fire comes out",
+      "description": [
+        "Use a Mechanical Press to flatten Titanium Ingots into Titanium Sheets, and Titanium Alloy into Titanium Alloy Sheets.",
+        "",
+        "You also need Sturdy Sheets. Crush Obsidian into Powdered Obsidian, then run it through a sequenced assembly: Spout lava on it and press it twice. Make 5: 1 for the nozzle and 4 for the engine.",
+        "",
+        "Nozzle recipe: 1 Sturdy Sheet, 1 Titanium Sheet, 2 Titanium Alloy Sheets and 2 Titanium Alloy."
+      ],
+      "tasks": [
+        {"type": "item", "item": "rocketnautics:titanium_nozzle", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["titanium_alloy"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "rocket_engine",
+      "title": "Rocket Engine",
+      "subtitle": "The heart of every rocket",
+      "description": [
+        "The Rocket Thruster is made on Mechanical Crafters set up 3 wide and 4 tall. Check JEI for the exact layout.",
+        "",
+        "You need: your Titanium Nozzle, 4 Sturdy Sheets, 2 Iron Sheets, 1 Iron Ingot, 1 Titanium Sheet and 1 Titanium Ingot.",
+        "",
+        "Careful: the exhaust is extremely hot! Keep people, pets and anything that can burn away from the flame."
+      ],
+      "tasks": [
+        {"type": "item", "item": "rocketnautics:rocket_thruster", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["titanium_nozzle"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "solid_booster",
+      "title": "Solid Rocket Booster",
+      "subtitle": "A huge push with no off switch",
+      "description": [
+        "A Booster Thruster burns Blocks of Coal stacked behind it, on the side away from the flame. It gives a huge push, great for lifting a heavy rocket off the pad.",
+        "Build it on Mechanical Crafters (3 wide, 4 tall) like a Rocket Thruster, but it needs 6 Sturdy Sheets instead of 4, plus its own Titanium Nozzle.",
+        "",
+        "A redstone signal lights it. Once lit, it cannot be throttled or turned off until the coal runs out! Each Block of Coal burns for 10 seconds.",
+        "",
+        "Drop empty boosters with a Stage Separator: it pops apart when it gets a redstone pulse."
+      ],
+      "tasks": [
+        {"type": "item", "item": "rocketnautics:booster_thruster", "count": 1},
+        {"type": "item", "item": "minecraft:coal_block", "count": 8}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["rocket_engine"],
+      "x": 6, "y": 2
+    },
+    {
+      "key": "fuel_up",
+      "title": "Fuel Up",
+      "subtitle": "Rocket Thrusters drink lava",
+      "description": [
+        "A Rocket Thruster burns liquid fuel, and plain lava works fine to start. Pipe it from Fluid Tanks into the thruster with a Mechanical Pump.",
+        "",
+        "The faster the pump spins, the more fuel flows and the more thrust you get. With too little flow it only warms up and puffs steam.",
+        "",
+        "In flight you need power on board: a Portable Engine burns coal to spin the pump. Engineer's Goggles on the thruster show thrust, fuel and flow.",
+        "",
+        "Do a test fire on the ground first!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "minecraft:lava_bucket", "count": 1},
+        {"type": "item", "item": "create:mechanical_pump", "count": 1},
+        {"type": "item", "item": "simulated:red_portable_engine", "count": 1, "title": "Red Portable Engine (dye it later)"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["rocket_engine"],
+      "x": 8, "y": 0
+    },
+    {
+      "key": "premium_fuel",
+      "title": "Premium Rocket Fuel",
+      "subtitle": "Lava works. Kerosene works better.",
+      "description": [
+        "Refined fuels beat lava. Kerosene is the best: more push from every drop, and it lasts longer. Diesel, LPG and gasoline also beat lava.",
+        "",
+        "Pump Crude Oil up from an Oil Deposit with a Pumpjack, then split it in a heated Distillation Tower. Crude Oil only makes Kerosene in a tower with 5 or 6 Steel Distillation Outputs (see the Strike Oil chapter).",
+        "",
+        "Engineer's Goggles on a thruster show its Fuel Quality."
+      ],
+      "tasks": [
+        {"type": "item", "item": "tfmg:kerosene_bucket", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["fuel_up"],
+      "x": 8, "y": -2
+    },
+    {
+      "key": "make_it_fly",
+      "title": "Make It a Ship",
+      "subtitle": "Blocks that fly together stay together",
+      "description": [
+        "Before your rocket can fly, it has to become a Simulated Contraption.",
+        "",
+        "Use Super Glue (or Honey Glue) to select every block of the rocket. Then hold right-click on a Physics Assembler and pull its lever. Any Physics Assembler can turn it back into normal blocks later.",
+        "",
+        "Every block has weight, so build light and bring enough thrust. Hold W over the Physics Assembler to watch its Ponder."
+      ],
+      "tasks": [
+        {"type": "item", "item": "simulated:physics_assembler", "count": 1},
+        {"type": "item", "item": "create:super_glue", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["fuel_up"],
+      "x": 10, "y": 0
+    },
+    {
+      "key": "flight_controls",
+      "title": "Flight Controls",
+      "subtitle": "Throttle up, steer, and try not to spin",
+      "description": [
+        "Throttle: run the pump's drive shaft through an Analog Transmission set by a Throttle Lever. Driven from the shaft side, more signal slows the pump and full signal stops it. A Wrench flips the lever's signal.",
+        "",
+        "Steering: RCS Thrusters on the nose and tail push while they get a redstone signal, but they are weak below height 2000. A Vector Thruster (a Rocket Thruster plus redstone) tilts with redstone on its sides.",
+        "",
+        "A Linked Typewriter turns keyboard keys into Redstone Link signals. Like code? A ComputerCraft computer next to a thruster can read it and set its thrust."
+      ],
+      "tasks": [
+        {"type": "item", "item": "simulated:throttle_lever", "count": 1},
+        {"type": "item", "item": "simulated:analog_transmission", "count": 1},
+        {"type": "item", "item": "rocketnautics:rcs_thruster", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["make_it_fly"],
+      "x": 10, "y": -2
+    },
+    {
+      "key": "liftoff",
+      "title": "Liftoff!",
+      "subtitle": "3... 2... 1...",
+      "description": [
+        "Time for a test flight! Start with a short hop and a gentle landing before you aim for the stars.",
+        "",
+        "An Altitude Sensor gives a stronger redstone signal the higher it goes. Wear Engineer's Goggles to read your exact height.",
+        "",
+        "Climb gently while the air is thick: going too fast down low can shake blocks off your rocket and hurt the crew."
+      ],
+      "icon": "minecraft:firework_rocket",
+      "tasks": [
+        {"type": "item", "item": "simulated:altitude_sensor", "count": 1},
+        {"type": "checkmark", "title": "We had liftoff and landed!"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["make_it_fly"],
+      "x": 12, "y": 0
+    },
+    {
+      "key": "space_suit",
+      "title": "Suit Up",
+      "subtitle": "There is no air up there",
+      "description": [
+        "The air runs out high above the clouds. Above about height 5000 you cannot breathe, and there is no air at all in Deep Space or on the Moon.",
+        "",
+        "Wear a Copper Diving Helmet and a Copper Backtank full of air. They work in space just like underwater.",
+        "Fill the backtank by placing it down and giving it rotation. Bring spare air for long trips!",
+        "",
+        "Extra: Copper Anchor Boots let you walk around your ship in zero gravity."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:copper_diving_helmet", "count": 1},
+        {"type": "item", "item": "create:copper_backtank", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "x": 13, "y": 2
+    },
+    {
+      "key": "deep_space",
+      "title": "Into Deep Space",
+      "subtitle": "Where the sky turns to stars",
+      "description": [
+        "Keep climbing! When your rocket passes height 20,000 it leaves the Overworld for Deep Space. Stay on board, or you will be left behind.",
+        "",
+        "Out here there is no gravity and no air, but falls cannot hurt you. Keep your helmet on and watch your fuel.",
+        "",
+        "Look around: you can see the planets from here. Find the Moon!"
+      ],
+      "icon": "rocketnautics:sputnik",
+      "tasks": [
+        {"type": "dimension", "dimension": "rocketnautics:deep_space", "title": "Reach Deep Space"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["liftoff", "space_suit"],
+      "x": 14, "y": 0
+    },
+    {
+      "key": "mission_control",
+      "title": "Mission Control",
+      "subtitle": "The whole solar system on a table",
+      "description": [
+        "A Hologram Table shows a 3D model of the planets and their orbits around it. Use it to find the Moon and plan your next trip.",
+        "",
+        "Click its configuration points to zoom in and out.",
+        "",
+        "Recipe: a Block of Titanium, Glass, 2 Amethyst Shards and 2 Iron Ingots."
+      ],
+      "tasks": [
+        {"type": "item", "item": "rocketnautics:hologram_block", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["deep_space"],
+      "x": 15, "y": -2
+    },
+    {
+      "key": "moon_landing",
+      "title": "One Small Step",
+      "subtitle": "Touch down softly on the Moon",
+      "description": [
+        "Steer for the Moon. When you get close enough, you drop into its sky. Fire your engines to slow down and land softly.",
+        "",
+        "Moon gravity is weak, so falls hurt much less. It is quiet up here: no mobs live on the Moon.",
+        "",
+        "Bring home some Moon dust: in the bright highlands, dig under the loose top layer. Lunar Regolith breaks into Shattered Lunar Regolith. The dark seas are basalt."
+      ],
+      "icon": "rocketnautics:lunar_regolith",
+      "tasks": [
+        {"type": "dimension", "dimension": "rocketnautics:moon", "title": "Land on the Moon"},
+        {"type": "item", "item": "rocketnautics:lunar_shattered_regolith", "count": 16, "title": "Moon dust samples"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["deep_space"],
+      "x": 16, "y": 0
+    },
+    {
+      "key": "moon_base",
+      "final": true,
+      "title": "Base on the Moon",
+      "subtitle": "A home among the craters",
+      "description": [
+        "Time to stay a while! Build a real base on the Moon with these three things:",
+        "",
+        "Walls: smelt Shattered Lunar Regolith back into Lunar Regolith, then use a Stonecutter to make Lunar Regolith Bricks.",
+        "Air: there is no air anywhere on the Moon, even inside your base, so build a refill station. A placed Backtank fills up when it gets rotation (even a Hand Crank works).",
+        "Home point: beds explode on the Moon! Use a charged Respawn Anchor, and keep a spare helmet and a full backtank in a chest beside it.",
+        "",
+        "Keep enough fuel for the trip home, and come back down gently: hitting thick air too fast heats up your ship."
+      ],
+      "icon": "rocketnautics:lunar_regolith_brick",
+      "tasks": [
+        {"type": "observe", "block": "rocketnautics:lunar_regolith_brick", "title": "Lunar Regolith Brick walls"},
+        {"type": "observe", "block": "create:copper_backtank", "title": "Air refill station (placed Backtank)"},
+        {"type": "observe", "block": "minecraft:respawn_anchor", "title": "Respawn Anchor"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["moon_landing"],
+      "x": 18, "y": 0
+    }
+  ]
+}

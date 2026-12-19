@@ -1,0 +1,270 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "strike_oil"
+	group: ""
+	icon: { id: "tfmg:crude_oil_bucket" }
+	id: "708EBBD9851F4150"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "tfmg:steel_mechanism" }
+			id: "7AC95A58A94BFB7B"
+			rewards: [{ id: "0C93020F8B7487EE", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "017999B000844F63"
+				item: { count: 1, id: "tfmg:steel_mechanism" }
+				type: "item"
+			}{
+				count: 4L
+				id: "5398071D06B3ED40"
+				item: { count: 1, id: "tfmg:heavy_machinery_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AC95A58A94BFB7B"]
+			icon: { id: "tfmg:surface_scanner" }
+			id: "1B5EAE80011B70D1"
+			rewards: [{ id: "298250C2322B2788", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "65783AD792C2EA25"
+				item: { count: 1, id: "tfmg:surface_scanner" }
+				type: "item"
+			}{
+				id: "094175400278B7EE"
+				item: { count: 1, id: "tfmg:oil_hammer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B5EAE80011B70D1"]
+			icon: { id: "tfmgtweaks:oil_rock" }
+			id: "3688DA971CCF99A4"
+			rewards: [{ id: "3F58CDD02F404873", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "7B19A2B20C05C110"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmgtweaks:oil_rock"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3688DA971CCF99A4"]
+			icon: { id: "tfmg:industrial_pipe" }
+			id: "2C5F56F7402B7C67"
+			rewards: [{ id: "554AE8A0B9162BB9", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 64L
+				id: "7DD7B1CC847C85CB"
+				item: { count: 1, id: "tfmg:industrial_pipe" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2C5F56F7402B7C67"]
+			icon: { id: "tfmg:pumpjack_base" }
+			id: "73762F597AF7ED34"
+			rewards: [{ count: 2, id: "1FC1C178758EC94A", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "60E98A68D42E1FB1"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:pumpjack_base"
+				type: "observation"
+			}{
+				id: "5C59149403482EB0"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:pumpjack_hammer"
+				type: "observation"
+			}{
+				id: "61D3157A8E25D24C"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:pumpjack_crank"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73762F597AF7ED34"]
+			icon: { id: "tfmg:crude_oil_bucket" }
+			id: "3258BEBCA645DC27"
+			rewards: [{ id: "0EAA0E851F43BC01", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "447D46E083616BC3"
+				item: { count: 1, id: "tfmg:crude_oil_bucket" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3258BEBCA645DC27"]
+			icon: { id: "tfmg:steel_distillation_controller" }
+			id: "183F5514EDF65856"
+			rewards: [{ count: 2, id: "78CABA1D82FEDEBD", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "65532BBEB9F5CB90"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:steel_distillation_controller"
+				type: "observation"
+			}{
+				id: "3B85F3D8FB600982"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:steel_distillation_output"
+				type: "observation"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["183F5514EDF65856"]
+			icon: { id: "tfmg:diesel_bucket" }
+			id: "3D89ED32FE36E836"
+			rewards: [{ id: "3E877B4453942776", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "729CDFDFC80E3E98"
+				item: { count: 1, id: "tfmg:diesel_bucket" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["183F5514EDF65856"]
+			icon: { id: "tfmg:steel_distillation_output" }
+			id: "2CAAAE4F6278EEDD"
+			rewards: [{ id: "798FE8730EF78D1E", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "22D4E9100B9E3C3E"
+				item: { count: 1, id: "tfmg:kerosene_bucket" }
+				type: "item"
+			}{
+				id: "3678D4033AEEBC8A"
+				item: { count: 1, id: "tfmg:gasoline_bucket" }
+				type: "item"
+			}{
+				id: "3116B776873E159C"
+				item: { count: 1, id: "tfmg:lpg_bucket" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2CAAAE4F6278EEDD"]
+			icon: { id: "tfmg:flarestack" }
+			id: "0F060500BF6678EB"
+			rewards: [{ id: "6C2357E81E598ECF", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "0C885A3F55A1162B"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:flarestack"
+				type: "observation"
+			}]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D89ED32FE36E836"]
+			icon: { id: "tfmg:regular_engine" }
+			id: "5DD71D7AA28ED27B"
+			rewards: [{ count: 2, id: "5FA863F920E69302", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "05A2B04111AC9125"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:regular_engine"
+				type: "observation"
+			}{
+				count: 2L
+				id: "7B6E99CB3E9BEEAC"
+				item: { count: 1, id: "tfmg:diesel_engine_cylinder" }
+				type: "item"
+			}{
+				id: "79BE23B4F5E92945"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:exhaust"
+				type: "observation"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D89ED32FE36E836"]
+			icon: { id: "chemica:high_cetane_diesel_bucket" }
+			id: "4225088DB6CAFB84"
+			rewards: [{ id: "080686B1B8669FAA", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "3E16206D903DD9F1"
+				item: { count: 1, id: "chemica:high_cetane_diesel_bucket" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4225088DB6CAFB84"]
+			icon: { id: "chemica:high_cetane_engine_cylinder" }
+			id: "6A8E67E8A818391E"
+			rewards: [{ id: "434D5CD5CF5C3F62", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 2L
+				id: "2583D3D869BC1E12"
+				item: { count: 1, id: "chemica:high_cetane_engine_cylinder" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5DD71D7AA28ED27B", "0F060500BF6678EB"]
+			icon: { id: "tfmg:pumpjack_hammer_head" }
+			id: "7ED025D3D0D57D6A"
+			rewards: [{ count: 8, id: "0DC9F0BC4DE98BD8", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "26698661CC95D3B3"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tfmg:firebox"
+				type: "observation"
+			}{
+				id: "3EA11F6FC2CCEF50"
+				type: "checkmark"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+	]
+}

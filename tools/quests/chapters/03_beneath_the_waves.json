@@ -1,0 +1,280 @@
+{
+  "slug": "beneath_the_waves",
+  "order": 3,
+  "title": "Beneath the Waves",
+  "subtitle": "From your first boat to a submarine on the deep sea floor",
+  "icon": "create_submarine:submarine_propeller",
+  "quests": [
+    {
+      "key": "first_boat",
+      "title": "First Boat",
+      "subtitle": "Every sailor starts small",
+      "description": [
+        "Craft an Oak Boat, put it in the water and paddle out past the shore.",
+        "",
+        "Tip: an Oak Boat with Chest carries your treasure home."
+      ],
+      "tasks": [
+        {"type": "item", "item": "minecraft:oak_boat", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "shipwright",
+      "title": "Shipwright",
+      "subtitle": "Build a real ship out of blocks",
+      "description": [
+        "Build a hull from any blocks you like and glue it together with Super Glue.",
+        "Then use a Physics Assembler to turn the glued blocks into a ship that really moves. Hold W over it to watch how.",
+        "",
+        "Add Floaters to keep it on the surface. Each one holds up about 25 blocks of ship.",
+        "Floater: 8 Wool around a Phycological Membrane. The membrane is Kelp squashed in a Mechanical Press.",
+        "No engine yet? Hold an Oar of Boat near the water and right-click to row."
+      ],
+      "tasks": [
+        {"type": "item", "item": "simulated:physics_assembler", "count": 1},
+        {"type": "item", "item": "create_submarine:floater", "count": 2}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["first_boat"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "set_sail",
+      "title": "Set Sail",
+      "subtitle": "The wind is free",
+      "description": [
+        "Ship Sails catch the wind and push your ship toward its front.",
+        "Put a Rudder at the back, below the waterline, so the sails know which way is forward. Mount it under a Swivel Bearing to steer.",
+        "Make 2 Ship Sails from 2 Windmill Sails and a String. A Wind Vane shows which way the wind blows.",
+        "",
+        "Use dye on a sail to paint it any color you like!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_high_seas:white_sail", "count": 4},
+        {"type": "item", "item": "create_high_seas:rudder", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["shipwright"],
+      "x": 2, "y": -2
+    },
+    {
+      "key": "boat_engine",
+      "title": "Full Speed Ahead",
+      "subtitle": "No wind? Bring an engine",
+      "description": [
+        "Mount a Boat Engine at the back of your ship with its propeller in the water.",
+        "Sneak + right-click it to add fuel like coal, then right-click to take the tiller.",
+        "Hold right-click and move the mouse to set your speed. Sneak to let go."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_high_seas:boat_engine", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["shipwright"],
+      "x": 2, "y": 2
+    },
+    {
+      "key": "ballast",
+      "title": "Fill the Ballast",
+      "subtitle": "Sink on purpose, float on command",
+      "description": [
+        "A submarine dives by taking in sea water and rises by pushing it back out.",
+        "Submarine Ballast Tanks hold the water. A Ballast Vent with one face touching the sea lets it in and out.",
+        "Pipe the vent to your tanks through a Mechanical Pump. Pump in to dive, turn the pump around to rise.",
+        "",
+        "Each tank can move about 75 blocks of submarine, so bigger subs need more tanks."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_submarine:ballast_tank", "count": 2},
+        {"type": "item", "item": "create_submarine:ballast_vent", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["shipwright"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "windows",
+      "title": "Windows on the Deep",
+      "subtitle": "See out, keep the sea out",
+      "description": [
+        "Every sub needs windows! Pressurized Glass is built to take the crushing pressure deep down.",
+        "Craft Copper Pressurized Glass from 8 Glass around a Block of Copper.",
+        "Iron Pressurized Glass, made with a Block of Industrial Iron, is just as strong."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_submarine:copper_pressurizer", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["ballast"],
+      "x": 4, "y": -2
+    },
+    {
+      "key": "propellers",
+      "title": "Underwater Propellers",
+      "subtitle": "Great in water, useless in air",
+      "description": [
+        "Submarine Propellers push your sub through the water when you spin them with rotation.",
+        "Place 4 in a 2x2 square, all facing the same way, and they merge into one big propeller!",
+        "",
+        "Another option: a Water Thruster pushes the sub with pumped water."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_submarine:submarine_propeller", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["ballast"],
+      "x": 4, "y": 2
+    },
+    {
+      "key": "onboard_computer",
+      "title": "Onboard Computer",
+      "subtitle": "Let the computer drive the dive",
+      "description": [
+        "The Onboard Computer steers your dive. Click its screen to set a target depth and a speed.",
+        "Pipe Pump Controllers between the Ballast Vent and your tanks. The computer finds them by itself, no wiring needed.",
+        "Spin the Pump Controllers with rotation and the computer fills or drains the ballast to hold your depth.",
+        "",
+        "Open its DIAGNOSTIC page to find leaks and see how deep your hull can safely go."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_submarine:command_sub", "count": 1},
+        {"type": "item", "item": "create_submarine:pump_controller", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["ballast"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "sonar",
+      "title": "Eyes in the Dark",
+      "subtitle": "Ping the sea floor",
+      "description": [
+        "It gets dark down there. A Sonar maps the sea floor, rocks and other ships around you.",
+        "On the same sub as an Onboard Computer it adds a map page and an Autopilot that follows the sea floor.",
+        "A Pressure Barometer shows how hard the water is pressing on your hull.",
+        "Name the little fish inside the Barometer with a Name Tag to get a deep-sea buddy!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_submarine:sonar", "count": 1},
+        {"type": "item", "item": "create_submarine:barometer", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["onboard_computer"],
+      "x": 6, "y": -2
+    },
+    {
+      "key": "fresh_air",
+      "title": "Fresh Air",
+      "subtitle": "Your crew needs to breathe",
+      "description": [
+        "Pipe water into an Electrolyzer and it makes Oxygen.",
+        "No electricity? Put a Shaft in its module slot and spin it. The Electrolyzer makes its own power from the rotation!",
+        "Pipe the Oxygen to an Oxygen Diffuser and give the diffuser a redstone signal. It fills your sealed sub with breathable air.",
+        "Bigger subs use more oxygen."
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_submarine:electrolyzer", "count": 1},
+        {"type": "item", "item": "create_submarine:oxygene_diffuser", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["ballast"],
+      "x": 6, "y": 2
+    },
+    {
+      "key": "submarine",
+      "title": "Dive, Dive, Dive!",
+      "subtitle": "Build your first submarine",
+      "description": [
+        "Put it all together: a sealed hull with Ballast Tanks, Pressurized Glass windows, propellers, air and an Onboard Computer.",
+        "Assemble it with a Physics Assembler, just like your first ship.",
+        "Then take it under, look around, and bring everyone back up safely!",
+        "",
+        "Tip: wood hulls crack in deep water, while iron goes much deeper. Run DIAGNOSTIC before a long dive."
+      ],
+      "icon": "create_submarine:command_sub",
+      "tasks": [
+        {"type": "observe", "block": "create_submarine:command_sub", "title": "Look at your sub's Onboard Computer"},
+        {"type": "checkmark", "title": "We dove and came back up!"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["onboard_computer", "fresh_air"],
+      "x": 8, "y": 0
+    },
+    {
+      "key": "diving_suit",
+      "title": "Deep-Sea Diver",
+      "subtitle": "Swim where your sub can't go",
+      "description": [
+        "The full Copper Diving Suit is a Copper Diving Helmet, Diving Chestplate, Diving Leggings and Copper Diving Boots.",
+        "Wear all four to swim safely down to 280 m. Without the full suit, deep water starts to hurt past 120 m.",
+        "The chestplate takes your backtank's spot, so keep a Copper Backtank in your inventory. The helmet breathes from it.",
+        "",
+        "Tip: a Seaglide pulls you through the water like a little torpedo!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create:copper_diving_helmet", "count": 1},
+        {"type": "item", "item": "create_submarine:diving_chestplate", "count": 1},
+        {"type": "item", "item": "create_submarine:diving_leggings", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["submarine"],
+      "x": 8, "y": 2
+    },
+    {
+      "key": "airlock",
+      "title": "Airlock",
+      "subtitle": "Step outside, deep underwater",
+      "description": [
+        "An airlock is a small sealed room with an outer door to the sea and an inner door to your sub.",
+        "Place one Decompression Chamber facing into the airlock and one facing the sea. Link their back faces with pipes and a Mechanical Pump.",
+        "Pump sea water in, then open the outer door and swim out. To come back, close it and reverse the pump.",
+        "Never open the outer door deep down while the airlock still holds air!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "create_submarine:decompression_chamber", "count": 2}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["diving_suit"],
+      "x": 10, "y": 2
+    },
+    {
+      "key": "into_the_deep",
+      "title": "Into the Deep",
+      "subtitle": "Find an Ocean Monument on the sea floor",
+      "description": [
+        "Ocean Monuments sit on the floor of deep oceans, far below the waves. An Explorer's Compass can point the way: pick Monument in its list.",
+        "Dive down in your sub, swim out through the airlock and look at the monument's Prismarine up close.",
+        "",
+        "Careful: Guardians live there and shoot lasers. Keep your visit short and stay close to your sub."
+      ],
+      "icon": "minecraft:sea_lantern",
+      "tasks": [
+        {"type": "observe", "block": "minecraft:prismarine", "title": "Look at a monument's Prismarine"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["submarine"],
+      "x": 10, "y": 0
+    },
+    {
+      "key": "treasure_of_the_deep",
+      "title": "Treasure of the Deep",
+      "subtitle": "Bring a living treasure home from the sea floor",
+      "description": [
+        "Aquathorns are small, gentle ancestors of the Guardians, and they only live inside Ocean Monuments.",
+        "Swim in, scoop one into a Water Bucket and carry it all the way home.",
+        "They are rare. If none show up, wait nearby for a while or try another monument in open deep ocean.",
+        "",
+        "Build it a cozy aquarium. Your crew has been to the bottom of the sea and back!"
+      ],
+      "final": true,
+      "tasks": [
+        {"type": "item", "item": "tide:aquathorn_bucket", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["into_the_deep", "airlock"],
+      "x": 12, "y": 0
+    }
+  ]
+}

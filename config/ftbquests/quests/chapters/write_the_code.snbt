@@ -1,0 +1,227 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "write_the_code"
+	group: ""
+	icon: { id: "computercraft:computer_advanced" }
+	id: "4CD1C6A6EC0FDFB7"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2E115AA7AC426BB7"
+			rewards: [{ id: "1C627251BD9D86F7", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "34991C158B8FF08F"
+				item: { count: 1, id: "computercraft:computer_normal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E115AA7AC426BB7"]
+			icon: { id: "computercraft:monitor_normal" }
+			id: "3F3CEC2C0881E19C"
+			rewards: [{ id: "031A035B3623DD67", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "064E52282C176DFA"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "computercraft:monitor_normal"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F3CEC2C0881E19C"]
+			id: "1F1A10E9C9BD672D"
+			rewards: [{ id: "15F0E4369C3733BF", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 2L
+				id: "151BE12C955F8B06"
+				item: { count: 1, id: "computercraft:wired_modem" }
+				type: "item"
+			}{
+				count: 6L
+				id: "4C5BE0B91CB33CEE"
+				item: { count: 1, id: "computercraft:cable" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F1A10E9C9BD672D"]
+			icon: { id: "computercraft:redstone_relay" }
+			id: "491466B8843AE8FF"
+			rewards: [{ id: "5A924BC5D0C3281D", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "76BD29AF1EDA7252"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "computercraft:redstone_relay"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["491466B8843AE8FF"]
+			icon: { id: "naturalist:snake_spawn_egg" }
+			id: "18C4C770D302A8CE"
+			rewards: [{ id: "6F00BA1ADB26777A", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "533503EBE33F1020"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F3CEC2C0881E19C"]
+			icon: { id: "create_avionics:barometer" }
+			id: "2372D31C98B842F7"
+			rewards: [{ id: "39F4DCC9D08E16D2", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "735265D27B694590"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "create_avionics:barometer"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2372D31C98B842F7", "1F1A10E9C9BD672D"]
+			icon: { id: "create_avionics:avionics_controller" }
+			id: "3EE1F0BFEABB1939"
+			rewards: [{ id: "1680805E4EEB83BC", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "3D1C99432C3635F2"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "create_avionics:avionics_controller"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3EE1F0BFEABB1939"]
+			id: "3E04385671CA9386"
+			rewards: [{ id: "0E53ADAFFDC7A4A8", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "57A685150F83485A"
+				item: { count: 1, id: "simulated:altitude_sensor" }
+				type: "item"
+			}{
+				id: "2FC00EE22E4488DC"
+				item: { count: 1, id: "simulated:throttle_lever" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2E115AA7AC426BB7"]
+			id: "2FA21DAEB8C2B781"
+			rewards: [{ id: "392218A51D9E846A", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "14B8C4BDCE30200C"
+				item: { count: 1, id: "computercraft:turtle_normal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2E115AA7AC426BB7"]
+			id: "714260FA9B80B707"
+			rewards: [{ id: "6D8A9E1840CD7601", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "1636CA4F9A12678A"
+				item: { count: 1, id: "advancedperipherals:player_detector" }
+				type: "item"
+			}{
+				id: "01173F41D5164913"
+				item: { count: 1, id: "advancedperipherals:chat_box" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["714260FA9B80B707"]
+			icon: { id: "numismatics:vendor" }
+			id: "6DD21F867D2A2B37"
+			rewards: [{ id: "698AD62346525DEF", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "63F34662739D0978"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "numismatics:vendor"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3F3CEC2C0881E19C"]
+			icon: { id: "computercraft:monitor_advanced" }
+			id: "005319EBFB39C873"
+			rewards: [{ id: "0D47F64A4E68AC4D", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "083911614B22F3AB"
+				item: { count: 1, id: "computercraft:computer_advanced" }
+				type: "item"
+			}{
+				count: 4L
+				id: "09F6433804FE1153"
+				item: { count: 1, id: "computercraft:monitor_advanced" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["005319EBFB39C873"]
+			icon: { id: "create:display_board" }
+			id: "74E958AD63695D02"
+			rewards: [{ id: "0000AAEE42336148", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "37054D7469EF54CA"
+				item: { count: 1, id: "cccbridge:source_block" }
+				type: "item"
+			}{
+				id: "7F68BA3B30ABD00D"
+				item: { count: 1, id: "create:display_link" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["491466B8843AE8FF", "3E04385671CA9386"]
+			icon: { id: "computercraft:disk" }
+			id: "01668736EB70FC6E"
+			rewards: [{ count: 8, id: "3629E24DCB1FFDEA", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "156AB90EF01CA90E"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+}

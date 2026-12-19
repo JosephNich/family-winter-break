@@ -42,6 +42,12 @@ Every change to the pack is listed here, newest first.
 - Everything else installs on both, so single-player test worlds run the full pack.
 - Lodestone, Malum's library, now comes from Modrinth (`lodestonelib`, the same file). The Weather Update still comes from CurseForge, because its Modrinth copy is unlisted and was never approved.
 
+### Quest book
+
+- 13 chapters with 187 optional quests that follow the design doc's outline, from first steps to the creative workshop. Every quest pays Numismatics coins, about 254 cogs across the whole book.
+- Every item, block and dimension in the book was checked on the test server, and FTB Quests loads the book and saves it back unchanged.
+- The chapter sources and build scripts are in `tools/quests/`.
+
 ### Settings
 
 All changed config files are in `config/`, so the server and every PC get the same ones.
@@ -68,5 +74,6 @@ The test server starts cleanly in about 30 seconds. These log errors don't affec
 - Create: Design n' Decor logs about 545 loot table errors for blocks that don't exist in this version.
 - Sable logs physics settings for a few Copycats+ blocks that don't exist in this version.
 - Create Jetpack logs one error the first time its config file is created.
+- Create Deep Seas' Abyss dimension isn't available. The mod switches it off in released builds while it's still in development, so the Beneath the Waves chapter ends at the bottom of the ocean instead.
 - CC: Tweaked logs "Unknown config option port in address rule" twice at startup. The port limit still works.
 - Create: Pantographs and Wires can't use its finer block selection, because Sable (Aeronautics) replaces the same game code. On large or diagonal Pantographs blocks, aim at the part inside the block's own space.

@@ -1,0 +1,289 @@
+{
+  "slug": "splitting_the_atom",
+  "order": 5,
+  "title": "Splitting the Atom",
+  "subtitle": "Mine uranium, enrich it and run a nuclear reactor - safely",
+  "icon": "createnuclear:uranium_rod",
+  "quests": [
+    {
+      "key": "glowing_rocks",
+      "title": "Glowing Rocks",
+      "subtitle": "Uranium hides deep underground",
+      "description": [
+        "Uranium Ore lights up when you touch it or walk on it. Look deep in the Overworld, from Y=16 down to bedrock (most common around Y=-24). You need a diamond pickaxe.",
+        "Run Raw Uranium through Crushing Wheels to get Crushed Raw Uranium, then crush that again for 9 Uranium Powder each.",
+        "",
+        "Careful: uranium is radioactive! Even one piece in your inventory gives you Radiation, which hurts fast and spreads to anyone within about 10 blocks of you.",
+        "Bigger stacks hurt more. Put uranium in a chest right away, and drink a Potion of Iodine first if you have to carry some."
+      ],
+      "icon": "createnuclear:uranium_ore",
+      "tasks": [
+        {"type": "item", "item": "createnuclear:raw_uranium", "count": 1, "title": "Mine Raw Uranium"},
+        {"type": "item", "item": "createnuclear:uranium_powder", "count": 1, "title": "Crush it into Uranium Powder"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "hard_hat",
+      "title": "Hard Hat",
+      "subtitle": "Safety first - and it works as goggles, too",
+      "description": [
+        "Before you handle much uranium, make an Anti Radiation Helmet: 2 Brass Ingots, 3 Lead Ingots and 1 Reinforced Glass.",
+        "Lead Ore is common underground; smelt Raw Lead into Lead Ingots. Reinforced Glass is 5 Lead Ingots and 4 Glass in a checker pattern.",
+        "",
+        "Bonus: the helmet works just like Engineer's Goggles, so you can read heat and stress while you wear it.",
+        "Need protection right now? A Potion of Iodine (brew Dried Kelp into an Awkward Potion) blocks radiation while it lasts."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createnuclear:default_anti_radiation_helmet", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["glowing_rocks"],
+      "x": 2, "y": -2
+    },
+    {
+      "key": "yellowcake",
+      "title": "Yellowcake",
+      "subtitle": "Melt it, press it, bucket it",
+      "description": [
+        "Put Uranium Powder in a Basin under a Mechanical Mixer. Each powder melts into 25 mB of Liquid Uranium (no heat needed).",
+        "A Mechanical Press over a Basin of Liquid Uranium squeezes every 100 mB into one Yellowcake.",
+        "Also fill a Bucket with Liquid Uranium using a Spout. Every Reactor Core needs one Uranium Bucket, and a small reactor has 5 cores. The bucket is very radioactive."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createnuclear:yellowcake", "count": 1, "title": "Press Yellowcake"},
+        {"type": "item", "item": "createnuclear:uranium_bucket", "count": 1, "title": "Fill a Uranium Bucket"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["glowing_rocks"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "star_power",
+      "title": "Star Power",
+      "subtitle": "Two Nether Stars, one Wither each",
+      "description": [
+        "This chapter needs two Nether Stars: one for Enriched Soul Soil (the green fire) and one for the Reactor Controller.",
+        "The only way to get one is to defeat the Wither. Each Wither takes 3 Wither Skeleton Skulls and 4 Soul Sand or Soul Soil.",
+        "Make it a family event: summon it far from home, bring your best armor and some healing, and fight it together."
+      ],
+      "tasks": [
+        {"type": "item", "item": "minecraft:nether_star", "count": 2}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "x": 2, "y": 2
+    },
+    {
+      "key": "green_fire",
+      "title": "Green Fire",
+      "subtitle": "Enrich yellowcake with a fan",
+      "description": [
+        "Craft Enriched Soul Soil: 4 Soul Soil in the corners, 4 Obsidian on the sides and a Nether Star in the middle. Light it with Flint and Steel to get green Enriching Fire.",
+        "Or craft an Enriching Campfire from the soil, 3 Sticks and 3 Logs. For more campfires, use an Encased Fan to blow normal Campfire items through the green fire.",
+        "Now point an Encased Fan through the green fire. Yellowcake in the airflow (dropped, or on a belt or Depot) comes out as Enriched Yellowcake."
+      ],
+      "icon": "createnuclear:enriching_campfire",
+      "tasks": [
+        {"type": "item", "item": "createnuclear:enriched_soul_soil", "count": 1, "title": "Craft Enriched Soul Soil"},
+        {"type": "item", "item": "createnuclear:enriched_yellowcake", "count": 1, "title": "Enrich some Yellowcake"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["yellowcake", "star_power"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "cooling_rods",
+      "title": "Cooling Rods",
+      "subtitle": "Steel and graphene keep the core calm",
+      "description": [
+        "Crush Coal (not Charcoal - in this pack it turns into Charcoal Dust, which will not work) with Crushing Wheels to get Coal Dust about half the time, then press Coal Dust into Graphene with a Mechanical Press.",
+        "You also need Steel Ingots. Any Steel Ingot works; one way is to mix Coal Dust and an Iron Ingot in a Basin.",
+        "A Graphite Rod is a 3 wide, 4 tall Mechanical Crafter recipe: Steel Ingots down both sides and Graphene down the middle.",
+        "Graphite Rods cool the reactor, and the Anti Radiation Chestplate needs two of them.",
+        "Tip: a reactor eats well over a thousand Steel Ingots, so automate steel early."
+      ],
+      "icon": "createnuclear:graphite_rod",
+      "tasks": [
+        {"type": "item", "item": "createnuclear:graphene", "count": 4, "title": "Press Graphene"},
+        {"type": "item", "item": "createnuclear:graphite_rod", "count": 2, "title": "Craft Graphite Rods"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "x": 4, "y": 2
+    },
+    {
+      "key": "full_suit",
+      "title": "Full Suit",
+      "subtitle": "Four pieces, zero radiation",
+      "description": [
+        "Finish the Anti Radiation suit. Chestplate: 2 Brass Ingots, 4 Lead Ingots, 2 Graphite Rods. Leggings: 4 Brass, 3 Lead. Boots: 2 Brass, 2 Lead.",
+        "Each piece blocks a quarter of the radiation, so all four pieces together block it completely.",
+        "Wear the whole suit before you make Uranium Rods: a single rod is more radioactive than 30 Raw Uranium!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "createnuclear:default_anti_radiation_chestplate", "count": 1},
+        {"type": "item", "item": "createnuclear:default_anti_radiation_leggings", "count": 1},
+        {"type": "item", "item": "createnuclear:default_anti_radiation_boots", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["hard_hat"],
+      "x": 6, "y": -2
+    },
+    {
+      "key": "fuel_rods",
+      "title": "Fuel Rods",
+      "subtitle": "Five enriched yellowcakes in a diagonal line",
+      "description": [
+        "Build a 5 by 5 grid of Mechanical Crafters. Put Enriched Yellowcake in the 5 crafters along one corner-to-corner diagonal, and a Crafter Slot Cover on each of the other 20.",
+        "Out comes a Uranium Rod, the reactor's fuel. Each Uranium Rod in your blueprint pattern burns one real rod about every 3 minutes, so plan a steady supply.",
+        "These are VERY radioactive. Wear the full suit, and keep spare rods in a chest or right in a Reactor Rod Input."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createnuclear:uranium_rod", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["green_fire", "full_suit"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "reactor_casing",
+      "title": "Reactor Casing",
+      "subtitle": "Steel on brass, again and again",
+      "description": [
+        "Use a Steel Ingot on a placed Brass Casing to turn it into a Reactor Casing. A Deployer can do this for you all day long.",
+        "Plan big: a small reactor is 5 by 5 and 7 blocks tall, and each Frame, Cooler, Core and Controller is crafted from 16 casings. That adds up to about 1,150 Reactor Casings!",
+        "Automate brass, steel and casings now, and the rest of the build gets much easier."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createnuclear:reactor_casing", "count": 64}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["cooling_rods"],
+      "x": 6, "y": 2
+    },
+    {
+      "key": "reactor_parts",
+      "title": "Frames, Coolers and Cores",
+      "subtitle": "The shopping list for a small reactor",
+      "description": [
+        "Each part is a 5 by 5 Mechanical Crafter recipe: a ring of 16 Reactor Casings with this in the middle:",
+        "Reactor Frame: 4 Steel Ingots, 4 Reinforced Glass and a Bucket.",
+        "Reactor Cooler: 4 Steel Ingots, 3 Reinforced Glass and 2 Blue Ice.",
+        "Reactor Core: 4 Steel Ingots, 4 Precision Mechanisms and a Uranium Bucket.",
+        "",
+        "A small reactor needs 19 Frames, 40 Coolers and 5 Cores. Hover over a Reactor Controller and hold W to see where they all go.",
+        "Tip: this quest counts what is in your inventory, so carry the full count of each part at once before you start placing them."
+      ],
+      "icon": "createnuclear:reactor_core",
+      "tasks": [
+        {"type": "item", "item": "createnuclear:reactor_frame", "count": 19},
+        {"type": "item", "item": "createnuclear:reactor_cooler", "count": 40},
+        {"type": "item", "item": "createnuclear:reactor_core", "count": 5}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["reactor_casing"],
+      "x": 8, "y": 2
+    },
+    {
+      "key": "reactor_controller",
+      "title": "The Brain",
+      "subtitle": "The Reactor Controller, the priciest block in the build",
+      "description": [
+        "The Reactor Controller is a 5 by 5 Mechanical Crafter recipe: 16 Reactor Casings around 4 Netherite Ingots, 2 Electron Tubes, a Smart Observer, an Item Vault and your second Nether Star.",
+        "It checks the structure, holds the blueprint and, once a blueprint is in, shows the core's heat when you look at it with goggles on.",
+        "Hover over it and hold W to watch its Ponder scenes: one for each reactor size, plus where the inputs and outputs go."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createnuclear:reactor_controller", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["reactor_casing"],
+      "x": 8, "y": 4
+    },
+    {
+      "key": "assemble",
+      "title": "Assemble the Reactor",
+      "subtitle": "5 wide, 5 deep, 7 tall - and far from home",
+      "description": [
+        "Pick a spot well away from your base, then follow the Reactor T1 Ponder scene floor by floor. The bottom and top floors are all Reactor Casings.",
+        "Each of the 5 middle floors: a Core in the center, 8 Coolers around it, a Frame in the middle of each side, and casings in the other outside spots. The Controller takes one Frame spot on floor 4.",
+        "Swap some casings that are not on the reactor's edges for I/O blocks (the roof is handy): 2 Reactor Rod Inputs (fuel and cooling), a Reactor Fluid Input and a Reactor Output.",
+        "Make the I/O blocks with a Deployer: apply a Hopper, a Fluid Pipe or a Shaft to a Reactor Casing.",
+        "When the shape is right, your action bar says 'Reactor has been assembled'."
+      ],
+      "icon": "createnuclear:reactor_frame",
+      "tasks": [
+        {"type": "observe", "block": "createnuclear:reactor_rod_input", "title": "Look at a Reactor Rod Input"},
+        {"type": "observe", "block": "createnuclear:reactor_fluid_input", "title": "Look at a Reactor Fluid Input"},
+        {"type": "observe", "block": "createnuclear:reactor_output", "title": "Look at a Reactor Output"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["reactor_parts", "reactor_controller"],
+      "x": 10, "y": 2
+    },
+    {
+      "key": "first_startup",
+      "title": "First Start-Up",
+      "subtitle": "Pattern, rods, water... go!",
+      "description": [
+        "Craft a Reactor Blueprint (6 Steel Ingots, a Display Board, a Precision Mechanism and an Empty Schematic). Right-click it to set a pattern of Uranium Rods (heat) and Graphite Rods (cooling).",
+        "Load real rods that match the pattern into the Reactor Rod Inputs, and pipe water into the Reactor Fluid Input. Never let the water drop below 1000 mB.",
+        "Right-click the Reactor Controller with the blueprint to start it. Then hook shafts to the Reactor Output and power something big!",
+        "Start gentle: lots of cooling, not much fuel. Check the controller with goggles and keep the heat in the green Safety zone.",
+        "",
+        "Server tip: make a world backup before the very first start-up."
+      ],
+      "tasks": [
+        {"type": "item", "item": "createnuclear:reactor_blueprint_item", "count": 1, "title": "Craft a Reactor Blueprint"},
+        {"type": "checkmark", "title": "I started the reactor!"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["fuel_rods", "assemble"],
+      "x": 10, "y": 0
+    },
+    {
+      "key": "safe_shutdown",
+      "title": "Safe Shutdown",
+      "subtitle": "Practice it before you ever need it",
+      "description": [
+        "To stop the reactor, right-click the Reactor Controller with an EMPTY hand. The blueprint jumps into your hand and the core shuts off. Put the blueprint back in to restart.",
+        "Practice it now, while everything is calm, and show everyone on the server how.",
+        "Build a Reactor Alarm into the reactor wall (any spot not on an edge). It sounds when the heat hits red, the same moment the meltdown countdown starts.",
+        "Mechanical Crafters make the alarm from 16 Reactor Casings, 4 Note Blocks, 4 Redstone Repeaters and a Clock.",
+        "If you see 'WARNING: CORE OVERHEATING', you have less than 15 seconds before a meltdown. Stay calm and pull the blueprint out.",
+        "Overheating means the water fell below 1000 mB, the Graphite Rods ran out, or the pattern runs too hot. Fix that first, then start again."
+      ],
+      "icon": "createnuclear:reactor_alarm",
+      "tasks": [
+        {"type": "observe", "block": "createnuclear:reactor_alarm", "title": "Look at your Reactor Alarm"},
+        {"type": "checkmark", "title": "I shut it down by hand"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["first_startup"],
+      "x": 12, "y": 0
+    },
+    {
+      "key": "full_day",
+      "final": true,
+      "title": "A Full Day of Power",
+      "subtitle": "From one sunrise to the next",
+      "description": [
+        "The big one: keep your reactor running for a whole Minecraft day (20 real minutes), from one sunrise to the next, without the heat ever reaching red.",
+        "Each rod in your pattern uses up about one real rod every 3 minutes, so a full day needs roughly 7 rods per pattern slot. Stock the Rod Inputs, or feed them from a vault with funnels.",
+        "Keep the water pumping, check the heat with goggles now and then, and remember the empty-hand shutdown.",
+        "Never let the Graphite Rods run out while fuel is left, or the core overheats. Warnings only show for players within 100 blocks of the controller.",
+        "Engineer bonus: attach a Display Link to the controller to show a Reactor Summary on a Display Board in your control room.",
+        "",
+        "When the sun rises again and the core is still calm, you have truly split the atom. Well done!"
+      ],
+      "icon": "minecraft:clock",
+      "tasks": [
+        {"type": "observe", "block": "createnuclear:reactor_controller", "title": "Check on the Reactor Controller"},
+        {"type": "checkmark", "title": "It ran for a full day!"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["safe_shutdown"],
+      "x": 14, "y": 0
+    }
+  ]
+}

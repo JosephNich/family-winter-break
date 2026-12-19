@@ -1,0 +1,492 @@
+{
+  "slug": "off_the_ground",
+  "order": 2,
+  "title": "Off the Ground",
+  "subtitle": "Balloons, propellers and airships for the whole family",
+  "icon": "aeronautics:andesite_propeller",
+  "quests": [
+    {
+      "key": "balloon",
+      "title": "Lighter Than Air",
+      "subtitle": "Hot air in a dome of envelopes makes lift",
+      "description": [
+        "Every airship starts with a balloon: a dome of Hot Air Envelopes with a Hot Air Burner right underneath. Hot air rises, fills the dome from the top down and lifts your ship.",
+        "",
+        "Envelopes: 2 White Wool and 2 Sticks make 4. The book counts white ones - right-click them with dye to paint them later.",
+        "Hot Air Burner: 4 Iron Sheets, a Block of Coal, 2 Andesite Alloy and a Redstone Dust.",
+        "Give the burner a redstone signal to start heating, and set its max output on its value panel. Plain wool walls hold hot air too.",
+        "Bigger balloons lift more. Keep the inside empty - blocks in there take up space.",
+        "Hover over an envelope or the burner in your inventory and hold W to watch its Ponder scene."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "aeronautics:white_envelope",
+          "count": 32
+        },
+        {
+          "type": "observe",
+          "block": "aeronautics:adjustable_burner",
+          "title": "Place a Hot Air Burner"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [],
+      "x": 0,
+      "y": 0
+    },
+    {
+      "key": "propeller",
+      "title": "Propeller Power",
+      "subtitle": "Spin it to push your ship along",
+      "description": [
+        "Balloons take you up; propellers take you places. The Andesite Propeller is the easy one to make.",
+        "",
+        "Recipe: a Propeller (Iron Sheets around Andesite Alloy), a Wooden Slab and a Shaft, stacked top to bottom.",
+        "Spin it with a shaft and it pushes air. Reverse the spin, or use a Wrench on it, to push the other way.",
+        "Thrust gets weaker high up where the air is thin, and as your ship speeds up.",
+        "Engineer's Goggles show how much thrust each propeller makes. Craft it on its own to swap to a Wooden Propeller and back."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "aeronautics:andesite_propeller",
+          "count": 2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "balloon"
+      ],
+      "x": 2.5,
+      "y": 0
+    },
+    {
+      "key": "physics_assembler",
+      "title": "The Physics Assembler",
+      "subtitle": "The heart of every flying machine",
+      "description": [
+        "This block turns a glued group of blocks into a Simulated Contraption: a build with real weight that can roll, float and fly.",
+        "",
+        "Recipe: a Lever on top of an Andesite Casing, with Andesite Alloy on both sides.",
+        "Place it on your build and mark the whole thing with Super Glue or Honey Glue. Then hold right-click on the assembler and pull its lever.",
+        "Afterwards you can still walk on it, open chests and keep building. Any Physics Assembler can take it apart again.",
+        "Build light: wood and wool are light, while stone and metal blocks are heavy."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:physics_assembler",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "propeller"
+      ],
+      "x": 5,
+      "y": 0
+    },
+    {
+      "key": "first_flight",
+      "title": "First Flight",
+      "subtitle": "Up, up and away!",
+      "description": [
+        "Time to fly! Build a small wooden deck with a Hot Air Burner, a balloon above it and a Physics Assembler.",
+        "",
+        "Glue it all, pull the assembler's lever, then power the burner. Up you go! Turn the burner down to sink gently.",
+        "Stay low on your first try, sit in a seat or chair so you ride along safely, and keep out of the burner's flame - it burns while lit!",
+        "Aviator's Goggles (Engineer's Goggles + Leather) look great and show balloon lift and propeller thrust.",
+        "Stuck on the ground? Right-click your ship with a Contraption Diagram (Paper + Physics Assembler) to see the forces on it.",
+        "Tick the box once you've flown!"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "aeronautics:aviators_goggles",
+          "count": 1
+        },
+        {
+          "type": "checkmark",
+          "title": "We have lift-off!"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 128
+        }
+      ],
+      "deps": [
+        "physics_assembler"
+      ],
+      "x": 7.5,
+      "y": 0
+    },
+    {
+      "key": "airship_waystone",
+      "title": "Airship Waystone",
+      "subtitle": "Let the whole family warp aboard",
+      "description": [
+        "Turn your airship into a flying home base! A Waystone built into the ship travels with it, and you can warp to it wherever it is.",
+        "",
+        "Recipe: Stone Bricks around a Warp Stone, with 3 Obsidian along the bottom. Warp Stone: Ender Pearls, Amethyst Shards and an Emerald.",
+        "Place it on the deck and make sure your glue covers both halves of the Waystone before you assemble.",
+        "Everyone right-clicks it once to activate it. After that, any other waystone can send them straight to the ship."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "waystones:waystone",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "first_flight"
+      ],
+      "x": 10,
+      "y": 0
+    },
+    {
+      "key": "cross_the_map",
+      "final": true,
+      "title": "Across the Map",
+      "subtitle": "The great family airship voyage",
+      "icon": "minecraft:map",
+      "description": [
+        "The big one! Fly your airship across the map to a spot at least 2,000 blocks from home, with the whole crew aboard.",
+        "",
+        "Open your world map (press M), pick a far-off goal on the opposite side, and plan the route together.",
+        "Pack spare fuel for the engines, snacks for the crew, and a Navigation Table pointed at your goal.",
+        "Late crew members can warp aboard through the airship Waystone mid-trip.",
+        "Land safely, take a screenshot of the whole crew, and tick the box!"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Flew across the map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 512
+        }
+      ],
+      "deps": [
+        "airship_waystone",
+        "navigation_table"
+      ],
+      "x": 13,
+      "y": 0
+    },
+    {
+      "key": "propeller_bearing",
+      "title": "Bigger Propellers",
+      "subtitle": "Build your own propeller from sails",
+      "description": [
+        "A Propeller Bearing spins whatever you build on its front, a bit like a Windmill Bearing - but it pushes air instead of making power.",
+        "",
+        "Recipe: a Wooden Slab, an Iron Sheet and a Brass Casing, stacked top to bottom.",
+        "Build at least 2 Windmill Sails or Symmetric Sails onto its front and give it rotation. More sails make more thrust!",
+        "Face one upward for a helicopter rotor. For that job, the Gyroscopic Propeller Bearing keeps the rotor upright and your ship steady."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "aeronautics:propeller_bearing",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "propeller"
+      ],
+      "x": 2.5,
+      "y": -2.5
+    },
+    {
+      "key": "honey_glue",
+      "title": "Sticky Business",
+      "subtitle": "Glue made just for Simulated Contraptions",
+      "description": [
+        "Honey Glue marks which blocks belong to your ship. Unlike Super Glue, it only sticks to Simulated Contraptions, so it won't grab other machines by mistake.",
+        "",
+        "Fill an Iron Sheet with 500 mB of Honey in a Spout. Empty Honey Bottles in an Item Drain to get liquid honey.",
+        "Click two corners to glue a box, Ctrl + scroll to grow or shrink it, or hold Alt to place a corner in mid-air.",
+        "Tip: a Slimeball can merge two contraptions into one."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:honey_glue",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 16
+        }
+      ],
+      "deps": [
+        "physics_assembler"
+      ],
+      "x": 5,
+      "y": -2.5
+    },
+    {
+      "key": "cockpit",
+      "title": "Take the Controls",
+      "subtitle": "Climb, sink and steer like a pilot",
+      "description": [
+        "Steering Wheel (Large Cogwheel, Andesite Casing and Shaft, top to bottom): it turns a shaft exactly as far as you turn the wheel.",
+        "Hook it to a Mechanical Bearing holding Symmetric Sails to make a rudder. Set the bearing's Movement Mode to Only Place when Anchor Destroyed so it stays put.",
+        "",
+        "Throttle Lever (a Stick on a Brass Casing): drag it to set a smooth redstone signal from 0 to 15. Wire it to your Hot Air Burner to climb and sink gently.",
+        "",
+        "Want keyboard controls? A Linked Typewriter turns key presses into Redstone Link signals. Got a gamepad? A Tweaked Linked Controller lets you fly with it."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:steering_wheel",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "simulated:throttle_lever",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 16
+        }
+      ],
+      "deps": [
+        "first_flight"
+      ],
+      "x": 7.5,
+      "y": -2.5
+    },
+    {
+      "key": "navigation_table",
+      "title": "Find Your Way",
+      "subtitle": "Point your ship at faraway places",
+      "description": [
+        "The Navigation Table gives off a redstone signal toward a destination. The signal is strongest when your ship faces right at it.",
+        "",
+        "Recipe: a Brass Sheet, a Precision Mechanism and a Brass Casing, stacked top to bottom.",
+        "Give it a Compass (it points to spawn), a Lodestone Compass, an Explorer's Compass, a Cartographer's explorer map, a treasure map with a red X, or a map with a banner marked on it.",
+        "Marking home is easy: right-click a banner at your base while holding a map.",
+        "A Display Link can show the distance and arrival time. Clever builders can wire the signal into the steering for an autopilot!"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:navigation_table",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "cockpit"
+      ],
+      "x": 10,
+      "y": -2.5
+    },
+    {
+      "key": "portable_engine",
+      "title": "Engine Room",
+      "subtitle": "Rotation you can take on board",
+      "description": [
+        "Propellers need spinning, and a water wheel won't come along for the ride. The Portable Engine burns fuel to make rotation anywhere.",
+        "",
+        "Recipe: an Iron Sheet, an Engine Assembly and a Blast Furnace, stacked top to bottom. It comes out red; dye it later if you like.",
+        "Engine Assembly: a sequenced assembly where an Iron Sheet goes through a Mechanical Saw, then a Mechanical Press, 8 times.",
+        "Feed it coal or charcoal by hand, hopper or funnel. A Blaze Cake superheats it for extra power.",
+        "Set which way it spins on its value panel.",
+        "Advanced: Universal Joint Heads can carry rotation between two separate moving parts."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:red_portable_engine",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "propeller"
+      ],
+      "x": 2.5,
+      "y": 2.5
+    },
+    {
+      "key": "test_drive",
+      "title": "Test Drive",
+      "subtitle": "Practice on the ground with a physics car",
+      "description": [
+        "Not ready to fly yet? Build a car! It uses the same Physics Assembler, so it's great practice.",
+        "",
+        "Tire: 4 Dried Kelp around a Shaft. Wheel Mount: Andesite Casing, Spring and Iron Sheet, stacked top to bottom.",
+        "Springs: an Iron Nugget between 2 Iron Sheets (makes 2).",
+        "Right-click a Tire onto the front of each Wheel Mount, then spin the mounts with a Portable Engine to drive.",
+        "Redstone on the side of a mount steers its wheel; redstone on top works the brakes.",
+        "Monster truck time? Try the Large Tire or the Monstrous Tire."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "offroad:tire",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "offroad:wheel_mount",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "portable_engine"
+      ],
+      "x": 5,
+      "y": 2.5
+    },
+    {
+      "key": "nameplate",
+      "title": "Name Your Ship",
+      "subtitle": "Every great airship needs a great name",
+      "description": [
+        "Craft Nameplates from Paper, a Stick and Andesite Alloy (makes 4).",
+        "",
+        "Put one on your ship and right-click it to write a name. Every Nameplate on the ship shares the name.",
+        "Right-click with dye to color the letters, or with Honeycomb to lock the name.",
+        "Let the youngest crew member pick the name!"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "simulated:white_nameplate",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 16
+        }
+      ],
+      "deps": [
+        "first_flight"
+      ],
+      "x": 7.5,
+      "y": 2.5
+    },
+    {
+      "key": "thruster",
+      "title": "Jet Power",
+      "subtitle": "Fuel-burning thrusters for fast ships",
+      "icon": "minecraft:fire_charge",
+      "description": [
+        "Propellers too slow? A Thruster pushes hard whenever it has fuel and a redstone signal.",
+        "",
+        "Recipe: Copper Sheets, a Portable Fluid Interface, Iron Sheets, a Fluid Tank and a Chute.",
+        "Fuel: Turpentine. Crush Spruce Logs into Pine Resin with Crushing Wheels, then mix the resin with water in a Mechanical Mixer. Refinery fuels like Kerosene and Diesel work too.",
+        "Pipe fuel in, then power it with redstone. 8 or 27 Thrusters join into one giant 2x2 or 3x3 thruster (feed those from the back).",
+        "Rather burn coal? The Solid Fuel Thruster runs on coal, charcoal or wood."
+      ],
+      "tasks": [
+        {
+          "type": "observe",
+          "block": "createpropulsion:thruster",
+          "title": "Place a Thruster"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 64
+        }
+      ],
+      "deps": [
+        "first_flight"
+      ],
+      "x": 10,
+      "y": 2.5
+    },
+    {
+      "key": "jetpack",
+      "title": "Personal Jetpack",
+      "subtitle": "Who needs a ship? Fly on your own!",
+      "description": [
+        "The Jetpack lets you fly on pressurized air, the same air a Copper Backtank holds.",
+        "",
+        "Made in Mechanical Crafters from Brass Sheets, Precision Mechanisms, a Copper Backtank, a Shaft, Chutes and an Elytra.",
+        "Jump to rise, Sneak to sink. G turns the engine on or off, and H toggles hover mode.",
+        "Refill it like a Backtank: place it down and give it rotation.",
+        "The Elytra comes from End Cities, so this one is a late-game treat."
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "create_jetpack:jetpack",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "coins",
+          "spurs": 128
+        }
+      ],
+      "deps": [],
+      "x": 12.5,
+      "y": 2.5
+    }
+  ]
+}

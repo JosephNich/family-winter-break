@@ -1,0 +1,318 @@
+{
+  "slug": "the_arcane",
+  "order": 9,
+  "title": "The Arcane",
+  "subtitle": "Spells, spirits, hexes, embers and aura: five kinds of magic",
+  "icon": "ars_nouveau:novice_spell_book",
+  "quests": [
+    {
+      "key": "ars_spell_book",
+      "title": "Novice Spell Book",
+      "subtitle": "Build your own spells, one glyph at a time",
+      "description": [
+        "Ars Nouveau lets you design your own spells from little pieces called glyphs.",
+        "",
+        "Craft a Novice Spell Book from a book plus an iron sword, pickaxe, axe and shovel. Select it in your hotbar and press C to snap glyphs together into a spell.",
+        "Also craft a Tattered Tome (a book and a lapis). It holds the whole Ars Nouveau guide."
+      ],
+      "icon": "ars_nouveau:novice_spell_book",
+      "tasks": [
+        {"type": "item", "item": "ars_nouveau:novice_spell_book", "count": 1},
+        {"type": "item", "item": "ars_nouveau:worn_notebook", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": [],
+      "x": 0, "y": -4
+    },
+    {
+      "key": "ars_source_gems",
+      "title": "Source Gems",
+      "subtitle": "Magic fuel made from amethyst",
+      "description": [
+        "Source is the power behind most Ars Nouveau magic.",
+        "",
+        "Find a rare Archwood tree (bright red, blue, green or purple leaves) and build an Imbuement Chamber from Archwood Planks and gold. Put an Amethyst Shard or Lapis inside and wait for it to become a Source Gem.",
+        "Later, keep a Source Jar within 2 blocks of the chamber to speed it up. An Agronomic Sourcelink near growing crops fills jars within 5 blocks of it.",
+        "Fun fact: Ars Technica's Source Motor can even turn Source into Create power."
+      ],
+      "icon": "ars_nouveau:source_gem",
+      "tasks": [
+        {"type": "observe", "block": "ars_nouveau:imbuement_chamber", "title": "Build an Imbuement Chamber"},
+        {"type": "item", "item": "ars_nouveau:source_gem", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["ars_spell_book"],
+      "x": 2.5, "y": -4
+    },
+    {
+      "key": "ars_starbuncle",
+      "title": "A Starbuncle Friend",
+      "subtitle": "The cutest item mover around",
+      "description": [
+        "Starbuncles are little golden helpers that carry items between chests.",
+        "",
+        "Find a wild Starbuncle in a forest and toss it a gold nugget. It grabs the nugget, vanishes, and leaves a Starbuncle Token behind.",
+        "Place an Enchanting Apparatus on top of an Arcane Core, with Arcane Pedestals around it. Put 4 gold ingots on the pedestals, then use the token on the apparatus to make a Starbuncle Charm.",
+        "Use the charm on the ground to summon your Starbuncle, and a Dominion Wand to show it which chests to empty and fill.",
+        "Bonus: a Starbuncle Charm and a Water Wheel craft a Starbuncle Wheel that runs Create machines!"
+      ],
+      "icon": "ars_nouveau:starbuncle_charm",
+      "tasks": [
+        {"type": "observe", "block": "ars_nouveau:enchanting_apparatus", "title": "Build an Enchanting Apparatus"},
+        {"type": "item", "item": "ars_nouveau:starbuncle_charm", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["ars_source_gems"],
+      "x": 5.5, "y": -4
+    },
+    {
+      "key": "ars_warp_portal",
+      "title": "Warp Portal",
+      "subtitle": "A one-way magic doorway to a saved spot",
+      "description": [
+        "Make a portal your whole family can walk through!",
+        "",
+        "Craft a Warp Scroll (Blank Parchment, lapis and Source Gems). Stand where the portal should lead and use the scroll while sneaking to save that spot.",
+        "Blank Parchment is paper ringed by Magebloom Fiber. Put any seeds on your Enchanting Apparatus with 4 Source Gems on the pedestals, plant the Magebloom Seed, and craft each flower into 4 fiber.",
+        "Build a rectangle frame of Sourcestone, keep a full Source Jar nearby, then toss the saved scroll into the frame (press Q). Portals are one-way and only work within one dimension.",
+        "",
+        "This is the Ars Nouveau goal for the chapter's final quest."
+      ],
+      "icon": "ars_nouveau:warp_scroll",
+      "tasks": [
+        {"type": "item", "item": "ars_nouveau:warp_scroll", "count": 1},
+        {"type": "observe", "block": "ars_nouveau:portal", "title": "Look at your Warp Portal"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["ars_starbuncle"],
+      "x": 8, "y": -4
+    },
+    {
+      "key": "malum_spirit_altar",
+      "title": "The Spirit Altar",
+      "subtitle": "Magic made from spirits",
+      "description": [
+        "Malum is magic made from spirits: glowing crystals that mobs leave behind when defeated with a scythe.",
+        "",
+        "Mine Soulstone Ore underground and smelt it into Refined Soulstone. Craft a Crude Scythe, plus the Encyclopedia Arcana (book + Refined Soulstone), the Malum guide.",
+        "Runewood trees have orange-yellow leaves and grow on open plains. Build a Spirit Altar from Runewood Planks, gold and Refined Soulstone.",
+        "First infusion: put Gunpowder and one Arcane Spirit on the altar to make Hex Ash. Farm animals give Sacred Spirits; skeletons give Arcane ones."
+      ],
+      "icon": "malum:spirit_altar",
+      "tasks": [
+        {"type": "item", "item": "malum:crude_scythe", "count": 1},
+        {"type": "observe", "block": "malum:spirit_altar", "title": "Build a Spirit Altar"},
+        {"type": "item", "item": "malum:hex_ash", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": [],
+      "x": 0, "y": -2
+    },
+    {
+      "key": "malum_totem_magic",
+      "title": "Totem Magic",
+      "subtitle": "A totem pole that casts a helpful spell",
+      "description": [
+        "A Spirit Rite is a spell cast by a totem pole.",
+        "",
+        "Infuse a Runewood Totem Base: put 4 Runewood Logs and the spirits on the Spirit Altar, and 6 Runewood Planks and 2 Hex Ash on Runewood Item Stands within 4 blocks of it.",
+        "It takes 2 each of Aerial, Aqueous, Earthen, Infernal and Eldritch spirits. Chickens, squid, cows, Creepers and Endermen give them, so no Nether trip is needed.",
+        "Stack Runewood Logs on top of the base and use a spirit on each log to carve a rune. Then right-click the base to start the rite.",
+        "A gentle first rite is the Rite of Healing: an Arcane rune on the lowest log, then two Sacred runes above it. The Encyclopedia Arcana lists every rite.",
+        "",
+        "This is the Malum goal for the chapter's final quest."
+      ],
+      "icon": "malum:runewood_totem_base",
+      "tasks": [
+        {"type": "observe", "block": "malum:runewood_totem_base", "title": "Place a Runewood Totem Base"},
+        {"type": "observe", "block": "malum:runewood_totem_pole", "title": "Carve a rune into a log"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["malum_spirit_altar"],
+      "x": 8, "y": -2
+    },
+    {
+      "key": "hex_first_hex",
+      "title": "Your First Hex",
+      "subtitle": "Draw a spell in the air",
+      "description": [
+        "Hex Casting is magic you draw: patterns on a glowing grid that work like a tiny program.",
+        "",
+        "Mine an amethyst geode with a pickaxe. Fully grown clusters drop Amethyst Dust, and about 1 in 4 also drops a Charged Amethyst (Fortune raises the odds).",
+        "Craft a Staff (Charged Amethyst, sticks and planks) and a Hex Notebook (book + Amethyst Dust).",
+        "Keep Amethyst Dust in your inventory to pay for spells. Right-click with the staff and draw Mind's Reflection, then Compass' Purification, then Conjure Light.",
+        "A light appears right where your head was. Step back and look at it!"
+      ],
+      "icon": "hexcasting:staff/oak",
+      "tasks": [
+        {"type": "item", "item": "hexcasting:charged_amethyst", "count": 1},
+        {"type": "observe", "block": "hexcasting:conjured_light", "title": "Look at your Conjured Light"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": [],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "hex_trinket",
+      "title": "A Hex to Keep",
+      "subtitle": "Save a spell anyone can cast",
+      "description": [
+        "Drawing the same hex over and over gets tiring. Store it in an item instead!",
+        "",
+        "Craft an empty Trinket (iron ingots around an Amethyst Shard). Hold it in your off-hand and cast Craft Trinket as the Hex Notebook shows.",
+        "The spell costs about five Charged Amethyst, plus a dropped stack of amethyst that becomes the Trinket's battery.",
+        "Then anyone in the family can right-click the Trinket to cast your hex. Tick the box once your Trinket holds a hex.",
+        "",
+        "This is the Hex Casting goal for the chapter's final quest."
+      ],
+      "icon": "hexcasting:trinket",
+      "tasks": [
+        {"type": "item", "item": "hexcasting:trinket", "count": 1},
+        {"type": "checkmark", "title": "My Trinket holds a hex"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["hex_first_hex"],
+      "x": 8, "y": 0
+    },
+    {
+      "key": "embers_caminite",
+      "title": "Sturdy Ceramic",
+      "subtitle": "Bricks and a hammer for Ember machines",
+      "description": [
+        "Embers is magical machinery that runs on glowing crystals from deep underground. It all starts with Caminite.",
+        "",
+        "Mix 4 clay balls and some sand into Caminite Blend, then smelt it into Caminite Bricks.",
+        "Mine Lead Ore and craft a Tinker's Hammer (iron, lead and sticks). Put it in a crafting grid with two ingots to pound them into a plate."
+      ],
+      "icon": "embers:caminite_bricks",
+      "tasks": [
+        {"type": "item", "item": "embers:caminite_brick", "count": 8},
+        {"type": "item", "item": "embers:tinker_hammer", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": [],
+      "x": 0, "y": 2
+    },
+    {
+      "key": "embers_ember_power",
+      "title": "Ember from the Deep",
+      "subtitle": "Dig up crystals and burn them for power",
+      "description": [
+        "Build an Ember Bore (it needs a Mechanical Core) and place it so its blades touch bedrock. Use hoppers to feed it coal and to pull out the Ember Shards and Crystals it digs up.",
+        "An Ember Activator is two blocks tall. Point a hopper into the side of its bottom block to feed it the crystals, and it makes Ember, the power for every Embers machine.",
+        "To move Ember, link an Ember Emitter to an Ember Receptor by right-clicking each with the Tinker's Hammer. Emitters need a redstone signal. A Copper Cell stores Ember."
+      ],
+      "icon": "embers:ember_activator",
+      "tasks": [
+        {"type": "item", "item": "embers:ember_bore", "count": 1, "title": "Craft an Ember Bore"},
+        {"type": "observe", "block": "embers:ember_activator", "title": "Place an Ember Activator"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["embers_caminite"],
+      "x": 4, "y": 2
+    },
+    {
+      "key": "embers_dawnstone",
+      "title": "Bright Alloy",
+      "subtitle": "Mix copper and gold into Dawnstone",
+      "description": [
+        "Dawnstone is a shiny mix of copper and gold, and the key to bigger Ember tech.",
+        "",
+        "Melt copper and gold in Melters: metal goes in the top block, Ember goes to the bottom block.",
+        "Pipe each molten metal into a different side of a Mixer Centrifuge's bottom block. Give its top block Ember and pipe molten Dawnstone out of the top.",
+        "Embers pipes only push. To pull metal out of a Melter or Mixer top block, put a Fluid Extractor next to it, connect a Fluid Pipe and power the extractor with redstone.",
+        "Pipe that into a Stamp Base. Place a Stamper two blocks above it and give the Stamper Ember and an Ingot Stamp (smelt a Raw Ingot Stamp made of Caminite Blend). Out come Dawnstone Ingots!",
+        "",
+        "This is the Embers goal for the chapter's final quest."
+      ],
+      "icon": "embers:dawnstone_ingot",
+      "tasks": [
+        {"type": "item", "item": "embers:dawnstone_ingot", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["embers_ember_power"],
+      "x": 8, "y": 2
+    },
+    {
+      "key": "na_gold_leaf",
+      "title": "Brilliant Trees",
+      "subtitle": "Golden leaves for nature magic",
+      "description": [
+        "Nature's Aura is magic drawn from the life of the land. Craft its guide first: the Book of Natural Aura (2 paper, leather and a sapling).",
+        "",
+        "Craft Brilliant Fiber (gold nuggets, Short Grass and leaf blocks; collect both with shears) and place it in the leafy top of a tree. Over time its leaves turn to gold.",
+        "Break fully golden leaves for Gold Leaf. Crafting a Gold Leaf turns it into Gold Powder for rituals."
+      ],
+      "icon": "naturesaura:gold_leaf",
+      "tasks": [
+        {"type": "item", "item": "naturesaura:gold_leaf", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": [],
+      "x": 0, "y": 4
+    },
+    {
+      "key": "na_natural_altar",
+      "title": "The Natural Altar",
+      "subtitle": "Gather Aura from the world around you",
+      "description": [
+        "Ritual of the Forest: lay Gold Powder in the pattern from the book, put Wooden Stands (a log and Gold Leaf) around it holding the ingredients, and grow the right sapling in the middle.",
+        "First ritual: a Token of Joy (Bottled Sunlight, Gold Leaf, a flower, an apple, a torch and an iron ingot around an oak sapling). It makes two tokens.",
+        "For Bottled Sunlight, craft a Bottle and Cork (a glass bottle and planks) and use it on the open air, not on a block, in the Overworld.",
+        "Second ritual: the Natural Altar (3 stone, Gold Leaf, a gold ingot and a Token of Joy, again around an oak sapling).",
+        "Build the frame the book shows: stone bricks, chiseled stone bricks, planks and 8 Golden Stone Bricks (Stone Bricks + Brilliant Fiber).",
+        "Place an iron ingot on the altar and it slowly turns into Infused Iron."
+      ],
+      "icon": "naturesaura:nature_altar",
+      "tasks": [
+        {"type": "observe", "block": "naturesaura:nature_altar", "title": "Build the Natural Altar"},
+        {"type": "item", "item": "naturesaura:infused_iron", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["na_gold_leaf"],
+      "x": 4, "y": 4
+    },
+    {
+      "key": "na_absorber",
+      "title": "Herbivorous Absorber",
+      "subtitle": "Feed it flowers, get Aura back",
+      "description": [
+        "The altar slowly drains Aura from the land. Time to give some back!",
+        "",
+        "Craft a Herbivorous Absorber (planks, Infused Iron, a Peony and your second Token of Joy) and place it in the Overworld among small flowers. It eats them and turns them into Aura.",
+        "Plant many kinds of flowers. It gets tired of eating the same one, and about six kinds keep it working well.",
+        "",
+        "This is the Nature's Aura goal for the chapter's final quest."
+      ],
+      "icon": "naturesaura:flower_generator",
+      "tasks": [
+        {"type": "observe", "block": "naturesaura:flower_generator", "title": "Place a Herbivorous Absorber"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["na_natural_altar"],
+      "x": 8, "y": 4
+    },
+    {
+      "key": "arcane_master",
+      "final": true,
+      "title": "Master of the Five Arts",
+      "subtitle": "One finished goal in each magic mod",
+      "description": [
+        "You have explored every kind of magic in this pack! Finish the goal quest of each magic mod:",
+        "- Ars Nouveau: Warp Portal",
+        "- Malum: Totem Magic",
+        "- Hex Casting: A Hex to Keep",
+        "- Embers: Bright Alloy",
+        "- Nature's Aura: Herbivorous Absorber",
+        "Tick the box any time. The reward unlocks once all five linked quests are done. Well done, archmage!"
+      ],
+      "icon": "ars_nouveau:archmage_spell_book",
+      "tasks": [
+        {"type": "checkmark", "title": "All five arts mastered"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["ars_warp_portal", "malum_totem_magic", "hex_trinket", "embers_dawnstone", "na_absorber"],
+      "x": 10.5, "y": 0
+    }
+  ]
+}

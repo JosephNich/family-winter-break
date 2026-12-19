@@ -1,0 +1,243 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "beneath_the_waves"
+	group: ""
+	icon: { id: "create_submarine:submarine_propeller" }
+	id: "298438909B79F236"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "32F80B7DB7861E6C"
+			rewards: [{ id: "40C6DBF8BC1C2FAD", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "262984DACD798F0D"
+				item: { count: 1, id: "minecraft:oak_boat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32F80B7DB7861E6C"]
+			id: "37E8950752232A08"
+			rewards: [{ id: "67AF7F2ED34D6E6D", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "57E2465C956C5C21"
+				item: { count: 1, id: "simulated:physics_assembler" }
+				type: "item"
+			}{
+				count: 2L
+				id: "638BB76838ACD2F2"
+				item: { count: 1, id: "create_submarine:floater" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37E8950752232A08"]
+			id: "36C1E96A4C7F7D26"
+			rewards: [{ id: "7BD2181E12C73097", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "3CED05FBBD5E7C17"
+				item: { count: 1, id: "create_high_seas:white_sail" }
+				type: "item"
+			}{
+				id: "74A477338FA468D2"
+				item: { count: 1, id: "create_high_seas:rudder" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["37E8950752232A08"]
+			id: "4FF668CA31C14035"
+			rewards: [{ id: "5A136E899D94547B", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "4C666FD8DF549291"
+				item: { count: 1, id: "create_high_seas:boat_engine" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["37E8950752232A08"]
+			id: "00FDA8FE887D6091"
+			rewards: [{ id: "57FFDEE9F5EF8237", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 2L
+				id: "1074FC1299846A83"
+				item: { count: 1, id: "create_submarine:ballast_tank" }
+				type: "item"
+			}{
+				id: "342BBEC598510A5A"
+				item: { count: 1, id: "create_submarine:ballast_vent" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00FDA8FE887D6091"]
+			id: "2FE42B497319A5ED"
+			rewards: [{ id: "78E5522F55F06EFC", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "5DBF5353E41CEB47"
+				item: { count: 1, id: "create_submarine:copper_pressurizer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["00FDA8FE887D6091"]
+			id: "3756CEDFB206EAD7"
+			rewards: [{ id: "368C3417B05AB444", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "72EC58B3422B9C6B"
+				item: { count: 1, id: "create_submarine:submarine_propeller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00FDA8FE887D6091"]
+			id: "345CE79A962437EF"
+			rewards: [{ id: "6D7107ACAF53441A", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "574716B7A6198A85"
+				item: { count: 1, id: "create_submarine:command_sub" }
+				type: "item"
+			}{
+				id: "4B418A70BA7DAE56"
+				item: { count: 1, id: "create_submarine:pump_controller" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["345CE79A962437EF"]
+			id: "0753507528CDC8C5"
+			rewards: [{ id: "1C6CCA7BA9B3BDDE", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "149DC2E537BCBE44"
+				item: { count: 1, id: "create_submarine:sonar" }
+				type: "item"
+			}{
+				id: "79B706B213103752"
+				item: { count: 1, id: "create_submarine:barometer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["00FDA8FE887D6091"]
+			id: "6AABB5B3CE940866"
+			rewards: [{ id: "48196ABF7AC51FD9", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "2393D01A35330C93"
+				item: { count: 1, id: "create_submarine:electrolyzer" }
+				type: "item"
+			}{
+				id: "6362771ABD41FA87"
+				item: { count: 1, id: "create_submarine:oxygene_diffuser" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["345CE79A962437EF", "6AABB5B3CE940866"]
+			icon: { id: "create_submarine:command_sub" }
+			id: "555795E13A4D1387"
+			rewards: [{ count: 2, id: "7E4319EA44F48ADE", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "12F53A44638D1752"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "create_submarine:command_sub"
+				type: "observation"
+			}{
+				id: "1DB8ED0295746F5B"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["555795E13A4D1387"]
+			id: "7B8059EE00E4C395"
+			rewards: [{ id: "2D95B4B243B7E34D", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "03C9C8480D951F75"
+				item: { count: 1, id: "create:copper_diving_helmet" }
+				type: "item"
+			}{
+				id: "187EBD0898094E02"
+				item: { count: 1, id: "create_submarine:diving_chestplate" }
+				type: "item"
+			}{
+				id: "00760599E593EFFF"
+				item: { count: 1, id: "create_submarine:diving_leggings" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B8059EE00E4C395"]
+			id: "07781D80C9A0B3CD"
+			rewards: [{ id: "6CAD1BB8284B4FE1", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 2L
+				id: "1A9F1B426359451C"
+				item: { count: 1, id: "create_submarine:decompression_chamber" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["555795E13A4D1387"]
+			icon: { id: "minecraft:sea_lantern" }
+			id: "22E58E03FBC5C03D"
+			rewards: [{ id: "06CDE6714CF09632", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "31F94C5547FE4B69"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:prismarine"
+				type: "observation"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22E58E03FBC5C03D", "07781D80C9A0B3CD"]
+			id: "41B4C21C6433F944"
+			rewards: [{ count: 8, id: "6B0FDD90020D55EA", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4CFC063EB83833FA"
+				item: { count: 1, id: "tide:aquathorn_bucket" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

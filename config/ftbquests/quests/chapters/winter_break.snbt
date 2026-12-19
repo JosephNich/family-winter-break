@@ -1,0 +1,252 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "winter_break"
+	group: ""
+	icon: { id: "snowyspirit:snow_globe" }
+	id: "56CD9EB99FFEBC1F"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1BFF60B27E47F59E"
+			rewards: [{ id: "216A989322EF9533", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "17D532769B1E8C71"
+				item: { count: 1, id: "snowyspirit:sled_oak" }
+				type: "item"
+			}{
+				id: "0B01EF2FBF6C824D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BFF60B27E47F59E"]
+			id: "6DE351198CECB53C"
+			rewards: [{ id: "644516162BBA9F44", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "54A2ABF1213680FF"
+				item: { count: 1, id: "snowyspirit:wreath" }
+				type: "item"
+			}{
+				id: "3E44969E19B28644"
+				item: { count: 1, id: "snowyspirit:snow_globe" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DE351198CECB53C"]
+			id: "15D2ABCBACE3C81F"
+			rewards: [{ id: "79073A23D466630D", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				count: 4L
+				id: "28CFCE229AA91C98"
+				item: { count: 1, id: "fairylights:fairy_light" }
+				type: "item"
+			}{
+				id: "45C768A4DA3A0C91"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15D2ABCBACE3C81F"]
+			icon: { id: "fairylights:star_light" }
+			id: "4648C52D4C5308AE"
+			rewards: [{ id: "65F559F7C685526F", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "46B4CF0F9B9A6AA7"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "snowyspirit:glow_lights_red"
+				type: "observation"
+			}{
+				id: "03EECF1A1A18A814"
+				item: { count: 1, id: "fairylights:star_light" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4648C52D4C5308AE"]
+			id: "79E663C17A70C75C"
+			rewards: [{ id: "54188BD6CE4A8550", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "000A89ED7E1ED389"
+				item: { count: 1, id: "exposure:camera" }
+				type: "item"
+			}{
+				id: "1B8422F1B6653294"
+				item: { count: 1, id: "exposure:camera_stand" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79E663C17A70C75C"]
+			id: "0DA08C2F32030B5D"
+			rewards: [{ id: "4022BD001CCD6624", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "3F2FEFC016DF8EDB"
+				item: { count: 1, id: "exposure:lightroom" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DA08C2F32030B5D"]
+			id: "2BF5AFAF19D83844"
+			rewards: [{ count: 8, id: "61984A5E2C695709", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "1F148784B17D58AE"
+				item: { count: 1, id: "exposure:photograph" }
+				type: "item"
+			}{
+				id: "4053184F84717CAC"
+				item: { count: 1, id: "exposure:photograph_frame" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DE351198CECB53C"]
+			id: "5AFF693A4FC63569"
+			rewards: [{ id: "28AB11A715F849BC", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "3171F06AAFDD2D83"
+				item: { count: 1, id: "snowyspirit:ginger" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5AFF693A4FC63569"]
+			id: "48959F02F6753BA4"
+			rewards: [{ id: "5F45E0E6BF88CC8A", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 16L
+				id: "3DA8374FC74B23FE"
+				item: { count: 1, id: "snowyspirit:gingerbread" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["48959F02F6753BA4"]
+			icon: { id: "snowyspirit:gingerbread_door" }
+			id: "0BB4071D9ACB40FB"
+			rewards: [{ count: 2, id: "347D287BADDE68FD", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "79D1C949A7E7C203"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "snowyspirit:gingerbread"
+				type: "observation"
+			}{
+				id: "773065746A752BE5"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "snowyspirit:gingerbread_frosted"
+				type: "observation"
+			}{
+				id: "564E2431645FCBDD"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "snowyspirit:gingerbread_door"
+				type: "observation"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0BB4071D9ACB40FB"]
+			id: "6A0B6525FE48A804"
+			rewards: [{ id: "09FB25AF6B19407D", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				count: 8L
+				id: "330AD680B0CFD639"
+				item: { count: 1, id: "snowyspirit:gingerbread_cookie" }
+				type: "item"
+			}{
+				id: "6B98339466782A83"
+				item: { count: 1, id: "snowyspirit:eggnog" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6DE351198CECB53C"]
+			id: "5E326D29075C3220"
+			rewards: [{ id: "020F2BB070FBB01B", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "26C5419DAC7E8529"
+				item: { count: 1, id: "supplementaries:present" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5E326D29075C3220"]
+			id: "7F162EC06D3B266D"
+			rewards: [{ id: "2A03F00F670A641D", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "39B52D1B60177AB4"
+				item: { count: 1, id: "comforts:sleeping_bag_white" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7F162EC06D3B266D"]
+			icon: { id: "supplementaries:present" }
+			id: "68023E936828BD37"
+			rewards: [{ id: "77AF54297240ED30", item: { count: 1, id: "numismatics:cog" }, type: "item" }]
+			tasks: [{
+				id: "70AD975A15604E92"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "supplementaries:present"
+				type: "observation"
+			}{
+				id: "29F70F3289A3676B"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["68023E936828BD37"]
+			id: "35AFC8082E082844"
+			rewards: [{ id: "654D6CFA5AEF24A6", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }]
+			tasks: [{
+				id: "22205F8BA6586500"
+				item: { count: 1, id: "immersive_melodies:triangle" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+	]
+}

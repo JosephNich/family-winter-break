@@ -1,0 +1,298 @@
+{
+  "slug": "getting_rolling",
+  "order": 1,
+  "title": "Getting Rolling",
+  "subtitle": "Water wheels, presses, mixers and your first farm",
+  "icon": "create:water_wheel",
+  "quests": [
+    {
+      "key": "andesite_alloy",
+      "title": "Andesite Alloy",
+      "subtitle": "The building block of every machine",
+      "description": [
+        "Welcome to Create! Nearly every machine here starts with Andesite Alloy.",
+        "",
+        "Craft it from 2 Andesite and 2 Iron Nuggets in a checker pattern. Zinc Nuggets work too.",
+        "",
+        "Stuck on a recipe? Hover over an item and press R to see how it is made.",
+        "Hover over a Create machine and hold W to watch its Ponder scene, a little animated how-to."
+      ],
+      "icon": "create:andesite_alloy",
+      "tasks": [
+        {"type": "item", "item": "create:andesite_alloy", "count": 8}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": [],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "shafts_and_cogs",
+      "title": "Shafts and Cogwheels",
+      "subtitle": "Carry spinning power where you need it",
+      "description": [
+        "Create machines run on rotation. Shafts carry it in a straight line, and Cogwheels pass it to the cogs touching them.",
+        "",
+        "2 Andesite Alloy make 8 Shafts. A Shaft plus a plank makes a Cogwheel.",
+        "A Large Cogwheel turning a small one doubles the speed. Small to large halves it."
+      ],
+      "icon": "create:cogwheel",
+      "tasks": [
+        {"type": "item", "item": "create:shaft", "count": 8},
+        {"type": "item", "item": "create:cogwheel", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["andesite_alloy"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "crank_wheel",
+      "title": "Crank It!",
+      "subtitle": "Power by hand, no water needed",
+      "description": [
+        "Make a Hand Crank from planks and Andesite Alloy, then combine it with a Cogwheel to get a Crank Wheel.",
+        "",
+        "Hold right-click on it to spin it. Sneak while you hold to spin the other way.",
+        "It meshes with the Cogwheels next to it, so you can test small machines by hand. It gets tiring, though!"
+      ],
+      "icon": "create_connected:crank_wheel",
+      "tasks": [
+        {"type": "observe", "block": "create_connected:crank_wheel", "title": "Place a Crank Wheel"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["shafts_and_cogs"],
+      "x": 2, "y": -2
+    },
+    {
+      "key": "water_wheel",
+      "title": "Water Wheel",
+      "subtitle": "Free power from flowing water",
+      "description": [
+        "Your first real power source! Craft a Water Wheel from 8 planks around a Shaft.",
+        "",
+        "Place it where flowing water runs past it, like a stream or a waterfall you pour from a bucket. Still water will not turn it.",
+        "Put a Shaft on its axle and send the power to your machines.",
+        "Need more? A Large Water Wheel turns slower but is much stronger."
+      ],
+      "icon": "create:water_wheel",
+      "tasks": [
+        {"type": "observe", "block": "create:water_wheel", "title": "Place a Water Wheel"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["shafts_and_cogs"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "andesite_casing",
+      "title": "Andesite Casing",
+      "subtitle": "A sturdy shell for your machines",
+      "description": [
+        "Casing is the frame of most Create machines.",
+        "",
+        "Strip a log with an axe and place it. Then right-click it with Andesite Alloy and it turns into Andesite Casing! Mine it to pick it up.",
+        "Lots of machines need casing, so keep a stack of logs around."
+      ],
+      "icon": "create:andesite_casing",
+      "tasks": [
+        {"type": "item", "item": "create:andesite_casing", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["water_wheel"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "mechanical_press",
+      "title": "Mechanical Press",
+      "subtitle": "Squash ingots flat",
+      "description": [
+        "Craft a Mechanical Press from a Shaft, Andesite Casing and a Block of Iron.",
+        "",
+        "Place a Depot (Andesite Alloy plus Andesite Casing), then put the Press above it with one empty block in between. Give the Press power.",
+        "Right-click Iron Ingots onto the Depot and the Press flattens them into Iron Sheets. Lots of parts need sheets!"
+      ],
+      "icon": "create:mechanical_press",
+      "tasks": [
+        {"type": "observe", "block": "create:mechanical_press", "title": "Place a Mechanical Press"},
+        {"type": "item", "item": "create:iron_sheet", "count": 8}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["andesite_casing"],
+      "x": 8, "y": 0
+    },
+    {
+      "key": "engineers_tools",
+      "title": "Engineer's Tools",
+      "subtitle": "See what your machines are doing",
+      "description": [
+        "Press Gold Ingots into Golden Sheets. Both of these tools need them.",
+        "",
+        "Engineer's Goggles: wear them and look at a machine to see how much stress it adds, or how much a power source can handle.",
+        "Wrench: right-click to turn Create blocks. Sneak and right-click to pick them back up.",
+        "If everything suddenly stops, the network is overstressed. Add another power source."
+      ],
+      "icon": "create:goggles",
+      "tasks": [
+        {"type": "item", "item": "create:goggles", "count": 1},
+        {"type": "item", "item": "create:wrench", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["mechanical_press"],
+      "x": 8, "y": 2
+    },
+    {
+      "key": "mechanical_mixer",
+      "title": "Mechanical Mixer",
+      "subtitle": "Stir things together",
+      "description": [
+        "Make a Whisk from Andesite Alloy and Iron Sheets, then craft a Mechanical Mixer and a Basin.",
+        "",
+        "Put the Basin down, place the Mixer above it with one empty block in between, and power the Mixer.",
+        "Toss ingredients into the Basin and the Mixer combines them.",
+        "Fun fact: mixing Andesite with Iron Nuggets makes Andesite Alloy at half the crafting cost."
+      ],
+      "icon": "create:mechanical_mixer",
+      "tasks": [
+        {"type": "observe", "block": "create:mechanical_mixer", "title": "Place a Mechanical Mixer"},
+        {"type": "observe", "block": "create:basin", "title": "Place a Basin"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["mechanical_press"],
+      "x": 8, "y": -2
+    },
+    {
+      "key": "zinc_hunting",
+      "title": "Zinc Hunting",
+      "subtitle": "A shiny metal for brass",
+      "description": [
+        "Zinc Ore is common underground in the Overworld, anywhere below Y level 70.",
+        "",
+        "Mine it with an iron pickaxe or better, then smelt the Raw Zinc into Zinc Ingots. Grab some Copper Ingots too - brass needs both."
+      ],
+      "icon": "create:zinc_ingot",
+      "tasks": [
+        {"type": "item", "item": "create:zinc_ingot", "count": 8}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["mechanical_mixer"],
+      "x": 8, "y": -4
+    },
+    {
+      "key": "catch_a_blaze",
+      "title": "Catch a Blaze",
+      "subtitle": "A tiny fire buddy for your Basin",
+      "description": [
+        "Brass needs heat, and the best heater is a Blaze in a jar.",
+        "",
+        "Craft an Empty Blaze Burner from Iron Sheets around Netherrack. Then visit a Nether Fortress and right-click a Blaze with it.",
+        "Easier trick: right-click a Blaze Spawner instead and skip the chase.",
+        "Go with a buddy and pack some food!"
+      ],
+      "icon": "create:blaze_burner",
+      "tasks": [
+        {"type": "item", "item": "create:empty_blaze_burner", "count": 1, "title": "Craft an Empty Blaze Burner"},
+        {"type": "item", "item": "create:blaze_burner", "count": 1, "title": "Catch a Blaze"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["zinc_hunting"],
+      "x": 10, "y": -4
+    },
+    {
+      "key": "brass",
+      "title": "Brass!",
+      "subtitle": "Copper and zinc, mixed hot",
+      "description": [
+        "Place the Blaze Burner right under your Basin and feed it logs or coal so it burns brightly.",
+        "",
+        "Add Copper Ingots and Zinc Ingots to the Basin. The Mixer turns each pair into 2 Brass Ingots.",
+        "Brass opens up the clever half of Create."
+      ],
+      "icon": "create:brass_ingot",
+      "tasks": [
+        {"type": "item", "item": "create:brass_ingot", "count": 16}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["catch_a_blaze"],
+      "x": 10, "y": -2
+    },
+    {
+      "key": "brass_casing",
+      "title": "Brass Casing",
+      "subtitle": "The shiny frame for clever machines",
+      "description": [
+        "Same trick as before: right-click a placed stripped log with a Brass Ingot to make Brass Casing.",
+        "",
+        "Brass Casing goes into clever machines like the Mechanical Arm, the Mechanical Crafter and the Display Link.",
+        "Later it even goes into the Drilling Machine, which mines hidden ore veins for you."
+      ],
+      "icon": "create:brass_casing",
+      "tasks": [
+        {"type": "item", "item": "create:brass_casing", "count": 4}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["brass"],
+      "x": 12, "y": -2
+    },
+    {
+      "key": "make_it_move",
+      "title": "Make It Move",
+      "subtitle": "Your first contraption",
+      "description": [
+        "A Mechanical Bearing turns the blocks attached to its face into a spinning contraption.",
+        "",
+        "Super Glue sticks blocks together so they move as one: click two corners to glue everything between them.",
+        "No slimes nearby? Dough plus Lime Dye makes a Slimeball. Dough is Wheat Flour (from a Millstone) plus a Water Bucket.",
+        "Try it: glue a row of planks onto a Bearing and give it power. Wheee!"
+      ],
+      "icon": "create:mechanical_bearing",
+      "tasks": [
+        {"type": "observe", "block": "create:mechanical_bearing", "title": "Place a Mechanical Bearing"},
+        {"type": "item", "item": "create:super_glue", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["mechanical_press"],
+      "x": 11, "y": 0
+    },
+    {
+      "key": "first_automated_farm",
+      "title": "First Automated Farm",
+      "subtitle": "Crops that harvest themselves",
+      "description": [
+        "Time to put it all together!",
+        "",
+        "Sink a Mechanical Bearing, facing up, into the middle of a round field so the arm on top sits at crop height. Line the glued arm with Mechanical Harvesters facing the way the arm spins.",
+        "Power the Bearing and the arm circles the field, picking ripe crops and replanting them.",
+        "Glue a chest onto the arm and the harvest lands right inside.",
+        "Out of season, crops grow very slowly. A glass roof (up to 16 blocks above the crops) lets them grow at full speed all year.",
+        "Stuck? Hold W over the Mechanical Harvester to watch its Ponder scene."
+      ],
+      "icon": "create:mechanical_harvester",
+      "tasks": [
+        {"type": "observe", "block": "create:mechanical_harvester", "title": "Place a Mechanical Harvester"},
+        {"type": "checkmark", "title": "My farm harvests by itself!"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["make_it_move"],
+      "final": true,
+      "x": 14, "y": 0
+    },
+    {
+      "key": "keep_it_running",
+      "title": "Keep It Running",
+      "subtitle": "Machines that work while you are away",
+      "description": [
+        "Machines only run while someone is nearby. An Andesite Chunk Loader keeps its chunk working while you are off exploring.",
+        "",
+        "Craft an Empty Andesite Chunk Loader (it needs a Respawn Anchor), then catch a Ghast in the Nether by right-clicking it with the loader.",
+        "Ghasts float and shoot fireballs, so make it a team trip. They do not appear on Peaceful.",
+        "Place it in the same chunk as your farm (F3+G shows chunk borders) and give it rotation. If it spins too slowly, it will not work."
+      ],
+      "icon": "create_power_loader:andesite_chunk_loader",
+      "tasks": [
+        {"type": "item", "item": "create_power_loader:empty_andesite_chunk_loader", "count": 1, "title": "Craft an Empty Chunk Loader"},
+        {"type": "observe", "block": "create_power_loader:andesite_chunk_loader", "title": "Place an Andesite Chunk Loader"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["make_it_move"],
+      "x": 12, "y": 2
+    }
+  ]
+}

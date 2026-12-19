@@ -1,0 +1,314 @@
+{
+  "slug": "the_farmhouse",
+  "order": 8,
+  "title": "The Farmhouse",
+  "subtitle": "Grow it, catch it, cook it - then let machines do the cooking",
+  "icon": "farmersdelight:cooking_pot",
+  "quests": [
+    {
+      "key": "wild_harvest",
+      "title": "Wild Vegetables",
+      "subtitle": "New crops grow wild - find them and start a garden",
+      "description": [
+        "Farmer's Delight adds new crops that grow wild. Break the wild plants to get something you can plant at home.",
+        "",
+        "Wild Cabbages grow on beaches, Wild Onions in mild places like plains and forests, and Wild Tomatoes in hot, dry places like savannas.",
+        "",
+        "Careful: village farms can also have a look-alike Onion and Cabbage Seeds from Productive Farming. Those do not count here - the wild plants are the sure way.",
+        "",
+        "Tip: a Nature's Compass can lead you to the biome you need."
+      ],
+      "icon": "farmersdelight:cabbage",
+      "tasks": [
+        {"type": "item", "item": "farmersdelight:cabbage_seeds", "count": 1},
+        {"type": "item", "item": "farmersdelight:tomato_seeds", "count": 1},
+        {"type": "item", "item": "farmersdelight:onion", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "x": 0, "y": 0
+    },
+    {
+      "key": "knife_and_board",
+      "title": "Knife and Cutting Board",
+      "subtitle": "Every cook needs a sharp knife",
+      "description": [
+        "Craft a Flint Knife (a flint on top of a stick) and a Cutting Board (sticks and planks).",
+        "",
+        "Place the board and right-click it with some food to set it down, then right-click with your knife to slice it. A Cabbage becomes Cabbage Leaves and raw beef becomes Minced Beef.",
+        "",
+        "Knives also cut grass. Now and then you get Straw, which makes rope and canvas."
+      ],
+      "icon": "farmersdelight:flint_knife",
+      "tasks": [
+        {"type": "item", "item": "farmersdelight:cutting_board", "count": 1},
+        {"type": "item", "item": "farmersdelight:straw", "count": 4, "title": "Cut grass with a knife for Straw"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["wild_harvest"],
+      "x": 2, "y": 0
+    },
+    {
+      "key": "farmers_kitchen",
+      "title": "A Real Kitchen",
+      "subtitle": "A Cooking Pot on a Stove - the heart of the farmhouse",
+      "description": [
+        "The Cooking Pot makes soups, stews and hearty meals. It needs heat from below.",
+        "",
+        "A Stove (iron, bricks and a campfire) is the best heat, but a plain campfire works too.",
+        "",
+        "Open the pot and add up to 6 ingredients, plus a bowl if the meal is served in one. Try Vegetable Soup: a carrot, a potato, a beetroot and a Cabbage Leaf."
+      ],
+      "icon": "farmersdelight:cooking_pot",
+      "tasks": [
+        {"type": "observe", "block": "farmersdelight:stove", "title": "Place a Stove"},
+        {"type": "observe", "block": "farmersdelight:cooking_pot", "title": "Put a Cooking Pot on top"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["knife_and_board"],
+      "x": 4, "y": 0
+    },
+    {
+      "key": "family_feast",
+      "title": "Feast for the Family",
+      "subtitle": "One big meal, plates for everyone",
+      "description": [
+        "A Roast Chicken is a feast you set on the table. Craft it from cooked chicken, 2 baked potatoes, 2 carrots, an onion, an egg, bread and a bowl.",
+        "",
+        "Place it, then right-click it with a bowl to serve a Plate of Roast Chicken. One feast serves several plates, so call everyone to dinner!"
+      ],
+      "icon": "farmersdelight:roast_chicken_block",
+      "tasks": [
+        {"type": "observe", "block": "farmersdelight:roast_chicken_block", "title": "Place a Roast Chicken"},
+        {"type": "item", "item": "farmersdelight:roast_chicken", "count": 1, "title": "Serve a plate"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["farmers_kitchen"],
+      "x": 6, "y": 0
+    },
+    {
+      "key": "varied_diet",
+      "title": "Twenty Different Foods",
+      "subtitle": "Variety is the spice of life",
+      "description": [
+        "Eating lots of different foods makes you stronger. A higher Food Diversity gives you extra hearts and buffs like Strength and Speed.",
+        "",
+        "Craft a Food Book (a Book and a Potato) to see the foods you ate lately and your current Food Diversity.",
+        "Eating the same meal again and again does not help, so mix it up! Your diversity resets if you die.",
+        "",
+        "Tip: a Lunchbag (made from Paper) holds snacks and feeds you the one that helps your diversity most.",
+        "",
+        "Tick the box once you have eaten 20 different foods."
+      ],
+      "tasks": [
+        {"type": "item", "item": "solonion:food_book", "count": 1},
+        {"type": "checkmark", "title": "I ate 20 different foods"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["family_feast"],
+      "x": 8, "y": 0
+    },
+    {
+      "key": "automated_kitchen",
+      "title": "Automated Kitchen",
+      "subtitle": "Slice and Dice puts Create machines to work in the kitchen",
+      "description": [
+        "Build a Slicer from a Cogwheel, an Andesite Casing and a Turntable, then right-click it with a knife to give it a blade.",
+        "",
+        "Set it above a Depot or a belt and give it rotation. It does Cutting Board recipes for you and slowly wears down the knife. If it says it is turning the wrong way, reverse the rotation.",
+        "",
+        "For hot meals, put a Mechanical Mixer over a Basin with a Blaze Burner under it. Keep the burner fed with fuel, put the ingredients and the bowls in the Basin, and the Mixer cooks Cooking Pot recipes.",
+        "",
+        "Hold W over any of these blocks to watch its Ponder scene. Link it all with belts and the kitchen runs itself!"
+      ],
+      "icon": "sliceanddice:slicer",
+      "tasks": [
+        {"type": "observe", "block": "sliceanddice:slicer", "title": "Place a Slicer"},
+        {"type": "observe", "block": "create:mechanical_mixer", "title": "Place a Mechanical Mixer"},
+        {"type": "item", "item": "farmersdelight:vegetable_soup", "count": 16, "title": "Cook 16 Vegetable Soup"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 512}],
+      "deps": ["varied_diet", "farm_controller"],
+      "final": true,
+      "x": 10.5, "y": 0
+    },
+    {
+      "key": "orchard",
+      "title": "Fruit Hunter",
+      "subtitle": "Wild fruit trees hide in faraway biomes",
+      "description": [
+        "Bountiful Fares adds wild fruit trees. Orange trees grow in jungles, Lemon trees along rivers, and Plum trees in meadows and flower forests.",
+        "",
+        "Collect one of each fruit. Take some saplings home too and plant your own orchard!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "bountifulfares:orange", "count": 1},
+        {"type": "item", "item": "bountifulfares:lemon", "count": 1},
+        {"type": "item", "item": "bountifulfares:plum", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["wild_harvest"],
+      "x": 0, "y": -2.5
+    },
+    {
+      "key": "seeds_with_stats",
+      "title": "Seeds with Stats",
+      "subtitle": "Productive Farming gives every crop its own traits",
+      "description": [
+        "Village farms now grow all kinds of new crops. Look for Broccoli in plains, savanna, taiga or snowy villages and harvest it for seeds.",
+        "",
+        "Hold Shift over the seeds to see their traits: Growth speed, Yield, Resistance and Mutability.",
+        "",
+        "Right-click a ripe crop to harvest it and replant it in one go."
+      ],
+      "icon": "productivefarming:broccoli",
+      "tasks": [
+        {"type": "item", "item": "productivefarming:broccoli_seeds", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["wild_harvest"],
+      "x": 2.5, "y": -2.5
+    },
+    {
+      "key": "prize_crops",
+      "title": "Prize-Winning Crops",
+      "subtitle": "Breed better plants, one harvest at a time",
+      "description": [
+        "Each time a crop finishes growing, it has a small chance to improve one of its traits. Its seeds keep those traits.",
+        "",
+        "Plant lots of the same crop, check the seeds after each harvest and replant the best ones. Over time your crops grow faster and give more.",
+        "",
+        "Bees living in a hive can cross-breed crops planted close to it into brand new kinds. Look up Crop Mutation in the recipe viewer.",
+        "",
+        "A Seeds Bag (9 seeds) plants a 3x3 patch in one click, but the bag does not keep traits - plant your best seeds by hand."
+      ],
+      "tasks": [
+        {"type": "item", "item": "productivefarming:broccoli_seeds_bag", "count": 1, "title": "Make a Broccoli Seeds Bag"},
+        {"type": "checkmark", "title": "One of my crops gained a better trait"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["seeds_with_stats"],
+      "x": 5, "y": -2.5
+    },
+    {
+      "key": "farm_controller",
+      "title": "Walled Farm",
+      "subtitle": "A Farm Controller harvests your crops for you",
+      "description": [
+        "Craft a Farm Controller: Stone Bricks around a Daylight Detector, a Composter and a Comparator.",
+        "",
+        "Build a wall of Stone Bricks, Bricks, glass or Hoppers around your field and add the controller. The smallest farm is 3x3 and the corners can be left open. Hold W over the controller for its Ponder scene.",
+        "",
+        "Right-click the controller to check it: it says the farm is assembled, or what is wrong. Crops inside are harvested into the controller automatically and still get chances to improve their traits."
+      ],
+      "icon": "productivefarming:farm_controller",
+      "tasks": [
+        {"type": "observe", "block": "productivefarming:farm_controller", "title": "Place a Farm Controller"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 128}],
+      "deps": ["prize_crops"],
+      "x": 7.5, "y": -2.5
+    },
+    {
+      "key": "hot_cocoa",
+      "title": "Hot Cocoa Break",
+      "subtitle": "A warm drink after a snowy day",
+      "description": [
+        "Craft a Kettle (copper, a bucket, leather and sticks) and set it on a Stove or campfire - it needs heat from below.",
+        "",
+        "Fill it with a Milk Bucket, add cocoa beans and sugar, and it brews Hot Cocoa. Scoop it out with Glass Bottles.",
+        "",
+        "Hot Cocoa clears one bad effect. A Cooking Pot can make it too."
+      ],
+      "icon": "farmersdelight:hot_cocoa",
+      "tasks": [
+        {"type": "observe", "block": "farmersrespite:kettle", "title": "Place a Kettle"},
+        {"type": "item", "item": "farmersdelight:hot_cocoa", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "deps": ["farmers_kitchen"],
+      "x": 4, "y": 2.5
+    },
+    {
+      "key": "cheese_please",
+      "title": "Say Cheese!",
+      "subtitle": "A Keg turns milk into a wheel of cheese",
+      "description": [
+        "Craft a Keg (iron, planks and a honeycomb). Open it and add a Milk Bucket, a brown mushroom, pumpkin seeds and sugar.",
+        "",
+        "Cheese needs a Warm Keg. Place a campfire or another heat source within 2 blocks of it (in snowy places use two) - the Keg screen shows the temperature.",
+        "",
+        "When it is done, use a Honeycomb on the Keg to pour an Unripe Flaxen Cheese Wheel. Place it and wait for it to ripen.",
+        "Cut the ripe wheel with a knife to get cheese wedges."
+      ],
+      "icon": "brewinandchewin:flaxen_cheese_wheel",
+      "tasks": [
+        {"type": "observe", "block": "brewinandchewin:keg", "title": "Place a Keg"},
+        {"type": "observe", "block": "brewinandchewin:flaxen_cheese_wheel", "title": "Ripen a Flaxen Cheese Wheel"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["family_feast"],
+      "x": 6, "y": 2.5
+    },
+    {
+      "key": "dream_kitchen",
+      "title": "Dream Kitchen",
+      "subtitle": "A Cooking Table that knows every recipe you can make",
+      "description": [
+        "Smelt a Book to get Cooking for Blockheads I. Add 2 Crafting Tables and 2 Diamonds to make book II, which goes into the Cooking Table.",
+        "",
+        "Place the Fridge and the Oven right next to the Cooking Table. Kitchen Counters can join more blocks to your kitchen.",
+        "",
+        "The Cooking Table then shows every meal you can make from the food in your kitchen - a great help for eating 20 different foods!",
+        "You can dye the Fridge and Oven any color you like."
+      ],
+      "tasks": [
+        {"type": "item", "item": "cookingforblockheads:cooking_table", "count": 1},
+        {"type": "item", "item": "cookingforblockheads:white_fridge", "count": 1},
+        {"type": "item", "item": "cookingforblockheads:white_oven", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["family_feast"],
+      "x": 8, "y": 2.5
+    },
+    {
+      "key": "gone_fishing",
+      "title": "Gone Fishing",
+      "subtitle": "Every catch goes in your Fishing Journal",
+      "description": [
+        "Every new fish you catch is written in your Fishing Journal. Lost it? Craft a new one from a Book and any fish.",
+        "",
+        "Craft Bait from rotten flesh, bone meal, seeds and a plant or mushroom. To load it, open your inventory, pick up the Bait and right-click it onto your rod. Bait makes fish bite faster.",
+        "",
+        "An Angling Table (string, copper and planks) lets you upgrade your rod with new lines, hooks and bobbers."
+      ],
+      "tasks": [
+        {"type": "item", "item": "tide:fishing_journal", "count": 1},
+        {"type": "item", "item": "tide:bait", "count": 4},
+        {"type": "observe", "block": "tide:angling_table", "title": "Place an Angling Table"}
+      ],
+      "rewards": [{"type": "coins", "spurs": 16}],
+      "x": 0, "y": 4
+    },
+    {
+      "key": "journal_pages",
+      "title": "Fishing Journal Pages",
+      "subtitle": "Rivers, oceans and caves all hide different fish",
+      "description": [
+        "Different waters hide different fish, and each new kind fills a page in your Fishing Journal.",
+        "",
+        "Catch a Guppy in a lake or river in a warm place like a savanna, jungle or desert, a Tuna in an ocean that is not too warm, and a Cave Eel in underground water between y=40 and y=-45.",
+        "",
+        "Some fish only bite in certain seasons, biomes or times of day. The Journal tells you where each one lives.",
+        "Cook your catch - fish dishes help with your 20 different foods too!"
+      ],
+      "tasks": [
+        {"type": "item", "item": "tide:guppy", "count": 1},
+        {"type": "item", "item": "tide:tuna", "count": 1},
+        {"type": "item", "item": "tide:cave_eel", "count": 1}
+      ],
+      "rewards": [{"type": "coins", "spurs": 64}],
+      "deps": ["gone_fishing"],
+      "x": 2, "y": 4
+    }
+  ]
+}

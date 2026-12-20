@@ -74,7 +74,7 @@ These settings only affect new worlds, so check them before the family's world i
 | Aeronautics Discovery | Planes and balloons don't explode. Pillager pilots still shoot fireworks |
 | Village Bounties | Bounties pay coins: easy 1–2 bevels, medium 1–3 sprockets, hard about 3–5 sprockets, elite 2–4 cogs |
 | Embers | Adds no ore of its own here. Lead comes from TFMG and Create Nuclear, silver from Chemica's deepslate silver ore |
-| Distant Horizons | The server generates far terrain for everyone, out to 4,096 blocks. Update prompts are off so everyone stays on the pack's version |
+| Distant Horizons | The server generates far terrain for everyone, out to 4,096 blocks. Update prompts are off so everyone stays on the pack's version. It leaves Minecraft's own graphics settings alone, so clouds stay on for The Weather Update's storms |
 | Backups | Simple Backups saves every 2 hours while someone is online and keeps up to 10 (at most 25 GB per world) |
 | BlueMap | Web map at `http://<server address>:8100` on your home network. Don't forward that port on the router |
 | Claims and teams | Open Parties and Claims uses FTB Teams, so quest teams and claim parties are the same. Make one FTB team for the family |
@@ -92,6 +92,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 
 - **"Mod mismatch" or missing mods when joining:** close the game and launch it again so the pack updates.
 - **Low FPS:** lower the Distant Horizons render distance in its settings (the button on the video settings screen).
+- **No storm clouds:** Options → Video Settings → Clouds → Fancy. Versions before 0.1.5 switched clouds off.
 - **Game runs out of memory:** raise the instance's memory to 10 GB.
 
 ## Mods
@@ -115,7 +116,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 | BlueMap | `bluemap-5.7-neoforge.jar` | [Modrinth](https://modrinth.com/mod/swbUV1cr) | Server only |
 | Brewin' And Chewin' | `BrewinAndChewin-neoforge-4.5.0+1.21.1.jar` | [Modrinth](https://modrinth.com/mod/hIu9KJTT) | Both |
 | Caelus API | `caelus-neoforge-7.0.1+1.21.1.jar` | [Modrinth](https://modrinth.com/mod/40FYwb4z) | Both |
-| Carry On | `carryon-neoforge-1.21.1-2.2.6.13.jar` | [Modrinth](https://modrinth.com/mod/joEfVgkn) | Both |
+| Carry On | `carryon-neoforge-1.21.1-2.2.5.8.jar` | [Modrinth](https://modrinth.com/mod/joEfVgkn) | Both |
 | Carry On + Create Aeronautics Compat | `CarryOnAeroCompat-1.21.1-1.1.1.jar` | [Modrinth](https://modrinth.com/mod/MpnDZ1Lx) | Both |
 | CC: Numismatics | `ccnumismatics-1.0.0.jar` | [CurseForge](https://www.curseforge.com/projects/1604388) | Both |
 | CC: Tweaked | `cc-tweaked-1.21.1-forge-1.122.0.jar` | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | Both |

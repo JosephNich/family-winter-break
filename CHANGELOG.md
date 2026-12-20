@@ -2,7 +2,11 @@
 
 Every change to the pack is listed here, newest first.
 
-## Unreleased
+## v0.1.5 (2026-12-19): crash fix and storm clouds
+
+### Fixes
+- **Server crash on right-click:** the playtest server crashed the first time a player right-clicked a block. Carry On + Create Aeronautics Compat 1.1.1 patches a distance check inside Carry On, and Carry On 2.2.6 took that check out (it now includes the add-on's fix itself). Carry On is now pinned to 2.2.5, the newest version the add-on works with. The add-on stays, because it also stops Carry On from picking up airship parts such as propellers, winches and sails. Unpin Carry On once the add-on is updated.
+- **Storm clouds:** Distant Horizons no longer changes Minecraft's graphics settings (`overrideVanillaGraphicsSettings = false` in `config/DistantHorizons.toml`). It used to switch clouds off when it started, which hid The Weather Update's storms. The Weather Update now draws the cloud layer out to the Distant Horizons view distance. **If you launched the pack before this update, turn Clouds back on once:** Options → Video Settings → Clouds → Fancy.
 
 ### Server notes
 - The README's server steps now set `allow-flight=true` in `server.properties`, so Minecraft's anti-flying check can't kick players during modded movement. This changes no pack files.

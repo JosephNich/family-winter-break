@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "d02e7a2af1b6f78e7dcd2cd9b0d487c8a53504f3e9540ce3b2e39c45dd1cc2ae"
+hash = "b77ba78c8debd4d65b60c7b7385e1baba5ef8e488015b64308144eb35e92bb7b"
 
 [[files]]
 file = "config/aeronauticsdiscovery-common.toml"
@@ -188,7 +188,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+hash = "cb716be22ee98d1708e53b5c043c6042fec44660a3d7974304121138f1a7b841"
 metafile = true
 
 [[files]]

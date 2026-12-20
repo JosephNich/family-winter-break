@@ -440,6 +440,7 @@
         "Recipe: Copper Sheets, a Portable Fluid Interface, Iron Sheets, a Fluid Tank and a Chute.",
         "Fuel: Turpentine. Crush Spruce Logs into Pine Resin with Crushing Wheels, then mix the resin with water in a Mechanical Mixer. Refinery fuels like Kerosene and Diesel work too.",
         "Pipe fuel in, then power it with redstone. 8 or 27 Thrusters join into one giant 2x2 or 3x3 thruster (feed those from the back).",
+        "Thin air doesn't weaken Thrusters, so they keep pushing high above the mountains, where balloons and propellers fade.",
         "Rather burn coal? The Solid Fuel Thruster burns coal, charcoal or wood, one item at a time. Redstone only lights it: it runs at full power until that item is gone (over 3 minutes for one Coal), even with the signal off.",
         "Careful: a running thruster's exhaust sets anyone behind it on fire and can kill up close. Keep the crew and pets out of its path, and don't aim it across a deck or walkway."
       ],

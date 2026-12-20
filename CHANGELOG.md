@@ -2,6 +2,11 @@
 
 Every change to the pack is listed here, newest first.
 
+## v0.1.4 (2026-12-19): thruster tip
+
+### Quest book
+- **Jet Power** (Off the Ground) now says that thin air doesn't weaken Thrusters, so they keep pushing high above the mountains, where balloons and propellers fade. A check of the mods' code confirmed that Create Propulsion thrusters, rocket engines and Levitite don't depend on air pressure, while balloons, propellers, sails and fans lose lift and thrust in step with it.
+
 ## v0.1.3 (2026-12-19): taller mountains
 
 ### Terrain

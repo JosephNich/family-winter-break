@@ -82,7 +82,7 @@ hash = "9e9018497da6ebc773deb2d8b65643da0da6a37f9abaee5c7a990228104fa4a3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "83d297f0ccb6d260965a2cd7e74cb7255663eb1cfe631558e877e9e5d92f5a9d"
+hash = "6723ba65841113132cca4beca63816ff3f7034d7b7c0833e8bc27e292875607b"
 
 [[files]]
 file = "config/minecolonies-server.toml"

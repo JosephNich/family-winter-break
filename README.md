@@ -51,7 +51,7 @@ The server installs from the same pack URL, skipping the mods that only run on a
 
 4. Set the memory in `user_jvm_args.txt` to `-Xmx12G` (10–12 GB).
 5. Run `run.sh` once. Read [Minecraft's EULA](https://aka.ms/MinecraftEULA), and if you agree, set `eula=true` in `eula.txt`.
-6. In `server.properties`, set `allow-flight=true`. Minecraft kicks players it thinks are flying, and it doesn't always understand modded movement. This turns that check off, which is normal for modded servers and safe for a family one. Also set `level-seed=1528712900291385439`, the seed tested with this pack.
+6. In `server.properties`, set `allow-flight=true`. Minecraft kicks players it thinks are flying, and it doesn't always understand modded movement. This turns that check off, which is normal for modded servers and safe for a family one. Also set `level-seed=1528712900291385439`, the seed tested with this pack. Also set `max-tick-time=180000` (3 minutes instead of the default 1), so one very long pause doesn't make Minecraft shut the server down.
 7. Run `run.sh` again to generate the world.
 
 ### Before the real world is created
@@ -73,7 +73,6 @@ These settings only affect new worlds, so check them before the family's world i
 | Sleeping | Getting into bed only rests. Click **Sleep** (or press Enter) to count toward skipping the night, which then skips at once |
 | Snowy Spirit | Winter Time follows the real calendar (Dec 20 to Jan 30) |
 | MineColonies | Colony raids are off. Raider camps still appear in the world |
-| Aeronautics Discovery | Planes and balloons don't explode. Pillager pilots still shoot fireworks |
 | Village Bounties | Bounties pay coins: easy 1–2 bevels, medium 1–3 sprockets, hard about 3–5 sprockets, elite 2–4 cogs |
 | Embers | Adds no ore of its own here. Lead comes from TFMG and Create Nuclear, silver from Chemica's deepslate silver ore |
 | Distant Horizons | The server generates far terrain out to each player's Distant Horizons render distance: 4,096 blocks by default, with fog thickening from about 2 km, and up to 8,192 for anyone who raises theirs to 512. Update prompts are off so everyone stays on the pack's version. It leaves Minecraft's own graphics settings alone, so clouds stay on for The Weather Update's storms. Its far-away clouds and beacon beams are off, because on Macs they made it switch off all far terrain |
@@ -103,7 +102,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 ## Mods
 
 <!-- MODLIST:START -->
-136 files, including the libraries other mods need.
+135 files, including the libraries other mods need.
 
 | Mod | File | From | Installs on |
 | --- | --- | --- | --- |
@@ -137,7 +136,6 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 | Cooking for Blockheads | `cookingforblockheads-neoforge-1.21.1-21.1.26.jar` | [Modrinth](https://modrinth.com/mod/vJnhuDde) | Both |
 | Create | `create-1.21.1-6.0.10.jar` (pinned) | [Modrinth](https://modrinth.com/mod/LNytGWDc) | Both |
 | Create Aeronautics | `create-aeronautics-bundled-1.21.1-1.3.3.jar` | [Modrinth](https://modrinth.com/mod/oWaK0Q19) | Both |
-| Create Aeronautics Discovery | `aeronauticsdiscovery-2.4.0.jar` | [Modrinth](https://modrinth.com/mod/MtpVp9HL) | Both |
 | Create Aeronautics: Transmission & Linkage | `create_aeronautics_transmission_linkage-0.2.9.jar` | [Modrinth](https://modrinth.com/mod/Y1dq5ioE) | Both |
 | Create Cosmonautics | `cosmonautics-26.12.310.jar` | [Modrinth](https://modrinth.com/mod/micg1iTH) | Both |
 | Create Creative Survival Recipes | `create_creative-1.0.1-neoforge-1.21.1.jar` | [CurseForge](https://www.curseforge.com/projects/1654869) | Both |

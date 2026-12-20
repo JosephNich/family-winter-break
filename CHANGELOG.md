@@ -2,6 +2,15 @@
 
 Every change to the pack is listed here, newest first.
 
+## v0.2.1 (2026-12-19): Aeronautics Discovery removed
+
+### Removed
+- **Create Aeronautics Discovery** and its config file. It froze the server: when one of its wrecks or balloons generated, it loaded the chunks around it on the server's main thread to turn it into a ship, and the server waited for them to finish generating. On the taller terrain that took over a minute, and Minecraft's watchdog shut the server down. Its wrecks, loot balloons, pillager airships and sky trader are gone. Create Aeronautics itself is unchanged.
+
+### Server
+- The playtest world was started over on the same seed and spawn, so none of the removed mod's wrecks are left behind. Nobody had played on it yet. The old copy is kept as `playtest-0.2.0-2026-12-19`.
+- `server.properties` now has `max-tick-time=180000`: Minecraft waits 3 minutes instead of 1 before shutting down a server that seems stuck.
+
 ## v0.2.0 (2026-12-19): grand terrain and a new world
 
 ### Terrain

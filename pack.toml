@@ -1,12 +1,12 @@
 name = "Family Winter Break"
 author = "JosephNich"
-version = "0.2.0"
+version = "0.2.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "23f9a7fb6850a338f28dc964fdacc69e1e23d0550d73ede300b9893e4e62e98c"
+hash = "db8a6a996d3848917bf0edf95299677a31aac6854a79d062c32f0650fb272b5e"
 
 [versions]
 minecraft = "1.21.1"

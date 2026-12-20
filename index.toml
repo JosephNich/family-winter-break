@@ -5,10 +5,6 @@ file = "config/DistantHorizons.toml"
 hash = "0a28035d28bdd9f05debbd082cbd5f84876ce462d3cda130989031a600167742"
 
 [[files]]
-file = "config/aeronauticsdiscovery-common.toml"
-hash = "339cedd70c9598e5c481cc987c248315fd7bf0b425089466f9f0ef7ca20f6e2e"
-
-[[files]]
 file = "config/bluemap/core.conf"
 hash = "ce5782360cef7776be154d922f6bcaac910254a982ea078c0f51d600cbf677d4"
 
@@ -279,11 +275,6 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics-discovery.pw.toml"
-hash = "7d10a39d03de5417459cca571c8d6232ac29f5d07523335751b291ba7c00f534"
 metafile = true
 
 [[files]]

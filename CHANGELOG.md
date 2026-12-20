@@ -2,6 +2,11 @@
 
 Every change to the pack is listed here, newest first.
 
+## Unreleased
+
+### Server notes
+- The README's server steps now set `allow-flight=true` in `server.properties`, so Minecraft's anti-flying check can't kick players during modded movement. This changes no pack files.
+
 ## v0.1.4 (2026-12-19): thruster tip
 
 ### Quest book

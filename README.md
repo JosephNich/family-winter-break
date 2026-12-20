@@ -49,7 +49,9 @@ The server installs from the same pack URL, skipping the mods that only run on a
    ```
 
 4. Set the memory in `user_jvm_args.txt` to `-Xmx12G` (10–12 GB).
-5. Run `run.sh` once. Read [Minecraft's EULA](https://aka.ms/MinecraftEULA), and if you agree, set `eula=true` in `eula.txt`. Run it again to generate the world.
+5. Run `run.sh` once. Read [Minecraft's EULA](https://aka.ms/MinecraftEULA), and if you agree, set `eula=true` in `eula.txt`.
+6. In `server.properties`, set `allow-flight=true`. Minecraft kicks players it thinks are flying, and it doesn't always understand modded movement. This turns that check off, which is normal for modded servers and safe for a family one.
+7. Run `run.sh` again to generate the world.
 
 ### Before the real world is created
 

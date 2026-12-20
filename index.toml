@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "36fe7378645ab4ebcd643b95522e6e3688a456905fb3c07a58cfaa5704512905"
+hash = "0a28035d28bdd9f05debbd082cbd5f84876ce462d3cda130989031a600167742"
 
 [[files]]
 file = "config/aeronauticsdiscovery-common.toml"
@@ -11,6 +11,22 @@ hash = "339cedd70c9598e5c481cc987c248315fd7bf0b425089466f9f0ef7ca20f6e2e"
 [[files]]
 file = "config/bluemap/core.conf"
 hash = "ce5782360cef7776be154d922f6bcaac910254a982ea078c0f51d600cbf677d4"
+
+[[files]]
+file = "config/bluemap/packs/fwb-overworld-height/data/minecraft/dimension_type/overworld.json"
+hash = "61bca477762d9d5935b90cf0faf64fde6c94a8b4f4a406a2df03809ed82bdddc"
+
+[[files]]
+file = "config/bluemap/packs/fwb-overworld-height/data/rocketnautics/dimension_type/deep_space.json"
+hash = "6403914b3cfd4a49f89703f5c10fdd7165a912ec97874a617211d8c9c0333939"
+
+[[files]]
+file = "config/bluemap/packs/fwb-overworld-height/data/rocketnautics/dimension_type/moon.json"
+hash = "6e4ae2644768d1b17929eaaf47f78ca913d5e9e3e53cce02fa6000bddf6f26ad"
+
+[[files]]
+file = "config/bluemap/packs/fwb-overworld-height/pack.mcmeta"
+hash = "d4330f44f15e44ec1383959257f2363d1f9a8d197d5b61beeac975bb44baa1db"
 
 [[files]]
 file = "config/computercraft-server.toml"
@@ -109,8 +125,12 @@ file = "config/snowyspirit-common.toml"
 hash = "c7dcb014594b80b1c6b1f6e39ed7024ead261f39b6b19c76681f4f50a8217b3d"
 
 [[files]]
+file = "config/spark/config.json"
+hash = "808735d966e11fe08ccae1cf008c2e1a121b9fcfbf6a48150c5975cd27efa0cf"
+
+[[files]]
 file = "config/tectonic.json"
-hash = "70433fdf1ecd5c9cbad7298fe4d0dac0bb05c18d84bcdb85b61472d097b58bcf"
+hash = "f62f7d54545999e7d1fd0b8f73ec587212bb5c284163439579243cfe5c689d5d"
 
 [[files]]
 file = "config/village_bounties-common.toml"
@@ -795,3 +815,23 @@ metafile = true
 file = "mods/xaeros-world-map.pw.toml"
 hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
 metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-airship-atmosphere/data/fwb/dimension_physics/overworld.json"
+hash = "45a3808d19f5f1d3c1db44930e3373db08c89536ef064946b691338657d378a3"
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-airship-atmosphere/pack.mcmeta"
+hash = "756f66d1a08c567929f44d55095c8d7138457b9b50e86aaf3599d32d8c5926e9"
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-space-height-1088/data/rocketnautics/dimension_type/deep_space.json"
+hash = "7f4e28a374545200aec44958f761fef496340ccc09fac55ea6cd8e98fda4ff0e"
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-space-height-1088/data/rocketnautics/dimension_type/moon.json"
+hash = "5aea75edfb0781a909beba8a2e4927ac234f20350be08d4a376014f33ab8d9ef"
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-space-height-1088/pack.mcmeta"
+hash = "019072ecf6ddb4a02f1ccc53b1b40cf176f4387fdfd274e2545990bed5dc0f2e"

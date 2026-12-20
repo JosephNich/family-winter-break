@@ -2,6 +2,29 @@
 
 Every change to the pack is listed here, newest first.
 
+## v0.2.0 (2026-12-19): grand terrain and a new world
+
+### Terrain
+- Tectonic now uses taller settings in `config/tectonic.json`: height limit y1024 (was y640), vertical scale 3.25 (was 1.5), wider continents, gentler erosion, and islands off. On test worlds, mountain ranges topped out around y540–600 (they were about y340), half the ground in mountain areas sat above about y350 (it was about y200), and slopes were gentler.
+- **Existing worlds change too.** Tectonic's height and terrain settings apply to any world opened with this version: the world grows taller, and chunks generated from then on use the new terrain. Start a new world rather than opening one made before 0.2.0, single-player worlds included.
+- The server starts a new world on seed `1528712900291385439`, with the spawn moved to a mainland plateau at 3128, 339, 1160. The 0.1.x world is kept as a backup and won't be opened again.
+
+### Fixes
+- **Rockets crashed the server on reaching space, in 0.1.x worlds too.** Cosmonautics copies a ship's chunk sections into space by their index, but space and the Moon were only 384 blocks tall, so a ship coming from the taller Overworld didn't fit. The server crashed, and crashed again on every restart. A datapack, `moonlight-global-datapacks/fwb-space-height-1088`, makes both 1088 blocks tall like the Overworld. In tests, a 100-block ship went to deep space, to the Moon and back with no errors, and a world stuck crashing started cleanly once the pack was added.
+- **Spark's background profiler is off** (`config/spark/config.json`). It crashes Java on Apple-silicon Macs (a known async-profiler bug). `/spark profiler` still works when you ask for it.
+
+### Airships
+- A datapack, `moonlight-global-datapacks/fwb-airship-atmosphere`, makes the air thin more slowly with height. A balloon needs about the same lift to clear the new y600 peaks as it did for the old y340 ones. Wings and fins get a little more force at every height above sea level.
+
+### Far view
+- Distant Horizons: the server now generates far terrain out to 512 chunks for anyone who asks (it was 256); the default player distance stays 256. Fog starts later (`farFogStart` 0.5, `farFogDensity` 2.0), so the view is clear to about 2 km by default and about 4 km at 512. Because this file changed, your in-game Distant Horizons settings reset once.
+
+### Web map
+- BlueMap reads the real world height from `config/bluemap/packs/fwb-overworld-height`. Before, it hid deep ocean floors on the taller world.
+
+### Dropped from the plan
+- Turning off Lithium's raycast code wouldn't fix Pantographs & Wires' easier clicking after all: Sable, the physics engine behind Aeronautics, replaces the same code with higher priority, and its version is what lets players click blocks on ships.
+
 ## v0.1.6 (2026-12-19): far terrain stays on for Macs
 
 ### Fixes

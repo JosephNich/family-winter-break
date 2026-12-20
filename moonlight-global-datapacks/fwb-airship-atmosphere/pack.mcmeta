@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Family Winter Break: Overworld air thins more slowly (k=0.002, world top y1024) so airships can clear the taller mountains"
+  }
+}

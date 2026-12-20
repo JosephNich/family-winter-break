@@ -30,6 +30,7 @@ You do this once per computer. After that, every launch updates the pack by itse
 - **Quest book:** click **Quests** at the top left of your inventory screen. You can also set a key for **Open Quests** in Controls. Every quest is optional and pays coins.
 - **Family team:** one person clicks **My Team** at the top left of the inventory, makes a party and invites everyone. The party shares quest progress, and its members can use each other's claimed land.
 - **Sleeping:** getting into a bed only rests. Click **Sleep** (or press Enter) to count. When three of five players are sleeping, the night skips.
+- **Tall mountains:** drill for oil in valleys or on the coast. From a mountaintop, a pumpjack needs hundreds of pipes to reach the oil, and the Oil Hammer's distance hint only works below about y160. Create rope pulleys stop at 384 blocks.
 
 ## Set up the server (pack owner)
 
@@ -50,15 +51,16 @@ The server installs from the same pack URL, skipping the mods that only run on a
 
 4. Set the memory in `user_jvm_args.txt` to `-Xmx12G` (10–12 GB).
 5. Run `run.sh` once. Read [Minecraft's EULA](https://aka.ms/MinecraftEULA), and if you agree, set `eula=true` in `eula.txt`.
-6. In `server.properties`, set `allow-flight=true`. Minecraft kicks players it thinks are flying, and it doesn't always understand modded movement. This turns that check off, which is normal for modded servers and safe for a family one.
+6. In `server.properties`, set `allow-flight=true`. Minecraft kicks players it thinks are flying, and it doesn't always understand modded movement. This turns that check off, which is normal for modded servers and safe for a family one. Also set `level-seed=1528712900291385439`, the seed tested with this pack.
 7. Run `run.sh` again to generate the world.
 
 ### Before the real world is created
 
 These settings only affect new worlds, so check them before the family's world is made.
 
-- **Terrain:** `config/tectonic.json` sets the taller, bigger terrain (height limit y640). Mountains get an extra boost, so the tallest peaks reach about y340 while lowlands stay at normal height. Try it in a throwaway world first. To change it later, delete the world and start a new one. After replacing a test world, run `bluemap maps` in the server console, then `bluemap purge <map>` for each map, so the web map doesn't show the old world.
-- **Pre-generate the map:** after the first start, run `/chunky radius 3000` then `/chunky start` in the Overworld. Then go to the Nether and run `/chunky radius 1000` and `/chunky start`. On the test Mac, the Overworld generated at about 16 chunks a second over mountains and 60 over ocean, so radius 3000 takes roughly 40 minutes to 2½ hours, and the Nether about 5 minutes. A slower PC takes longer, so start it in the evening. Seasons don't move while nobody is online, so the world is still in early spring when everyone joins. If Chunky says a task was already started, for example after you replace a test world, run `/chunky confirm` to start a new one.
+- **Terrain:** `config/tectonic.json` sets tall terrain: height limit y1024, mountain ranges up to about y540–600 with gentle slopes, and no islands. Unlike most settings, this one also changes existing worlds: an older world grows taller, and new chunks use the new terrain. So never change it on a world you want to keep; start a new world instead. After replacing a world, run `bluemap maps` in the server console, then `bluemap purge <map>` for each map, so the web map doesn't show the old world.
+- **Spawn:** with seed `1528712900291385439`, the game's own spawn is on a mostly-water coast. After the first start, run `/setworldspawn 3128 339 1160` and `/gamerule spawnRadius 0`. That's a plateau on the mainland, with mountains to the south and east, a village nearby and the sea below to the west.
+- **Pre-generate the map:** after setting the spawn, run `/chunky center 3128 1160`, `/chunky radius 1500` and `/chunky start` in the Overworld. On the test Mac the tall terrain generated at about 11–13 chunks a second in the mountains and 25–38 near spawn, so that takes roughly 15–55 minutes. Then go to the Nether and run `/chunky radius 1000` and `/chunky start` (a few minutes). Later, when nobody is playing, run the Overworld again with radius 3000 (about 1–3½ hours), and `/dh pregen start minecraft:overworld 3128 1160 256` for the far view (about 4–6 hours; `/dh pregen status` shows progress). A slower PC takes longer, so start these in the evening. Seasons don't move while nobody is online, so the world is still in early spring when everyone joins. If Chunky says a task was already started, for example after you replace a test world, run `/chunky confirm` to start a new one.
 - **Sleeping:** run `/gamerule playersSleepingPercentage 50`, so three of five players sleeping skips the night.
 - **Backups:** after the first backup, the chat and log show its size. If one backup is bigger than about 2.3 GB, fewer than 10 fit in the 25 GB limit. Then raise `maxDiskSize` in the pack's `config/simplebackups-common.toml` (whole numbers only, like `"60 GB"`) if the disk has room.
 - **First coins:** build a trading post at spawn with Numismatics **creative Vendors** that buy crops, ingots and Create parts. That's how coins first get into the economy.
@@ -74,9 +76,12 @@ These settings only affect new worlds, so check them before the family's world i
 | Aeronautics Discovery | Planes and balloons don't explode. Pillager pilots still shoot fireworks |
 | Village Bounties | Bounties pay coins: easy 1–2 bevels, medium 1–3 sprockets, hard about 3–5 sprockets, elite 2–4 cogs |
 | Embers | Adds no ore of its own here. Lead comes from TFMG and Create Nuclear, silver from Chemica's deepslate silver ore |
-| Distant Horizons | The server generates far terrain for everyone, out to 4,096 blocks. Update prompts are off so everyone stays on the pack's version. It leaves Minecraft's own graphics settings alone, so clouds stay on for The Weather Update's storms. Its far-away clouds and beacon beams are off, because on Macs they made it switch off all far terrain |
+| Distant Horizons | The server generates far terrain out to each player's Distant Horizons render distance: 4,096 blocks by default, with fog thickening from about 2 km, and up to 8,192 for anyone who raises theirs to 512. Update prompts are off so everyone stays on the pack's version. It leaves Minecraft's own graphics settings alone, so clouds stay on for The Weather Update's storms. Its far-away clouds and beacon beams are off, because on Macs they made it switch off all far terrain |
 | Backups | Simple Backups saves every 2 hours while someone is online and keeps up to 10 (at most 25 GB per world) |
-| BlueMap | Web map at `http://<server address>:8100` on your home network. Don't forward that port on the router |
+| BlueMap | Web map at `http://<server address>:8100` on your home network. Don't forward that port on the router. `config/bluemap/packs/fwb-overworld-height` tells it the real world height, so ocean floors show |
+| Rockets | `moonlight-global-datapacks/fwb-space-height-1088` makes space and the Moon as tall as the Overworld. Without it, Cosmonautics crashes the server when a ship reaches space. Never remove it from a world that has used it |
+| Airships | `moonlight-global-datapacks/fwb-airship-atmosphere` makes the air thin more slowly with height, so balloons lift over the tall mountains about as well as they did over the old ones |
+| Spark | Its always-on background profiler is off (`config/spark/config.json`), because it crashes Java on Apple-silicon Macs. `/spark profiler` still works |
 | Claims and teams | Open Parties and Claims uses FTB Teams, so quest teams and claim parties are the same. Make one FTB team for the family |
 
 ## Python on in-game computers

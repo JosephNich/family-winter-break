@@ -30,7 +30,7 @@ You do this once per computer. After that, every launch updates the pack by itse
 - **Quest book:** click **Quests** at the top left of your inventory screen. You can also set a key for **Open Quests** in Controls. Every quest is optional and pays coins.
 - **Family team:** one person clicks **My Team** at the top left of the inventory, makes a party and invites everyone. The party shares quest progress, and its members can use each other's claimed land.
 - **Sleeping:** getting into a bed only rests. Click **Sleep** (or press Enter) to count. When three of five players are sleeping, the night skips.
-- **Tall mountains:** drill for oil in valleys or on the coast. From a mountaintop, a pumpjack needs hundreds of pipes to reach the oil, and the Oil Hammer's distance hint only works below about y160. Create rope pulleys stop at 384 blocks.
+- **Tall mountains:** drill for oil in valleys or on the coast. From a mountaintop, a pumpjack needs hundreds of pipes to reach the oil, and the Oil Hammer's distance hint only works below about y160. Create rope pulleys can reach the full height of the world (the limit went from 384 to 1,088 blocks), so a rope can go from a peak down to the valley floor.
 
 ## Set up the server (pack owner)
 
@@ -53,6 +53,8 @@ The server installs from the same pack URL, skipping the mods that only run on a
 5. Run `run.sh` once. Read [Minecraft's EULA](https://aka.ms/MinecraftEULA), and if you agree, set `eula=true` in `eula.txt`.
 6. In `server.properties`, set `allow-flight=true`. Minecraft kicks players it thinks are flying, and it doesn't always understand modded movement. This turns that check off, which is normal for modded servers and safe for a family one. Also set `level-seed=1528712900291385439`, the seed tested with this pack. Also set `max-tick-time=180000` (3 minutes instead of the default 1), so one very long pause doesn't make Minecraft shut the server down.
 7. Run `run.sh` again to generate the world.
+
+**Updating:** when a new pack version is published, restart the server right away, before anyone starts their game. `run.sh` installs the update before the server starts. A game on the new version can crash when it joins a server still on the old one.
 
 ### Before the real world is created
 
@@ -80,7 +82,10 @@ These settings only affect new worlds, so check them before the family's world i
 | BlueMap | Web map at `http://<server address>:8100` on your home network. Don't forward that port on the router. `config/bluemap/packs/fwb-overworld-height` tells it the real world height, so ocean floors show |
 | Rockets | `moonlight-global-datapacks/fwb-space-height-1088` makes space and the Moon as tall as the Overworld. Without it, Cosmonautics crashes the server when a ship reaches space. Never remove it from a world that has used it |
 | Airships | `moonlight-global-datapacks/fwb-airship-atmosphere` makes the air thin more slowly with height, so balloons lift over the tall mountains about as well as they did over the old ones |
-| Spark | Its always-on background profiler is off (`config/spark/config.json`), because it crashes Java on Apple-silicon Macs. `/spark profiler` still works |
+| Airship physics | Sable works out ship movement in 4 steps per tick instead of 2 (`config/sable-server.toml`), so a falling ship is much less likely to end up inside the ground or fall out of the world |
+| Create | The rope pulley limit is 1,088 blocks instead of 384 (`config/create-server.toml`), the full height of the world |
+| Productive Bees | Growing a tree never adds a Productive Bees nest (`treeGrowNestChance = 0.0`); vanilla bee nests still appear as usual. With the default, one tree could make every later tree of its kind get a nest until the server restarted. `moonlight-global-datapacks/fwb-productivelib-classic-upgrades` keeps ProductiveLib's honeycomb and honey-block upgrade recipes working (ProductiveLib comes inside Productive Farming). Honeycomb blocks weigh 4 times as much on airships, because Productive Bees marks them as extra heavy for Sable |
+| Spark | Its always-on background profiler is off (`config/spark/config.json`), because it crashes Java on Apple-silicon Macs. For a profile, run `/spark profiler start --force-java-sampler`. Without that flag, `/spark profiler start` uses the same profiler and can crash Java the same way |
 | Claims and teams | Open Parties and Claims uses FTB Teams, so quest teams and claim parties are the same. Make one FTB team for the family |
 
 ## Python on in-game computers
@@ -94,7 +99,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 
 ## Troubleshooting
 
-- **"Mod mismatch" or missing mods when joining:** close the game and launch it again so the pack updates.
+- **Can't join ("mod mismatch", missing mods, or a long error about unknown keys):** close the game and launch it again from Prism so the pack updates.
 - **Low FPS:** lower the Distant Horizons render distance in its settings (the button on the video settings screen).
 - **No storm clouds:** Options → Video Settings → Clouds → Fancy. Versions before 0.1.5 switched clouds off.
 - **Game runs out of memory:** raise the instance's memory to 10 GB.
@@ -102,7 +107,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 ## Mods
 
 <!-- MODLIST:START -->
-135 files, including the libraries other mods need.
+136 files, including the libraries other mods need.
 
 | Mod | File | From | Installs on |
 | --- | --- | --- | --- |
@@ -120,7 +125,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 | BlueMap | `bluemap-5.7-neoforge.jar` | [Modrinth](https://modrinth.com/mod/swbUV1cr) | Server only |
 | Brewin' And Chewin' | `BrewinAndChewin-neoforge-4.5.0+1.21.1.jar` | [Modrinth](https://modrinth.com/mod/hIu9KJTT) | Both |
 | Caelus API | `caelus-neoforge-7.0.1+1.21.1.jar` | [Modrinth](https://modrinth.com/mod/40FYwb4z) | Both |
-| Carry On | `carryon-neoforge-1.21.1-2.2.5.8.jar` | [Modrinth](https://modrinth.com/mod/joEfVgkn) | Both |
+| Carry On | `carryon-neoforge-1.21.1-2.2.5.8.jar` (pinned) | [Modrinth](https://modrinth.com/mod/joEfVgkn) | Both |
 | Carry On + Create Aeronautics Compat | `CarryOnAeroCompat-1.21.1-1.1.1.jar` | [Modrinth](https://modrinth.com/mod/MpnDZ1Lx) | Both |
 | CC: Numismatics | `ccnumismatics-1.0.0.jar` | [CurseForge](https://www.curseforge.com/projects/1604388) | Both |
 | CC: Tweaked | `cc-tweaked-1.21.1-forge-1.122.0.jar` | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | Both |
@@ -210,6 +215,7 @@ CC: Tweaked normally blocks home-network addresses. This pack allows only port 8
 | Patchouli | `Patchouli-1.21.1-93-NEOFORGE.jar` | [Modrinth](https://modrinth.com/mod/nU0bVIaL) | Both |
 | PAUCAL | `paucal-0.7.0+neoforge-1.21.1.jar` | [Modrinth](https://modrinth.com/mod/TZo2wHFe) | Both |
 | Polymorph | `polymorph-neoforge-1.2.0+1.21.1.jar` | [Modrinth](https://modrinth.com/mod/tagwiZkJ) | Both |
+| Productive Bees | `productivebees-1.21.1-13.13.0.jar` (pinned) | [Modrinth](https://modrinth.com/mod/jH6iiqkd) | Both |
 | Productive Farming | `productivefarming-1.21.1-0.5.3.jar` | [CurseForge](https://www.curseforge.com/projects/944463) | Both |
 | Sable | `sable-neoforge-1.21.1-2.0.6.jar` | [Modrinth](https://modrinth.com/mod/T9PomCSv) | Both |
 | Searchables | `Searchables-neoforge-1.21.1-1.0.2.jar` | [Modrinth](https://modrinth.com/mod/fuuu3xnx) | Client only |

@@ -29,6 +29,10 @@ file = "config/computercraft-server.toml"
 hash = "c9ffc9dad429755b75e0c53563e0a4cbb93fab392bbd771fb62a4c962f759e2a"
 
 [[files]]
+file = "config/create-server.toml"
+hash = "6c98f71e1d92b27621d92705baddc35265a62d05d039b5e8a175395b580be1b6"
+
+[[files]]
 file = "config/embers-common.toml"
 hash = "b22ec871be967cf852cf61e97d9ff9d1765adf45c315f806ca520c8448d6577b"
 
@@ -103,6 +107,14 @@ hash = "819180b2a2af9537984450aaee698b788d177144eb6f325cead7ff403b215e33"
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
 hash = "75f05c30b098d28d5dcdf92295ecd3de40dd2394971271fb064f39c648edff7a"
+
+[[files]]
+file = "config/productivebees-server.toml"
+hash = "6b07031f7c3fe8b8074091c3107505adeaf6cea70299c814d55e14246c583d34"
+
+[[files]]
+file = "config/sable-server.toml"
+hash = "b71c60aa4a19ba2c6957dbe76913b65772e26a96a8b4d86bc3e6c31fb6df7c82"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -643,6 +655,11 @@ hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
 
 [[files]]
+file = "mods/productivebees.pw.toml"
+hash = "1dfaf3b39ca49483224520bd238c8583aef237afea0ddf227359e1de172e1a96"
+metafile = true
+
+[[files]]
 file = "mods/productivefarming.pw.toml"
 hash = "79eb074acfc6d191f1b0be1e9e2bde9b5f57ae77e9f65d339fd9319684ee9d46"
 metafile = true
@@ -814,6 +831,18 @@ hash = "45a3808d19f5f1d3c1db44930e3373db08c89536ef064946b691338657d378a3"
 [[files]]
 file = "moonlight-global-datapacks/fwb-airship-atmosphere/pack.mcmeta"
 hash = "756f66d1a08c567929f44d55095c8d7138457b9b50e86aaf3599d32d8c5926e9"
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-productivelib-classic-upgrades/data/fwb/recipe/productivelib/upgrade_base_from_honeycomb.json"
+hash = "fccc79fc9fd25eb79fcec5764e8bcca9702ca9b302fd4bac00e70b4877b5bb16"
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-productivelib-classic-upgrades/data/fwb/recipe/productivelib/upgrade_time_2_from_honey_blocks.json"
+hash = "0b883a5ec57aef22e59d5d49e1c0e54683d989935eafbffe421169d53e61c949"
+
+[[files]]
+file = "moonlight-global-datapacks/fwb-productivelib-classic-upgrades/pack.mcmeta"
+hash = "dd033f655088391fd6f75fb358b1e893d07b375d1ef03bd8474e47aeb390132f"
 
 [[files]]
 file = "moonlight-global-datapacks/fwb-space-height-1088/data/rocketnautics/dimension_type/deep_space.json"

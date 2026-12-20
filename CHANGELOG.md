@@ -6,17 +6,19 @@ Every change to the pack is listed here, newest first.
 
 ### Added
 - **Productive Bees** 13.13.0 from Modrinth, pinned.
-  - Installing it switches off two of ProductiveLib's upgrade recipes (ProductiveLib comes inside Productive Farming): Upgrade Base from a honeycomb and Upgrade: Time II from honey blocks. The datapack `moonlight-global-datapacks/fwb-productivelib-classic-upgrades` adds both back, so no existing recipe is lost. Productive Bees' own versions work too.
+  - Installing it switches off two of ProductiveLib's upgrade recipes (ProductiveLib comes inside Productive Farming and Productive Bees): Upgrade Base from a honeycomb and Upgrade: Time II from honey blocks. The datapack `moonlight-global-datapacks/fwb-productivelib-classic-upgrades` adds both back, so no existing recipe is lost. Productive Bees' own versions work too.
   - `config/productivebees-server.toml`: `treeGrowNestChance = 0.0` (was 0.02). With the default, growing one sapling near flowers could give every later tree of that kind a Productive Bees nest until the server restarted. Vanilla bee nests on grown trees are unchanged.
-  - Known and accepted: its machines (centrifuges, bottler and others) duplicate their contents when they're built into an airship, and bees that fly out of a hive on an airship don't come back. Some bees change blocks around them, for example cobblestone into lava. Honeycomb blocks weigh 4 times as much on airships, because Productive Bees marks them as extra heavy for Sable. Create contraptions probably can't move Productive Bees' advanced hives, because the mod marks them as not movable.
+  - Known and accepted: its machines (centrifuges, bottler and others) duplicate their contents when they're built into an airship, and bees that fly out of a hive on an airship don't come back. Some bees change blocks around them, for example cobblestone into lava. Honeycomb blocks weigh 4 times as much on airships, because Productive Bees adds them to a storage-block tag that Sable treats as extra heavy. Create contraptions probably can't move Productive Bees' advanced hives, because the mod marks them as not movable.
 
 ### Fixes
 - **Create rope pulleys:** the limit is 1,088 blocks instead of 384 (`config/create-server.toml`). That's the full height of the world, so a rope can reach from the tallest peaks down to the valleys.
-- **Airship physics:** Sable now works out ship movement in 4 steps per tick instead of 2 (`config/sable-server.toml`). In tests, 37 of 48 falling test platforms landed on top of the ground, against 21 of 48 before; the rest sank into it, and at the old setting a few fell out of the world. Dropped from high up, all 16 landed on top at the new setting and none did at the old one. It costs about 1 ms more per tick during a mass landing, well within the server's budget.
+- **Airship physics:** Sable now works out ship movement in 4 steps per tick instead of 2 (`config/sable-server.toml`). In tests, 37 of 48 falling test platforms landed on top of the ground, against 21 of 48 before; the rest sank into it, and at the old setting a few fell out of the world. In a smaller follow-up test of drops from high up, all 16 landed on top at the new setting and none did at the old one. It costs at most about 1 ms more per tick during a mass landing (about 0.1 ms on average), well within the server's budget.
 - **Spark tip corrected:** the v0.2.0 notes said `/spark profiler` still works. Without a flag, `/spark profiler start` uses the same profiler that crashes Java on Apple-silicon Macs, so use `/spark profiler start --force-java-sampler`.
 
 ### Server
-- The playtest world starts over with this update, on the same seed and spawn, so bee nests generate around spawn. The 0.2.1 world is kept as `playtest-0.2.1-2026-12-20`. The server is restarted right after publishing, because a game on 0.2.2 can crash on a server still on 0.2.1.
+- The playtest world was started over with this update, so bee nests generate around spawn. The 0.2.1 world is kept as `playtest-0.2.1-2026-12-20`.
+- The world now uses seed `2592451844589050534`, which the owner picked because the old seed's spawn was next to the ocean. The game's own spawn (0, 196, 0) is kept, so there's no `/setworldspawn` step any more. Chunky and the far-view generation are centered on 0, 0.
+- The server is restarted right after publishing, because a game on 0.2.2 can hit errors, and may crash, on a server still on 0.2.1.
 
 ## v0.2.1 (2026-12-19): Aeronautics Discovery removed
 

@@ -2,6 +2,16 @@
 
 Every change to the pack is listed here, newest first.
 
+## v0.1.3 (2026-12-19): taller mountains
+
+### Terrain
+- Tectonic's **elevation boost** is now 0.5 (`global_terrain.elevation_boost` in `config/tectonic.json`; vertical scale stays 1.5). It raises mountains and peaks but not lowlands. On a test seed, the tallest peak went from y287 to y338, while ground below y100 rose only 0.3 blocks on average.
+- Mountain slopes are a little steeper: 72% of mountain ground can be walked without climbing, down from 77%. Generation speed is unchanged.
+- Only new worlds get the new terrain.
+
+### Server notes
+- The README now gives pre-generation times measured on the test Mac.
+
 ## v0.1.2 (2026-12-19): quest book fact-check
 
 ### Quest book

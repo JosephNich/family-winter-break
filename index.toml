@@ -110,7 +110,7 @@ hash = "c7dcb014594b80b1c6b1f6e39ed7024ead261f39b6b19c76681f4f50a8217b3d"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "5a8c2d5690acee3987f1c7b1963eeca84b9f793b566308a649cff73ec1fba9e0"
+hash = "70433fdf1ecd5c9cbad7298fe4d0dac0bb05c18d84bcdb85b61472d097b58bcf"
 
 [[files]]
 file = "config/village_bounties-common.toml"

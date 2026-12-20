@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "b77ba78c8debd4d65b60c7b7385e1baba5ef8e488015b64308144eb35e92bb7b"
+hash = "36fe7378645ab4ebcd643b95522e6e3688a456905fb3c07a58cfaa5704512905"
 
 [[files]]
 file = "config/aeronauticsdiscovery-common.toml"

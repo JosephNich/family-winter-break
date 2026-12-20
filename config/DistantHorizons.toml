@@ -736,7 +736,7 @@ _version = 6
 				dimensionEnabledCloudRenderingCsv = "minecraft:overworld"
 				#
 				# If true LOD clouds will be rendered.
-				enableCloudRendering = true
+				enableCloudRendering = false
 				#
 				# If true LOD beacon beams will be rendered wider at extreme distances, 
 				# making them easier to see. 
@@ -749,11 +749,11 @@ _version = 6
 				beaconRenderHeight = 6000
 				#
 				# If true LOD beacon beams will be rendered.
-				enableBeaconRendering = true
+				enableBeaconRendering = false
 				#
 				# If true non terrain objects will be rendered by DH. 
 				# i.e. beacon beams and clouds.
-				enableGenericRendering = true
+				enableGenericRendering = false
 				#
 				# False = DH will render a single layer of clouds, like vanilla Minecraft. 
 				# True = DH will render 3 layers of clouds at different heights.

@@ -74,7 +74,7 @@ These settings only affect new worlds, so check them before the family's world i
 | Aeronautics Discovery | Planes and balloons don't explode. Pillager pilots still shoot fireworks |
 | Village Bounties | Bounties pay coins: easy 1–2 bevels, medium 1–3 sprockets, hard about 3–5 sprockets, elite 2–4 cogs |
 | Embers | Adds no ore of its own here. Lead comes from TFMG and Create Nuclear, silver from Chemica's deepslate silver ore |
-| Distant Horizons | The server generates far terrain for everyone, out to 4,096 blocks. Update prompts are off so everyone stays on the pack's version. It leaves Minecraft's own graphics settings alone, so clouds stay on for The Weather Update's storms |
+| Distant Horizons | The server generates far terrain for everyone, out to 4,096 blocks. Update prompts are off so everyone stays on the pack's version. It leaves Minecraft's own graphics settings alone, so clouds stay on for The Weather Update's storms. Its far-away clouds and beacon beams are off, because on Macs they made it switch off all far terrain |
 | Backups | Simple Backups saves every 2 hours while someone is online and keeps up to 10 (at most 25 GB per world) |
 | BlueMap | Web map at `http://<server address>:8100` on your home network. Don't forward that port on the router |
 | Claims and teams | Open Parties and Claims uses FTB Teams, so quest teams and claim parties are the same. Make one FTB team for the family |

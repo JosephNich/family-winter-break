@@ -2,6 +2,11 @@
 
 Every change to the pack is listed here, newest first.
 
+## v0.1.6 (2026-12-19): far terrain stays on for Macs
+
+### Fixes
+- **Distant Horizons' far terrain switched itself off on Macs** a second after joining a world, every launch, with "Renderer disabled to try preventing GL state corruption" in chat. Its "generic rendering" (far-away clouds and beacon beams) isn't supported on Macs and threw an error that turned off all of its drawing. The pack now turns generic rendering off (`enableGenericRendering`, `enableCloudRendering` and `enableBeaconRendering = false` in `config/DistantHorizons.toml`), so far terrain stays on. Windows players lose only far-away beacon beams; The Weather Update already turned Distant Horizons' own clouds off.
+
 ## v0.1.5 (2026-12-19): crash fix and storm clouds
 
 ### Fixes
